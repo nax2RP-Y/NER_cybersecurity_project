@@ -1,0 +1,2167 @@
+[
+  {
+    "id_as_text_chunk": "11_1",
+    "source_text": "Threat actors are attempting to exploit Apache Struts vulnerability CVE-2024-53677. Pierluigi Paganini December 18, 2024 Researchers warn that threat actors are attempting to exploit a recently disclosed Apache Struts vulnerability CVE-2024-53677. Researchers warn that threat actors are attempting to exploit the vulnerability CVE-2024-53677 (CVSS score of 9.5) in Apache Struts. A remote attacker could exploit this vulnerability to upload malicious files, potentially leading to arbitrary code execution. “An attacker can manipulate file upload params to enable paths traversal and under some circumstances this can lead to uploading a malicious file which can be used to perform Remote Code Execution.” reads the advisory published by Apache. The vulnerability impacts the following software versions: Struts 2.0.0 through Struts 2.3.37 (EOL). Struts 2.5.0 through Struts 2.5.33 (EOL). Struts 6.0.0 through Struts 6.3.0.2. SANS Technology senior researcher Dr. Johannes Ullrich explained that the vulnerability allows attackers to achieve path traversal and remote code execution via file upload exploitation. The expert explained that the root cause of the issue is an incomplete fix for another vulnerability tracked as CVE-2023-50164. The researcher also confirmed that threat actors are actively exploiting a publicly-released proof-of-concept (PoC) code. “The vulnerability, CVE-2024-53677, appears to be related to CVE-2023-50164. The older vulnerability is similar, and an incomplete patch may have led to the newer issue.” wrote Ullrich. “PoC exploits have been released (see, for example, [2]). And we are seeing active exploit attempts for this vulnerability that match the PoC exploit code.” Users are recommended to upgrade to the latest version Struts 6.4.0 or greater and use Action File Upload Interceptor. Pierluigi Paganini (SecurityAffairs – hacking, Apache)",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Apache Struts",
+        "links": [
+          "MIT1",
+          "ORG1",
+          "V1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Apache",
+        "links": [
+          "S1",
+          "V1"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-53677",
+        "links": [
+          "AP1",
+          "AP2",
+          "AP3",
+          "AP4",
+          "AP5",
+          "AP6",
+          "AP7",
+          "AP8",
+          "MET1",
+          "MIT1",
+          "MIT2",
+          "ORG1",
+          "R3",
+          "S1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 18, 2024",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score of 9.5",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "upload malicious files",
+        "links": [
+          "AP2",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "arbitrary code execution",
+        "links": [
+          "AP1",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "manipulate file upload params",
+        "links": [
+          "AP4",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "paths traversal",
+        "links": [
+          "AP3",
+          "AP5",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "uploading a malicious file",
+        "links": [
+          "AP4",
+          "AP6",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "Remote Code Execution",
+        "links": [
+          "AP5",
+          "V1"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "SANS Technology",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "Dr. Johannes Ullrich",
+        "links": [
+          "AP7",
+          "AP8",
+          "R2",
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "path traversal",
+        "links": [
+          "AP8",
+          "R3",
+          "V1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "file upload exploitation",
+        "links": [
+          "AP7",
+          "R3",
+          "V1"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "incomplete fix for another vulnerability",
+        "links": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2023-50164",
+        "links": [
+          "R3",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "6.4.0",
+        "links": [
+          "S1",
+          "V1"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "use Action File Upload Interceptor",
+        "links": [
+          "S2",
+          "V1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Action File Upload Interceptor",
+        "links": [
+          "MIT2"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "12_1",
+    "source_text": "Home » Blog » VibeBP WordPress Plugin Security Flaws Expose Sites to RCE and Privilege Escalation Cyber news, Vulnerability, Vulnerability Management December 31, 2024 VibeBP WordPress Plugin Security Flaws Expose Sites to RCE and Privilege Escalation. CERT-In has issued a warning about severe vulnerabilities in the VibeBP WordPress plugin, which can lead to code execution, privilege escalation, and data theft. Overview. The Cybersecurity and Infrastructure Security Agency (CERT-In) released an urgent vulnerability note (CIVN-2024-0360) concerning several critical VibeBP vulnerabilities These vulnerabilities in VibeBP pose online risk to website owners using affected versions, and they could lead to severe security breaches, including arbitrary code execution, privilege escalation, and SQL injection attacks. VibeBP is a WordPress plugin developed by VibeThemes that enhances the BuddyPress plugin by adding social networking features to WordPress sites. These features enable users to create profiles, manage activity feeds, send private messages, form groups, and more, transforming an ordinary WordPress website into a dynamic community platform. Details of the VibeBP Vulnerabilities While VibeBP offers useful features for WordPress users, multiple vulnerabilities have been discovered within the plugin that could potentially compromise the security of the affected sites. These vulnerabilities in VibeBP allow attackers to exploit weaknesses in the plugin, including unauthorized privilege escalation, arbitrary code execution, and SQL injection risks. The critical flaws identified in VibeBP primarily allow attackers to exploit unauthenticated or low-privilege users (e.g., Subscribers) to gain access to higher-privilege roles, such as administrators. By doing so, attackers could execute arbitrary SQL queries, potentially compromising or extracting sensitive database information. The vulnerabilities are particularly concerning because they allow attackers to bypass security restrictions, which could lead to severe consequences such as data theft, system compromise, and unauthorized access. If exploited, these vulnerabilities could allow a malicious actor to take full control of an affected WordPress site, potentially leading to the installation of malware, propagation of ransomware, or even a full system takeover. Types of Vulnerabilities in VibeBP The vulnerabilities discovered in VibeBP are critical, as they enable attackers to: Escalate Privileges: Low-privilege users can be granted administrator-level access, allowing them to take control of a WordPress site. Execute Arbitrary Code: Attackers can exploit weaknesses to execute arbitrary code on the server, which could lead to remote code execution (RCE) attacks and full site compromise. Perform SQL Injection Attacks: These vulnerabilities allow attackers to inject malicious SQL queries, enabling them to access or manipulate sensitive data stored in the site’s database. Each of these flaws presents online risks, potentially exposing users to data theft, loss of control over their WordPress sites, and other malicious actions that could affect the site’s security and performance. Impact and Risk Assessment The risks associated with these VibeBP vulnerabilities are extremely high. Successful exploitation could allow a remote attacker to execute arbitrary code on a WordPress site, leading to the installation of malicious software or ransomware. In addition, attackers could elevate their privileges to administrator levels, gaining complete control over the website and allowing for unauthorized actions. The potential impact includes the theft of user data, malware propagation, and even the destruction or alteration of the affected site’s content and structure. Additionally, since SQL injection vulnerabilities are present, attackers could manipulate databases, exposing sensitive information or causing major disruptions in site functionality. These types of security flaws can have devastating consequences for website owners, as the unauthorized access could lead to long-term reputational and financial damage. Solution and Mitigation To mitigate the risks associated with these vulnerabilities, CERT-In has urged all users of the VibeBP plugin to update to version 1.9.9.7.7 or later. This version of the plugin includes important security patches that address the vulnerabilities, particularly by implementing stricter controls over file uploads, upgraded privilege management during user registration, and improved input validation to prevent SQL injection attacks. By upgrading to the latest version, website administrators can protect their sites from potential exploitation. The updated version of VibeBP includes: File Upload Controls: The new update limits the types of files that can be uploaded, adds permission checks, and removes vulnerable code that previously allowed malicious file uploads. Role-Based Restrictions: The update enforces stricter role management during registration, ensuring that only authorized users can register as higher-privilege roles, preventing privilege escalation. SQL Injection Prevention: The developers have introduced stronger input validation measures to secure the plugin’s SQL queries, ensuring that all user inputs are properly escaped and safe from malicious SQL injection attacks. Conclusion The VibeBP WordPress plugin has been found to contain multiple vulnerabilities that could have severe security consequences for affected WordPress sites. These vulnerabilities expose websites to risks including arbitrary code execution, privilege escalation, and SQL injection attacks, which can lead to unauthorized access, data theft, and even complete system compromise. Website owners who use VibeBP are strongly encouraged to upgrade to version 1.9.9.7.7 or higher immediately to protect their sites. By implementing the necessary updates and taking proactive security measures, administrators can minimize the risk of exploitation and protect their WordPress installations from potential attacks. For further details about the vulnerabilities in VibeBP or to learn more about the patch released by VibeThemes, users can visit the VibeThemes official website or refer to security resources. References. https://www.cert-in.org.in/ https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-56041 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-56039 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-56040",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "VibeBP",
+        "links": [
+          "AP3",
+          "AP4",
+          "AP5",
+          "AP8",
+          "IND1",
+          "MIT1",
+          "ORG1",
+          "R1",
+          "S2",
+          "S3",
+          "V1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "WordPress",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "RCE",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "Privilege Escalation",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 31, 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "CERT-In",
+        "links": [
+          "MIT1",
+          "S1"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "privilege escalation",
+        "links": [
+          "AP2",
+          "AP6",
+          "S1"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "data theft",
+        "links": [
+          "AP5",
+          "AP7"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "website owners",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "arbitrary code execution",
+        "links": [
+          "AP1",
+          "IMP2",
+          "IMP3",
+          "IMP4",
+          "S1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "SQL injection attacks",
+        "links": [
+          "AP7",
+          "IMP1",
+          "S1",
+          "V1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "VibeThemes",
+        "links": [
+          "MIT1",
+          "S1"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "BuddyPress",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "gain access to higher-privilege roles",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "execute arbitrary SQL queries",
+        "links": [
+          "AP5",
+          "IMP1",
+          "V1"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "installation of malware",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "IMP3",
+        "type": "ImpactDamage",
+        "text": "propagation of ransomware",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "IMP4",
+        "type": "ImpactDamage",
+        "text": "full site compromise",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "SQL injection vulnerabilities",
+        "links": [
+          "AP5",
+          "AP7",
+          "S1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "1.9.9.7.7",
+        "links": [
+          "ORG1",
+          "R1",
+          "S1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "malicious file uploads",
+        "links": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "13_1",
+    "source_text": "U.S. CISA adds Microsoft Windows Kernel-Mode Driver and Adobe ColdFusion flaws to its Known Exploited Vulnerabilities catalog. Pierluigi Paganini December 17, 2024 U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Microsoft Windows Kernel-Mode Driver and Adobe ColdFusion flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the Microsoft Windows Kernel-Mode Driver Untrusted Pointer Dereference (CVE-2024-35250) and Adobe ColdFusion Improper Access Control (CVE-2024-20767) vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog. The vulnerability CVE-2024-35250 (CVSS score 7.8) is a Windows Kernel-Mode Driver Elevation of Privilege issue A local attacker could exploit this vulnerability to gain SYSTEM privileges. The attack complexity is labeled as low. The vulnerability CVE-2024-20767 (CVSS score 7.4) is an Improper Access Control issue in ColdFusion versions 2023.6, 2021.12, and earlier. An attacker can exploit the flaw to gain arbitrary file reads. Exploitation requires an exposed admin panel. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend private organizations review the Catalog and address the vulnerabilities in their infrastructure. CISA orders federal agencies to fix this vulnerability by January 6, 2025. The US agency is unaware of ransomware attacks exploiting the above vulnerabilities in the wild. Last week, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added another Microsoft flaw to its Known Exploited Vulnerabilities (KEV) catalog, the Windows Common Log File System (CLFS) driver vulnerability CVE-2024-49138 (CVSS score: 7.8). CISA ordered federal agencies to fix this vulnerability by December 31, 2024. Pierluigi Paganini (SecurityAffairs – hacking, CISA)",
+    "entities": [
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "U.S.",
+        "links": [
+          "ORG3"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Microsoft Windows Kernel-Mode Driver",
+        "links": [
+          "ORG1",
+          "V2"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Adobe ColdFusion",
+        "links": [
+          "ORG2",
+          "V4"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Adobe",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 17, 2024",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
+        "links": [
+          "LOC1",
+          "LOC2",
+          "Time2",
+          "Time3",
+          "V2",
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "Untrusted Pointer Dereference",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-35250",
+        "links": [
+          "AP1",
+          "MET1",
+          "ORG3",
+          "S1",
+          "Time2",
+          "V1"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "Improper Access Control",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-20767",
+        "links": [
+          "AP2",
+          "MET2",
+          "ORG3",
+          "S2",
+          "Time2",
+          "V3"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score 7.8",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "gain SYSTEM privileges",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "CVSS score 7.4",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "gain arbitrary file reads",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "January 6, 2025",
+        "links": [
+          "ORG3",
+          "V2",
+          "V4"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "US",
+        "links": [
+          "ORG3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Windows Common Log File System (CLFS) driver",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-49138",
+        "links": [
+          "MET3",
+          "ORG3",
+          "S3",
+          "Time3"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "CVSS score: 7.8",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "December 31, 2024",
+        "links": [
+          "ORG3",
+          "V5"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "14_1",
+    "source_text": "Executive Summary. Threat actors frequently exploit trending events like global sporting championships to launch attacks, including phishing and scams. Because of this, proactive monitoring of event-related domain abuse is crucial for cybersecurity teams. Our network abuse investigations regularly uncover suspicious domain registration campaigns, particularly those using event-specific keywords or phrases in newly registered domains. These campaigns often surge around notable events. Our analysis of event-related abuse focuses on the following trends: Domain registrations. DNS traffic. URL traffic. Most active domains. Verdict change requests. Domain textual patterns. Our example case studies include observations related to the 2024 Summer Olympics in Paris. Domain Registration for High-Profile Events. High-profile global events, including sporting championships and product launches, attract cybercriminals seeking to exploit public interest. These criminals register deceptive domains mimicking official websites to sell counterfeit merchandise and offer fraudulent services. These sites can reach millions of people searching for event-related information or resources. For instance, during the COVID-19 pandemic, adversaries launched many campaigns exploiting the crisis to spread malware. We reported that attackers launched COVID-19-themed phishing campaigns targeting government and medical organizations or distributed Coronavirus-themed malware by tricking users into downloading malicious files. Similarly, the rise of ChatGPT provided another opportunity for exploitation such as the scam attacks exploiting interest in ChatGPT. Attackers promoted fake ChatGPT tools or services through fraudulent domains, often luring victims with promises of early access or exclusive features, only to steal their credentials or spread malware. These examples expose how opportunistic threat actors are during significant global events. To mitigate the risks posed by these malicious campaigns, it is critical for defenders to proactively monitor the network abuse trends related to specific events. Metrics to Watch in Cases of Network Abuse. Threat actors exploiting high-profile events often leave telltale signs in specific metrics. Defenders should monitor the following for suspicious activity: Domain registrations. Textual patterns used in deceptive domains. Questionable DNS traffic trends. Abnormal URL patterns. Further analysis of the most active domains and trends in verdict change requests can also provide valuable insights. Domain Registration Trends. When malicious actors pick trending topics to exploit, one of their first moves is to register domains with relevant keywords. Therefore, to deep dive into specific event-related cyberthreats, we analyze the historical newly registered domains (NRDs) containing event-specific keywords. We detect over 200,000 newly registered domains (NRDs) daily from sources like zone files, WHOIS databases and passive DNS. Our analysis begins by establishing the average daily domain registrations related to the target event. We then highlight those registrations flagged as suspicious. We label domains as suspicious if they are linked to activities like command and control (C2), ransomware, malware, phishing or grayware. Domain Textual Patterns. Understanding domain textual patterns is crucial in identifying deceptive domains. By analyzing the keywords, structure and even top-level domain (TLD) cues within these domains, we can uncover common features that indicate malicious intent. For example, many phishing domains combine event-specific keywords with suspicious terms like “rewards” to lure unsuspecting visitors. We investigate the textual patterns of these newly registered domains so that for each keyword analyzed, we can present the number of domains containing that keyword along with the ratio of suspicious domains. We also compare the TLDs used by both suspicious and overall NRDs to analyze which TLDs are appealing to attackers. DNS Traffic Trends. DNS traffic trends can provide valuable insight into the behavior of internet users and the strategies employed by attackers. Anomalies in DNS traffic, such as spikes in requests for specific domains, could indicate unusual activities like C2 communications. We present both total and suspicious DNS traffic trends, which include notable increases, significant spikes and changes in the ratio of suspicious DNS traffic. Our reports are able to reveal how attackers behave during key dates in relation to current events. URL Traffic Trends. We further analyze event-related NRDs through URL traffic. This illustrates the URL traffic trends for both overall and suspicious NRDs, along with the suspicious traffic ratio and significant spikes during current events. This trend can indicate the strategies attackers use to exploit event topics, particularly regarding visits to phishing websites. Most Active Domain Trends. For DNS traffic and URL traffic, we analyze the trends of the top 10 domains most frequently visited over a specific period, if we note any interesting findings. This analysis can reveal shifts in visitor interest or point out potential emerging threats as new domains gain popularity. Change Request Trends. Change request trends refer to the frequency and volume of requests to recategorize domains in our Palo Alto Networks URL testing system Test-A-Site. These requests include false-positive changes and false-negative changes.",
+    "entities": [
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "global",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "scams",
+        "links": []
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Paris",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "register deceptive domains mimicking official websites",
+        "links": [
+          "IND1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "people",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "COVID-19-themed phishing campaigns",
+        "links": [
+          "IND2",
+          "R1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "government and medical organizations",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "tricking users into downloading malicious files",
+        "links": [
+          "IND3"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "ChatGPT",
+        "links": [
+          "AP6",
+          "AP7"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "scam attacks exploiting interest in ChatGPT",
+        "links": [
+          "AP7",
+          "S1"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "promoted fake ChatGPT tools or services through fraudulent domains",
+        "links": [
+          "AP6",
+          "AP8",
+          "IND4",
+          "S1"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "victims",
+        "links": [
+          "AP7",
+          "AP8"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "steal their credentials",
+        "links": [
+          "AP7",
+          "IND4"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "200,000 newly registered domains (NRDs) daily",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "grayware",
+        "links": []
+      },
+      {
+        "id": "IND5",
+        "type": "Industry",
+        "text": "visitors",
+        "links": []
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "C2 communications",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "10 domains",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Palo Alto Networks",
+        "links": [
+          "AP4",
+          "MET1",
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Test-A-Site",
+        "links": [
+          "R1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "14_2",
+    "source_text": "This trend can indicate the strategies attackers use to exploit event topics, particularly regarding visits to phishing websites. Most Active Domain Trends. For DNS traffic and URL traffic, we analyze the trends of the top 10 domains most frequently visited over a specific period, if we note any interesting findings. This analysis can reveal shifts in visitor interest or point out potential emerging threats as new domains gain popularity. Change Request Trends. Change request trends refer to the frequency and volume of requests to recategorize domains in our Palo Alto Networks URL testing system Test-A-Site. These requests include false-positive changes and false-negative changes. Sudden events, such as unexpected incidents, can trigger a surge in change requests within a short time frame. Conclusion. High-profile events are prime targets for threat actors, where they frequently exploit public interest through deceptive domains, phishing and malicious traffic. By monitoring key metrics like domain registrations, textual patterns, DNS anomalies and change request trends, security teams can identify and mitigate threats early. Proactive analysis of these trends provides valuable intelligence, assisting organizations to block malicious domains and defend against opportunistic scams. Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Case Studies: Network Abuses Observed in Connection with High-Profile Events. Abuses Related to the Olympic Games in Paris 2024 Domain Registration Trends for the Paris Olympics. In the one year period from October 2023 through September 2024, we saw an average of seven Olympic-related domains registered daily. However, we noted a significant rise in domain registrations during the event weeks noted in Figure 1. Specifically, Olympic-related registrations tripled compared to normal periods. Surprisingly, we deemed 16% of these domains suspicious – 13 times higher than the general rate for NRDs based on our previous research. This indicates how intensely threat actors exploited interest in the Olympics, and it highlights the critical need for ongoing threat monitoring. Significantly, during the opening ceremony week, the number of suspicious domains doubled. On the day of the opening ceremony on July 26, 2024, we detected 20% of all newly registered domains with Olympic keywords as suspicious. This surge reflects attackers capitalizing on high-traffic events. Domain Textual Patterns Leveraging the Olympic Games. Figure 2 showcases the top 10 most commonly used keywords and their associated suspicious rate. Unsurprisingly, 98% of these domains leverage variations of the word “Olympic,” including translations in multiple languages. The most heavily abused keyword was “aoyunhui” – the Chinese pinyin-based romanization term for “Olympic Games.” 27% of domains containing this term were flagged as suspicious. Figure 3 shows .com is the most commonly used TLD among suspicious NRDs, accounting for 52% of the total. Threat actors use shopping-oriented TLDs such as .shop and .store to create fake e-commerce websites to deceive victims. In addition, other TLDs such as .online, .xyz, .top and .biz also show a higher rate of abuse by suspicious NRDs compared to their general usage. DNS Traffic Trends Leading Up to the 2024 Olympics. Figure 4 illustrates DNS traffic for Olympic-related NRDs began to rise during March 2024, coinciding with the release of Olympic posters and various event preparations. Alongside this overall increase in Olympic-related DNS traffic, we see a corresponding increase of suspicious DNS traffic. During the 2024 Olympic Games event, the malicious DNS traffic ratio fluctuated between 10-15%. Spikes in malicious DNS traffic occurred around key dates, such as the 100-day countdown on April 20 and the opening ceremony on July 26. URL Traffic Trends for the Paris Olympics. As Figure 5 shows, in the months leading up to the event, Olympic-related URLs were initially negligible. However, the amount jumps to concerning levels during the event, with the highest level on Aug. 2, 2024. At that point, 16.2% of all Olympic-related URLs were flagged as suspicious. Other significant suspicious spikes occur on August 12 (the closing ceremony) and August 14, during the final week of the games. Specific Case Studies. (1) Persistent Network Threat Actor for Two Separate Olympics. For this case study, we investigated 23 specific Olympic-related domains from both the Tokyo Olympics held in 2021 and the 2024 Paris Olympics. Despite being registered and active at different times, our analysis reveals a strong correlation among these domains. First, the domains exhibited similar naming conventions, using a consistent set of keywords such as live, tickets and games, along with the specific years and locations of the Olympic Games. Second, we observed a significant overlap in the resolved IP addresses of these domains, as illustrated in Figure 6 below. For instance, the IP address 3.64.163[.]50 was shared by domains from 2021 (e.g., 2021olympicupdateslive[.]com) and those from 2024 (e.g., parisolympicgames2024[.]com). In addition, multiple domains from both Olympic events resolved to 76.223.67[.]189.",
+    "entities": [
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Palo Alto Networks",
+        "links": [
+          "R2",
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Test-A-Site",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "scams",
+        "links": []
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Cyber Threat Alliance (CTA)",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Paris",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "October 2023",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "September 2024",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "seven Olympic-related domains",
+        "links": [
+          "Time1",
+          "Time2"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "16%",
+        "links": [
+          "MET3"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "13 times",
+        "links": [
+          "MET2"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "July 26, 2024",
+        "links": [
+          "MET4"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "20%",
+        "links": [
+          "Time3"
+        ]
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "10 most commonly used keywords",
+        "links": []
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "98%",
+        "links": []
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Chinese",
+        "links": []
+      },
+      {
+        "id": "MET7",
+        "type": "Metric",
+        "text": "27%",
+        "links": []
+      },
+      {
+        "id": "MET8",
+        "type": "Metric",
+        "text": "52%",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "create fake e-commerce websites to deceive victims",
+        "links": [
+          "IND1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "victims",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "March 2024",
+        "links": []
+      },
+      {
+        "id": "MET9",
+        "type": "Metric",
+        "text": "10-15%",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "Aug. 2, 2024",
+        "links": [
+          "MET10"
+        ]
+      },
+      {
+        "id": "MET10",
+        "type": "Metric",
+        "text": "16.2%",
+        "links": [
+          "Time5"
+        ]
+      },
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "Persistent Network Threat Actor",
+        "links": [
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "LOC1",
+          "LOC3",
+          "MET11"
+        ]
+      },
+      {
+        "id": "MET11",
+        "type": "Metric",
+        "text": "23 specific Olympic-related domains",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Tokyo",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "3.64.163[.]50",
+        "links": [
+          "IOC2",
+          "IOC3",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "2021olympicupdateslive[.]com",
+        "links": [
+          "IOC1",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgames2024[.]com",
+        "links": [
+          "IOC1",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "76.223.67[.]189",
+        "links": [
+          "T1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "14_3",
+    "source_text": "Despite being registered and active at different times, our analysis reveals a strong correlation among these domains. First, the domains exhibited similar naming conventions, using a consistent set of keywords such as live, tickets and games, along with the specific years and locations of the Olympic Games. Second, we observed a significant overlap in the resolved IP addresses of these domains, as illustrated in Figure 6 below. For instance, the IP address 3.64.163[.]50 was shared by domains from 2021 (e.g., 2021olympicupdateslive[.]com) and those from 2024 (e.g., parisolympicgames2024[.]com). In addition, multiple domains from both Olympic events resolved to 76.223.67[.]189. This included domains targeting previous Olympics (e.g., tokyoolympicsport[.]com) and the 2024 Olympics (e.g., 2024olympicslive[.]com). From the observed infrastructure patterns, we infer that a single malicious actor is behind this persistent network abuse. (2) Scams Leveraging Paris Olympics. We identified several scam campaigns exploiting the 2024 Paris Olympics, ranging from fake ticket sales to fraudulent internet data giveaways and fake cryptocurrency investment schemes. This section focuses on the latter two scam campaigns. Threat actors distributed the scam for fraudulent Paris Olympic internet data giveaways through a large number of domains. Figure 7 shows screenshots from an example that enticed victims by offering 48 GB of free internet data. To claim the data, victims were prompted to enter their phone numbers and share the scam with their WhatsApp friends/groups. The final confirmation page offers additional scam surveys or malicious redirects. In another scam, threat actors capitalized on the Olympics to promote a fake cryptocurrency investment. Figure 8 shows two screenshots from the landing page of 2024olympics-shop[.]com that tricked visitors into registering for a bogus investment opportunity. The site also offers a download link for an Android app named Olympics[.]apk that poses as a legitimate cash app, but it is actually suspicious and likely intended to defraud people. (3) Malicious Gambling. We identified a campaign involving malicious gambling websites that exploited Olympic-related keywords to lure unsuspecting victims. These websites share several key characteristics: Name servers: All gambling domains are resolved by the same DNS hosting service (share-dns), suggesting a potential connection between the operators. WHOIS records: While most registration information for these Olympic-themed gambling NRDs is redacted, we observed that all registrant locations are listed as different provinces in China. Website templates: The adversaries use various templates for gambling websites. Figures 9-11 showcase examples of gambling websites built with distinct templates within this campaign. Indicators of Compromise. Suspicious Domains From Persistent Olympic Targeting Threat. 2024olympicslive[.]com 2024parisolympicathletes[.]com olympicparis2024[.]com paris-olympics2024[.]com paris24olympics[.]com parisolympic24[.]com parisolympicgames2024[.]com parisolympicgames2024official[.]com parisolympicgamesevents[.]com parisolympicgamesofficial[.]com parisolympicgamestickets[.]com parisolympicsphotographe[.]com parisolympictickets[.]com Scam Domains Leveraging Olympics. 2024olympics-shop[.]com Malicious Gambling Domains. climbolympic[.]com allolympic[.]com olympiarealestate-online[.]com",
+    "entities": [
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "3.64.163[.]50",
+        "links": [
+          "IOC2",
+          "IOC3",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "2021olympicupdateslive[.]com",
+        "links": [
+          "IOC1",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgames2024[.]com",
+        "links": [
+          "IOC1",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "76.223.67[.]189",
+        "links": [
+          "IOC5",
+          "IOC6",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "tokyoolympicsport[.]com",
+        "links": [
+          "IOC4",
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "2024olympicslive[.]com",
+        "links": [
+          "IOC4",
+          "T1"
+        ]
+      },
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "a single malicious actor",
+        "links": [
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5",
+          "IOC6",
+          "IOC9",
+          "IOC10",
+          "IOC11",
+          "IOC12",
+          "IOC13",
+          "IOC14",
+          "IOC15",
+          "IOC16",
+          "IOC17",
+          "IOC18",
+          "IOC19"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Paris",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "fake ticket sales",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "fraudulent internet data giveaways",
+        "links": [
+          "AP4",
+          "AP5",
+          "AP6",
+          "IND1",
+          "MET1"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "fake cryptocurrency investment schemes",
+        "links": [
+          "AP7",
+          "IOC7"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "victims",
+        "links": [
+          "AP2",
+          "AP4"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "48 GB",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "prompted to enter their phone numbers",
+        "links": [
+          "AP2",
+          "IND1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "share the scam with their WhatsApp friends/groups",
+        "links": [
+          "AP2",
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "WhatsApp",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "scam surveys or malicious redirects",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "2024olympics-shop[.]com",
+        "links": [
+          "AP3",
+          "AP7",
+          "IOC8"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "tricked visitors into registering for a bogus investment opportunity",
+        "links": [
+          "AP3",
+          "IND2",
+          "IOC7"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "visitors",
+        "links": [
+          "AP7"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Android",
+        "links": [
+          "IOC8"
+        ]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "Olympics[.]apk",
+        "links": [
+          "IND3",
+          "IOC7",
+          "S2"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "people",
+        "links": [
+          "IOC8"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "exploited Olympic-related keywords to lure unsuspecting victims",
+        "links": [
+          "EV1",
+          "IOC20",
+          "IOC21",
+          "IOC22",
+          "LOC2",
+          "LOC3",
+          "S3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "share-dns",
+        "links": [
+          "AP8",
+          "IOC20",
+          "IOC21",
+          "IOC22"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "registration information for these Olympic-themed gambling NRDs is redacted",
+        "links": [
+          "AP8"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "provinces",
+        "links": [
+          "AP8",
+          "LOC3"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "China",
+        "links": [
+          "AP8",
+          "LOC2"
+        ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "2024parisolympicathletes[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "olympicparis2024[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC11",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "paris-olympics2024[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC12",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "paris24olympics[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC13",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympic24[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC14",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgames2024official[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC15",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgamesevents[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC16",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgamesofficial[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC17",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicgamestickets[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC18",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympicsphotographe[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC19",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "parisolympictickets[.]com",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "IOC20",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "climbolympic[.]com",
+        "links": [
+          "AP8",
+          "S3"
+        ]
+      },
+      {
+        "id": "IOC21",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "allolympic[.]com",
+        "links": [
+          "AP8",
+          "S3"
+        ]
+      },
+      {
+        "id": "IOC22",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "olympiarealestate-online[.]com",
+        "links": [
+          "AP8",
+          "S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "15_1",
+    "source_text": "Home » Blog » Multiple Vulnerabilities in Google Chrome for Desktop: Update to Stay Secure Vulnerability December 17, 2024 Multiple Vulnerabilities in Google Chrome for Desktop: Update to Stay Secure. Overview. On December 16, 2024, the Indian Computer Emergency Response Team (CERT-In) issued a vulnerability note (CIVN-2024-0356) regarding multiple security flaws in Google Chrome for Desktop. These vulnerabilities, rated HIGH in severity, could allow remote attackers to execute malicious code or disrupt the system’s functionality through a Denial of Service (DoS) attack. Affected Software Versions. These vulnerabilities impact the following versions of Google Chrome for Desktop: Windows and macOS: Versions prior to 131.0.6778.139/.140 and 131.0.6778.108/.109. Linux: Versions prior to 131.0.6778.139 and 131.0.6778.108. All end-user organizations and individuals using Google Chrome for Desktop are urged to update their browsers immediately to prevent potential exploits. Impact of the Vulnerabilities. The identified vulnerabilities can lead to the following risks: Remote Code Execution: A remote attacker could execute arbitrary code on a target system using a maliciously crafted webpage. Denial of Service (DoS): Attackers can crash the browser or make it unresponsive, causing system instability. Sensitive Information Disclosure: Exploitation may allow access to sensitive information stored in the browser. Detailed Description of the Vulnerabilities. Google Chrome, a widely-used web browser across Windows, macOS, and Linux systems, is vulnerable to specific flaws caused by improper handling of memory during certain operations. Below is a breakdown of the vulnerabilities: 1. CVE-2024-12381: Type Confusion in V8 Severity: High. Description: The V8 JavaScript engine, used by Google Chrome to process web content, has a Type Confusion issue. Type Confusion occurs when the browser misinterprets the type of an object, leading to unexpected behavior. This flaw can result in heap corruption when a specially crafted HTML page is executed. Reported by: Seunghyun Lee (@0x10n) on December 2, 2024. Affected Versions: Google Chrome prior to version 131.0.6778.139/.140. 2. CVE-2024-12382: Use After Free in Translate Severity: High. Description: A Use After Free vulnerability exists in Google Chrome’s Translate component. Use After Free occurs when memory is accessed after it has been freed, leading to unexpected behavior or crashes. Exploiting this vulnerability via a crafted HTML page can cause heap corruption or allow remote code execution. Reported by: lime (@limeSec_) from TIANGONG Team of Legendsec at QI-ANXIN Group on November 18, 2024. Affected Versions: Google Chrome prior to version 131.0.6778.139/.140. 3. CVE-2024-12053: Type Confusion in V8 Severity: High. Description: Another Type Confusion vulnerability in the V8 engine impacts earlier versions of Google Chrome. Exploitation through a malicious HTML page can result in object corruption, potentially leading to system compromise. Reported by: gal1ium and chluo on November 14, 2024. Affected Versions: Google Chrome prior to version 131.0.6778.108/.109. How Can These Vulnerabilities Be Exploited?. Attackers can take advantage of these vulnerabilities by luring users to visit a specially crafted webpage. Once the webpage is loaded, it can trigger the security flaws, allowing the attacker to: Execute malicious code remotely on the target system. Corrupt memory, causing the browser to crash. Steal sensitive data or compromise system functionality. Given the widespread use of Google Chrome, it is critical to address these vulnerabilities immediately. Solution: Update Google Chrome Immediately. Google has addressed these vulnerabilities by releasing updated versions of Chrome for Desktop on the Stable Channel. The updates are being rolled out gradually, and all users are advised to apply them as soon as possible. Updated Versions. Windows and macOS: Version 131.0.6778.139/.140. Linux: Version 131.0.6778.139. To update Google Chrome: Open Google Chrome. Click on the three dots (Menu) in the top-right corner. Navigate to Help > About Google Chrome. Chrome will automatically check for updates and install the latest version. Restart the browser to apply the update. Security Fixes and Acknowledgements. Google has credited several external security researchers for identifying and reporting these vulnerabilities: CVE-2024-12381: Seunghyun Lee (@0x10n) – Awarded $55,000 for discovering the issue.",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Google Chrome",
+        "links": [
+          "IND1",
+          "IND2",
+          "MIT1",
+          "MIT2",
+          "MIT3",
+          "ORG1",
+          "R1",
+          "V1",
+          "V2",
+          "V4",
+          "V6"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Google",
+        "links": [
+          "MIT1",
+          "MIT2",
+          "S1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 17, 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "December 16, 2024",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Indian",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "CERT-In",
+        "links": [
+          "LOC1",
+          "S1",
+          "Time2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "Denial of Service (DoS) attack",
+        "links": [
+          "IMP1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Windows",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "macOS",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "131.0.6778.139/.140",
+        "links": [
+          "ORG1",
+          "S1",
+          "S2",
+          "S3",
+          "V2",
+          "V4",
+          "V6"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "131.0.6778.139",
+        "links": [
+          "ORG1",
+          "S1",
+          "S4",
+          "V2",
+          "V4",
+          "V6"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Linux",
+        "links": [
+          "MIT2"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "end-user organizations",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "individuals",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "Remote Code Execution",
+        "links": [
+          "AP3",
+          "V4"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "crash the browser or make it unresponsive",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "Sensitive Information Disclosure",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "improper handling of memory",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12381",
+        "links": [
+          "IMP3",
+          "MIT1",
+          "MIT2",
+          "R2",
+          "S1",
+          "S5",
+          "V3"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "Type Confusion",
+        "links": [
+          "V2",
+          "V6"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "V8 JavaScript engine",
+        "links": [
+          "V2",
+          "V6"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "JavaScript",
+        "links": []
+      },
+      {
+        "id": "IMP3",
+        "type": "ImpactDamage",
+        "text": "heap corruption",
+        "links": [
+          "V2",
+          "V4"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Seunghyun Lee",
+        "links": [
+          "MET1",
+          "Time3",
+          "V2"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "December 2, 2024",
+        "links": [
+          "R2"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12382",
+        "links": [
+          "AP2",
+          "IMP3",
+          "MIT1",
+          "MIT2",
+          "R3",
+          "S1",
+          "S6",
+          "V5"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "Use After Free",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Translate",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "lime (@limeSec_)",
+        "links": [
+          "R4",
+          "Time4",
+          "V4"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "ThreatResearcherDefender",
+        "text": "TIANGONG Team of Legendsec",
+        "links": [
+          "ORG2",
+          "ORG3",
+          "R3"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Legendsec",
+        "links": [
+          "R4"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "QI-ANXIN Group",
+        "links": [
+          "R4"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "November 18, 2024",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12053",
+        "links": [
+          "IMP4",
+          "IMP5",
+          "MIT1",
+          "MIT2",
+          "R5",
+          "R6",
+          "S1",
+          "S5",
+          "V3"
+        ]
+      },
+      {
+        "id": "IMP4",
+        "type": "ImpactDamage",
+        "text": "object corruption",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "IMP5",
+        "type": "ImpactDamage",
+        "text": "system compromise",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "R5",
+        "type": "ThreatResearcherDefender",
+        "text": "gal1ium",
+        "links": [
+          "R6",
+          "Time5",
+          "V6"
+        ]
+      },
+      {
+        "id": "R6",
+        "type": "ThreatResearcherDefender",
+        "text": "chluo",
+        "links": [
+          "R5",
+          "Time5",
+          "V6"
+        ]
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "November 14, 2024",
+        "links": [
+          "R5",
+          "R6"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "luring users to visit a specially crafted webpage",
+        "links": [
+          "AP2",
+          "IND3"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "Restart the browser to apply the update",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "$55,000",
+        "links": [
+          "R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "15_2",
+    "source_text": "Linux: Version 131.0.6778.139. To update Google Chrome: Open Google Chrome. Click on the three dots (Menu) in the top-right corner. Navigate to Help > About Google Chrome. Chrome will automatically check for updates and install the latest version. Restart the browser to apply the update. Security Fixes and Acknowledgements. Google has credited several external security researchers for identifying and reporting these vulnerabilities: CVE-2024-12381: Seunghyun Lee (@0x10n) – Awarded $55,000 for discovering the issue. CVE-2024-12382: lime (@limeSec_) from TIANGONG Team of Legendsec at QI-ANXIN Group. CVE-2024-12053: gal1ium and chluo – Awarded $8,000 for identifying the flaw. In addition to contributions from external researchers, Google’s internal security teams continue to conduct audits, fuzzing, and other security initiatives to proactively identify and fix vulnerabilities. Why Prompt Updates Are Crucial. Rapid Threat Exploitation: Attackers often exploit known vulnerabilities within days of disclosure. Delaying updates leaves systems vulnerable. Prevention of Data Breaches: Remote code execution could allow attackers to access sensitive data, including saved passwords and browsing history. System Stability: Updating ensures that your browser runs smoothly without crashes caused by these vulnerabilities. Best Practices for Safe Browsing. In addition to updating Google Chrome, here are some best practices to stay secure: Enable Automatic Updates: Keep your browser and software up-to-date. Use Security Extensions: Install reliable security extensions to block malicious content. Avoid Suspicious Links: Do not click on unknown or untrusted links in emails or messages. Enable Site Isolation: Chrome’s Site Isolation feature helps contain exploits. Regular Security Scans: Use antivirus software to detect and prevent malicious activity. Check Permissions: Regularly review website permissions (e.g., camera, microphone) to limit exposure. Conclusion. The multiple vulnerabilities identified in Google Chrome highlight the importance of timely software updates to ensure system security and stability. The flaws—primarily Type Confusion in V8 and Use After Free in Translate—can be exploited by attackers to execute arbitrary code, cause system crashes, or steal sensitive data. All users of Google Chrome for Desktop are urged to update their browsers to the latest stable version (131.0.6778.139/.140) without delay. By applying updates and following safe browsing practices, users can significantly reduce the risk of cyberattacks and ensure a secure online experience. Source: https://www.cert-in.org.in/ https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-12382 https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-12053 https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_10.html https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop.html https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-12381",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Linux",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "131.0.6778.139",
+        "links": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Google Chrome",
+        "links": [
+          "MIT1",
+          "MIT2",
+          "MIT3",
+          "MIT5",
+          "ORG1",
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Google",
+        "links": [
+          "R6",
+          "S2"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "Restart the browser to apply the update",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12381",
+        "links": [
+          "MET1",
+          "R1",
+          "S2"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Seunghyun Lee",
+        "links": [
+          "MET1",
+          "V1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "$55,000",
+        "links": [
+          "R1",
+          "V1"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12382",
+        "links": [
+          "R2",
+          "S2"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "lime (@limeSec_)",
+        "links": [
+          "R3",
+          "V2"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "TIANGONG Team of Legendsec",
+        "links": [
+          "ORG2",
+          "ORG3",
+          "R2"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Legendsec",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "QI-ANXIN Group",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-12053",
+        "links": [
+          "MET2",
+          "R4",
+          "R5",
+          "S2"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "ThreatResearcherDefender",
+        "text": "gal1ium",
+        "links": [
+          "MET2",
+          "R5",
+          "V3"
+        ]
+      },
+      {
+        "id": "R5",
+        "type": "ThreatResearcherDefender",
+        "text": "chluo",
+        "links": [
+          "MET2",
+          "R4",
+          "V3"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "$8,000",
+        "links": [
+          "R4",
+          "R5",
+          "V3"
+        ]
+      },
+      {
+        "id": "R6",
+        "type": "ThreatResearcherDefender",
+        "text": "Google’s internal security teams",
+        "links": [
+          "ORG1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "Remote code execution",
+        "links": [
+          "IMP1"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "access sensitive data, including saved passwords and browsing history",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "Enable Automatic Updates",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "Enable Site Isolation",
+        "links": [
+          "S3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Site Isolation",
+        "links": [
+          "MIT4"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "Type Confusion in V8",
+        "links": [
+          "AP2",
+          "IMP2",
+          "IMP3",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "V8",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "Use After Free in Translate",
+        "links": [
+          "AP2",
+          "IMP2",
+          "IMP3",
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Translate",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "execute arbitrary code",
+        "links": [
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "cause system crashes",
+        "links": [
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "id": "IMP3",
+        "type": "ImpactDamage",
+        "text": "steal sensitive data",
+        "links": [
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "MIT5"
+        ]
+      },
+      {
+        "id": "MIT5",
+        "type": "MitigationCountermeasure",
+        "text": "131.0.6778.139/.140",
+        "links": [
+          "IND1",
+          "S2"
+        ]
+      }
+    ]
+  }
+]

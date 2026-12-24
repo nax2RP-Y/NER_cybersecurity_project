@@ -1,0 +1,3999 @@
+[
+  {
+    "id_as_text_chunk": "66_3",
+    "source_text": "values include ADFS and O365. organisation’s custom login page branding. URL where the victim is redirected once the cookies have been captured. and internal parameters, unknown function. Relay servers. The relay servers host the core adversary-in-the-middle functionality of Mamba 2FA. Using the credentials received from the phishing page via Socket.IO, they perform requests to the Microsoft authentication servers to sign in as the victim. Domain names lifetime. The link domains, being used in the URLs of the phishing pages, are easily visible to the victims and get usually reported and blocked by security solutions after a few days of use. For this reason, the operator of Mamba 2FA maintains around a dozen link domains at any time and replaces them about every week. On the other hand, the domain names used for the relay servers are less exposed, and it is common for them to last several weeks. Proxy servers. Until late September 2024, the relay servers were connecting directly to the Entra ID servers when performing authentications with victim’s credentials. As a result, the IP addresses of the relay servers were exposed in the authentication logs of the targeted tenants. However, starting October 2024, the developers of Mamba 2FA implemented an additional indirection layer, utilising proxy servers sourced from a commercial provider (IPRoyal). In consequence, the IP addresses appearing in authentication logs since October 2024 are those of the datacenter proxies, not the relay servers. (These proxy servers are not pictured on the architecture schema above). Mamba 2FA Indicators of compromise. If you are a SOC or CERT, we can share additional detection opportunities with you under TLP:GREEN. Please contact tdr [ at ] sekoia [ dot ] io. Relay server IP addresses. Since October 2024, Entra/M365 sign-ins from IP addresses of IPRoyal proxies used by Mamba 2FA (non-exhaustive list): 23.26.35[.]67 23.26.206[.]99 45.86.54[.]206 45.9.153[.]102 Between August and October 2024, Entra/M365 sign-ins from IP addresses of Mamba 2FA relay servers: 2607:5500:3000:1cab::2 (since 2024-08-28) 2607:5500:3000:7bc::2 (since 2024-09-10) 2607:5500:3000:312::2 (since 2024-09-24) 2607:5500:3000:7a5::2 (2024-09-20 – 2024-09-26) 2607:5500:3000:a8c::2 (2024-09-06 – 2024-09-22) 2607:5500:3000:fea::2 (2024-07-03 – 2024-09-07) 2607:5500:3000:b16::2 (2024-07-03 – 2024-08-30) The following IP addresses were used previously, between November 2023 and July 2024 (non-exhaustive list): 45.61.130[.]11 45.61.169[.]4 172.86.64[.]212 172.86.96[.]84 172.86.96[.]128 172.86.97[.]78 172.86.97[.]165 172.86.104[.]33 172.86.104[.]64 172.86.104[.]178 172.86.105[.]59 172.86.105[.]72 172.86.106[.]94 Relay server domain names. Outgoing connection to domains of Mamba 2FA relay servers: drensyoons1sedt[.]com (since 2024-10-07) sandoom2notnt[.]com (since 2024-10-07) grastoonm3vides[.]com (since 2024-10-07) ccokies1cakes[.]com (2024-09-23 – 2024-10-08) ccokies2mangoes[.]com (2024-09-23 – 2024-10-08) ccokies3tomatoes[.]com (2024-09-23 – 2024-10-08) m1tis-apicookies[.]com (since 2024-08-12) m2fes-apicookies[.]com (since 2024-08-12) m3mas-apicookies[.]com (since 2024-09-10) winss0conect[.]click (2024-07-22 – 2024-08-12) winstnet80nss[.]cfd (2024-07-22 – 2024-08-12) tenetur[.]top (2024-06-26 – 2024-07-22) tenetur[.]xyz (2024-06-26 – 2024-07-22) The following domains were used previously, between November 2023 and July 2024: hypexfinancial[.]com voltampereactive[.]com planchereserver[.]com thirdmandomavis[.]com fourthmanservice[.]com sithchibb[.]com copelustration[.]xyz copefood[.]xyz seven-oranges[.]com onemanforest[.]com twomancake[.]com threemanshop[.]com fourmanchurch[.]com fivemanchool[.]com sixmanteams[.]com sevenmanjungle[.]com 88mansession[.]com fiveradio-newbam[.]com nine9manforest[.]com 10decadesmen[.]com 11cyclesforest[.]com 1messisnfarm[.]com 2moniunesson[.]com 3alphabetjay[.]com 4sessionmoon[.]com 5poleanalhy[.]com 6treesmangle[.]com 7motionmansa[.]com 8boomandool[.]com 9cantronnfit[.]com 10trioneyue8ss[.]com 11beamgools[.]com",
+    "entities": [
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "adversary-in-the-middle",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Mamba 2FA",
+        "links": [
+          "AP1",
+          "AP2",
+          "S2",
+          "S3",
+          "S4",
+          "EV1",
+          "Time1",
+          "Time2",
+          "Time3",
+          "Time4",
+          "ORG2",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5",
+          "IOC6",
+          "IOC7",
+          "IOC8",
+          "IOC9",
+          "IOC10",
+          "IOC11",
+          "IOC12",
+          "IOC13",
+          "IOC14",
+          "IOC15",
+          "IOC16",
+          "IOC17",
+          "IOC18",
+          "IOC19",
+          "IOC20",
+          "IOC21",
+          "IOC22",
+          "IOC23",
+          "IOC24",
+          "IOC25",
+          "IOC26",
+          "IOC27",
+          "IOC28",
+          "IOC29",
+          "IOC30",
+          "IOC31",
+          "IOC32",
+          "IOC33",
+          "IOC34",
+          "IOC35",
+          "IOC36",
+          "IOC37",
+          "IOC38",
+          "IOC39",
+          "IOC40",
+          "IOC41",
+          "IOC42",
+          "IOC43",
+          "IOC44",
+          "IOC45",
+          "IOC46",
+          "IOC47",
+          "IOC48",
+          "IOC49",
+          "IOC50",
+          "IOC51",
+          "IOC52",
+          "IOC53",
+          "IOC54",
+          "IOC55",
+          "IOC56",
+          "IOC57",
+          "IOC58",
+          "IOC59",
+          "IOC60",
+          "IOC61",
+          "IOC62",
+          "IOC63",
+          "IOC64",
+          "IOC65",
+          "IOC66",
+          "IOC67",
+          "IOC68",
+          "IOC69"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "ADFS",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "O365",
+        "links": [
+          "M1",
+          "ORG1"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Socket.IO",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "Attack Pattern",
+        "text": "phishing",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "Time Event",
+        "text": "September 2024",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Entra ID",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "Evasion Technique",
+        "text": "indirection layer",
+        "links": [
+          "M1",
+          "ORG2",
+          "Time2"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "Time Event",
+        "text": "October 2024",
+        "links": [
+          "M1",
+          "EV1",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "IPRoyal",
+        "links": [
+          "M1",
+          "EV1",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "text": "23.26.35[.]67",
+        "links": [
+          "M1",
+          "ORG2",
+          "Time2"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "text": "23.26.206[.]99",
+        "links": [
+          "M1",
+          "ORG2",
+          "Time2"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "text": "45.86.54[.]206",
+        "links": [
+          "M1",
+          "ORG2",
+          "Time2"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "text": "45.9.153[.]102",
+        "links": [
+          "M1",
+          "ORG2",
+          "Time2"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "Time Event",
+        "text": "Between August and October 2024",
+        "links": [
+          "M1",
+          "IOC5",
+          "IOC6",
+          "IOC7",
+          "IOC8",
+          "IOC9",
+          "IOC10",
+          "IOC11"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "text": "2607:5500:3000:1cab::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time5"
+        ]
+      },
+      {
+        "id": "Time5",
+        "type": "Time Event",
+        "text": "2024-08",
+        "links": [
+          "IOC5",
+          "IOC11",
+          "IOC31",
+          "IOC32",
+          "IOC34",
+          "IOC35"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "text": "2607:5500:3000:7bc::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time6"
+        ]
+      },
+      {
+        "id": "Time6",
+        "type": "Time Event",
+        "text": "2024-09",
+        "links": [
+          "IOC6",
+          "IOC7",
+          "IOC8",
+          "IOC9",
+          "IOC10",
+          "IOC28",
+          "IOC29",
+          "IOC30",
+          "IOC33"
+        ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "text": "2607:5500:3000:312::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time6"
+        ]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "text": "2607:5500:3000:7a5::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time6"
+        ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "text": "2607:5500:3000:a8c::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time6"
+        ]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "text": "2607:5500:3000:fea::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time7",
+          "Time6"
+        ]
+      },
+      {
+        "id": "Time7",
+        "type": "Time Event",
+        "text": "2024-07",
+        "links": [
+          "IOC10",
+          "IOC11",
+          "IOC34",
+          "IOC35",
+          "IOC36",
+          "IOC37"
+        ]
+      },
+      {
+        "id": "IOC11",
+        "type": "IOC",
+        "text": "2607:5500:3000:b16::2",
+        "links": [
+          "M1",
+          "Time3",
+          "Time7",
+          "Time5"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "Time Event",
+        "text": "between November 2023 and July 2024",
+        "links": [
+          "M1",
+          "IOC12",
+          "IOC13",
+          "IOC14",
+          "IOC15",
+          "IOC16",
+          "IOC17",
+          "IOC18",
+          "IOC19",
+          "IOC20",
+          "IOC21",
+          "IOC22",
+          "IOC23",
+          "IOC24",
+          "IOC38",
+          "IOC39",
+          "IOC40",
+          "IOC41",
+          "IOC42",
+          "IOC43",
+          "IOC44",
+          "IOC45",
+          "IOC46",
+          "IOC47",
+          "IOC48",
+          "IOC49",
+          "IOC50",
+          "IOC51",
+          "IOC52",
+          "IOC53",
+          "IOC54",
+          "IOC55",
+          "IOC56",
+          "IOC57",
+          "IOC58",
+          "IOC59",
+          "IOC60",
+          "IOC61",
+          "IOC62",
+          "IOC63",
+          "IOC64",
+          "IOC65",
+          "IOC66",
+          "IOC67",
+          "IOC68",
+          "IOC69"
+        ]
+      },
+      {
+        "id": "IOC12",
+        "type": "IOC",
+        "text": "45.61.130[.]11",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC13",
+        "type": "IOC",
+        "text": "45.61.169[.]4",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC14",
+        "type": "IOC",
+        "text": "172.86.64[.]212",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC15",
+        "type": "IOC",
+        "text": "172.86.96[.]84",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC16",
+        "type": "IOC",
+        "text": "172.86.96[.]128",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC17",
+        "type": "IOC",
+        "text": "172.86.97[.]78",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC18",
+        "type": "IOC",
+        "text": "172.86.97[.]165",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC19",
+        "type": "IOC",
+        "text": "172.86.104[.]33",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC20",
+        "type": "IOC",
+        "text": "172.86.104[.]64",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC21",
+        "type": "IOC",
+        "text": "172.86.104[.]178",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC22",
+        "type": "IOC",
+        "text": "172.86.105[.]59",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC23",
+        "type": "IOC",
+        "text": "172.86.105[.]72",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC24",
+        "type": "IOC",
+        "text": "172.86.106[.]94",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC25",
+        "type": "IOC",
+        "text": "drensyoons1sedt[.]com",
+        "links": [
+          "M1",
+          "Time8"
+        ]
+      },
+      {
+        "id": "Time8",
+        "type": "Time Event",
+        "text": "2024-10",
+        "links": [
+          "IOC25",
+          "IOC26",
+          "IOC27",
+          "IOC28",
+          "IOC29",
+          "IOC30"
+        ]
+      },
+      {
+        "id": "IOC26",
+        "type": "IOC",
+        "text": "sandoom2notnt[.]com",
+        "links": [
+          "M1",
+          "Time8"
+        ]
+      },
+      {
+        "id": "IOC27",
+        "type": "IOC",
+        "text": "grastoonm3vides[.]com",
+        "links": [
+          "M1",
+          "Time8"
+        ]
+      },
+      {
+        "id": "IOC28",
+        "type": "IOC",
+        "text": "ccokies1cakes[.]com",
+        "links": [
+          "M1",
+          "Time6",
+          "Time8"
+        ]
+      },
+      {
+        "id": "IOC29",
+        "type": "IOC",
+        "text": "ccokies2mangoes[.]com",
+        "links": [
+          "M1",
+          "Time6",
+          "Time8"
+        ]
+      },
+      {
+        "id": "IOC30",
+        "type": "IOC",
+        "text": "ccokies3tomatoes[.]com",
+        "links": [
+          "M1",
+          "Time6",
+          "Time8"
+        ]
+      },
+      {
+        "id": "IOC31",
+        "type": "IOC",
+        "text": "m1tis-apicookies[.]com",
+        "links": [
+          "M1",
+          "Time5"
+        ]
+      },
+      {
+        "id": "IOC32",
+        "type": "IOC",
+        "text": "m2fes-apicookies[.]com",
+        "links": [
+          "M1",
+          "Time5"
+        ]
+      },
+      {
+        "id": "IOC33",
+        "type": "IOC",
+        "text": "m3mas-apicookies[.]com",
+        "links": [
+          "M1",
+          "Time6"
+        ]
+      },
+      {
+        "id": "IOC34",
+        "type": "IOC",
+        "text": "winss0conect[.]click",
+        "links": [
+          "M1",
+          "Time7",
+          "Time5"
+        ]
+      },
+      {
+        "id": "IOC35",
+        "type": "IOC",
+        "text": "winstnet80nss[.]cfd",
+        "links": [
+          "M1",
+          "Time7",
+          "Time5"
+        ]
+      },
+      {
+        "id": "IOC36",
+        "type": "IOC",
+        "text": "tenetur[.]top",
+        "links": [
+          "M1",
+          "Time9",
+          "Time7"
+        ]
+      },
+      {
+        "id": "Time9",
+        "type": "Time Event",
+        "text": "2024-06",
+        "links": [
+          "IOC36",
+          "IOC37"
+        ]
+      },
+      {
+        "id": "IOC37",
+        "type": "IOC",
+        "text": "tenetur[.]xyz",
+        "links": [
+          "M1",
+          "Time9",
+          "Time7"
+        ]
+      },
+      {
+        "id": "IOC38",
+        "type": "IOC",
+        "text": "hypexfinancial[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC39",
+        "type": "IOC",
+        "text": "voltampereactive[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC40",
+        "type": "IOC",
+        "text": "planchereserver[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC41",
+        "type": "IOC",
+        "text": "thirdmandomavis[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC42",
+        "type": "IOC",
+        "text": "fourthmanservice[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC43",
+        "type": "IOC",
+        "text": "sithchibb[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC44",
+        "type": "IOC",
+        "text": "copelustration[.]xyz",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC45",
+        "type": "IOC",
+        "text": "copefood[.]xyz",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC46",
+        "type": "IOC",
+        "text": "seven-oranges[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC47",
+        "type": "IOC",
+        "text": "onemanforest[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC48",
+        "type": "IOC",
+        "text": "twomancake[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC49",
+        "type": "IOC",
+        "text": "threemanshop[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC50",
+        "type": "IOC",
+        "text": "fourmanchurch[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC51",
+        "type": "IOC",
+        "text": "fivemanchool[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC52",
+        "type": "IOC",
+        "text": "sixmanteams[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC53",
+        "type": "IOC",
+        "text": "sevenmanjungle[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC54",
+        "type": "IOC",
+        "text": "88mansession[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC55",
+        "type": "IOC",
+        "text": "fiveradio-newbam[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC56",
+        "type": "IOC",
+        "text": "nine9manforest[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC57",
+        "type": "IOC",
+        "text": "10decadesmen[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC58",
+        "type": "IOC",
+        "text": "11cyclesforest[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC59",
+        "type": "IOC",
+        "text": "1messisnfarm[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC60",
+        "type": "IOC",
+        "text": "2moniunesson[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC61",
+        "type": "IOC",
+        "text": "3alphabetjay[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC62",
+        "type": "IOC",
+        "text": "4sessionmoon[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC63",
+        "type": "IOC",
+        "text": "5poleanalhy[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC64",
+        "type": "IOC",
+        "text": "6treesmangle[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC65",
+        "type": "IOC",
+        "text": "7motionmansa[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC66",
+        "type": "IOC",
+        "text": "8boomandool[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC67",
+        "type": "IOC",
+        "text": "9cantronnfit[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC68",
+        "type": "IOC",
+        "text": "10trioneyue8ss[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "IOC69",
+        "type": "IOC",
+        "text": "11beamgools[.]com",
+        "links": [
+          "M1",
+          "Time4"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "67_1",
+    "source_text": "Operation Cobalt Whisper: Threat Actor Targets Multiple Industries Across Hong Kong and Pakistan. Introduction. SEQRITE Labs APT-Team has recently uncovered a campaign targeting various industries such as the Defense Sector in Pakistan and predominantly researchers from Hong Kong. Tracked as Operation Cobalt Whisper, the entire campaign heavily leverages the use of a post-exploitation tool Cobalt Strike, which is deployed using obfuscated VBScript. A total of 20 infection chains have been identified so far along with additional individual samples, where 18 of them target Hong Kong and two target Pakistan where over 30 decoy files have been identified. In this blog, we will explore the technical details of one of the campaigns we encountered during our initial analysis and examine the various stages of the infection chain, starting with a deep dive into the decoy documents. We will then look into the common Tactics, Techniques, and Procedures (TTPs), such as the use of malicious VBScript and LNK payloads employed by this threat actor across most campaigns. These methods facilitate the in-memory execution of the Cobalt Strike implant, which is delivered alongside these lures in an archive file. Key Targets. Industries Affected. Defense Industry. Electrotechnical Engineering. Energy (Hydropower, Renewable Energy). Civil Aviation. Environmental Engineering. Academia and Research Institutions. Medical Science Institutions. Cybersecurity Researchers. Geographical Focus Hong Kong. Pakistan. Initial Findings. Recently, on 9th of September 2024, our team found a malicious RAR archive, which surfaced both on various sources like VirusTotal, where the RAR has been used as preliminary source of infection, containing multiple decoys with PDF and LNK extensions and a final Cobalt Strike implant. This was also found by other threat researchers as well. The RAR archive contains a malicious LNK named, “附件1：《2024年度中国电工技术学会科学技术奖推荐提名书》（技术发明奖和科技进步奖）填报说明(2024年8月新版).pdf.lnk”, which is responsible for execution of another malicious batch script named as O365.vbs. The VBScript is mostly responsible for decoding the Cobalt Strike beacon on disk, known as cache.bak, this is further executed, which connects back to the command-and-control server. Let us look into the two decoy documents. Infection Chain. Looking into the decoy-document – I. Upon looking into the first decoy document known as subscription.db, it turns out that this lure is linked to the Electronic Society of China, focused on nominations for the award ceremony. The contents and the entire decoy confirm that this PDF serves as a comprehensive guideline for the application and nomination process for the China Electrical Engineering Society Science and Technology Award. It outlines the necessary documentation, structure, and specific requirements for submitting a project, including details on technological innovations, evaluations, application promotion, and economic and social benefits. The decoy also mentions some interesting guidelines for the current project for nomination, in case it has received other awards too. The document concludes with guidelines for researchers on submitting essential documents that validate the legitimacy and credibility of their research. This includes items such as Peer Expert Recommendation Letters, photographs, and other relevant information, including specifications for video format and additional submission guidelines. Now, let us look into the other decoy document. Looking into the decoy-document – II. The second document, titled 附件2：《中国电工技术学会科学技术奖励办法》（2024年4月修订.pdf translates to “Attachment 2: Regulations on Scientific and Technological Awards of the China Electrotechnical Society (Revised April 2024)”, it is clear that it is closely related to the same theme as the first document. This document also focuses on the purpose of the award ceremony, detailing various awards and emphasizing the overall societal improvement and growth achieved through these award ceremonies. The decoy mentions various awards like the Technology Invention Award, Scientific & Technological Progress Award, and the various criteria like someone building a Major Engineering Project and much more, it also mentions about other award known as Gaojingde Scientific and Technological Achievement Award which aims to inspire and encourage contributions to the Electrical Engineering field. The document concludes with adhering guidelines on revocation of awards, in case it is found that any improper means have been used to obtain the award, well the last thing which is mentioned in this decoy is about various regulations maintained by Chinese Electrical Engineering Society and they are responsible for the interpretation of the regulations. Overall, this lure document serves as a guideline for the entire process of evaluation, types of awards, and much more under transparency in recognizing the achievements in the electrical engineering domain. Technical Analysis. We will divide our analysis into two main sections. First, we will examine the malicious LNK and VBScript components utilized by the threat actor across the campaigns. Second, we will delve into the malicious Cobalt Strike implant and extract its configuration details. Our research has uncovered more than 18 distinct infection chains linked to this threat actor. In this blog, we will focus specifically on one of these campaigns that targets electrotechnical researchers in Hong Kong. This detailed exploration will shed light on the methodologies employed and provide insights into the threat actor’s tactics within this particular campaign. Stage 1 – Malicious LNK Script & VBScript. The RAR contains an LNK known as 附件1：《2024年度中国电工技术学会科学技术奖推荐提名书》（技术发明奖和科技进步奖）填报说明(2024年8月新版).pdf.lnk, upon exploring the it became quite evident that the sole purpose of the LNK is just to run the malicious VBScript O365.vbs using a Windows Utility known as wscript.exe. Upon analyzing the malicious VBScript, we found the following.",
+    "entities": [
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Hong Kong",
+        "links": [
+          "IND2",
+          "MET2"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Pakistan",
+        "links": [
+          "IND1",
+          "MET3"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "SEQRITE Labs APT-Team",
+        "links": [
+          "Time1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "Defense Sector",
+        "links": [
+          "LOC2"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "researchers",
+        "links": [
+          "LOC1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Cobalt Strike",
+        "links": [
+          "MT1",
+          "MT2",
+          "EV1",
+          "MET1",
+          "MET4",
+          "AP1",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "Time1"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "Malware Type",
+        "text": "post-exploitation tool",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "Evasion Technique",
+        "text": "obfuscated",
+        "links": [
+          "M1",
+          "PL1"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "Programming Language",
+        "text": "VBScript",
+        "links": [
+          "EV1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "20 infection chains",
+        "links": [
+          "M1",
+          "MET2",
+          "MET3"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "18",
+        "links": [
+          "MET1",
+          "LOC1"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "two",
+        "links": [
+          "MET1",
+          "LOC2"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "30 decoy files",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "in-memory execution",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "Malware Type",
+        "text": "implant",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "Defense Industry",
+        "links": []
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "Electrotechnical Engineering",
+        "links": []
+      },
+      {
+        "id": "IND5",
+        "type": "Industry",
+        "text": "Energy",
+        "links": []
+      },
+      {
+        "id": "IND6",
+        "type": "Industry",
+        "text": "Hydropower",
+        "links": []
+      },
+      {
+        "id": "IND7",
+        "type": "Industry",
+        "text": "Renewable Energy",
+        "links": []
+      },
+      {
+        "id": "IND8",
+        "type": "Industry",
+        "text": "Civil Aviation",
+        "links": []
+      },
+      {
+        "id": "IND9",
+        "type": "Industry",
+        "text": "Environmental Engineering",
+        "links": []
+      },
+      {
+        "id": "IND10",
+        "type": "Industry",
+        "text": "Academia and Research Institutions",
+        "links": []
+      },
+      {
+        "id": "IND11",
+        "type": "Industry",
+        "text": "Medical Science Institutions",
+        "links": []
+      },
+      {
+        "id": "IND12",
+        "type": "Industry",
+        "text": "Cybersecurity Researchers",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "Time Event",
+        "text": "September 2024",
+        "links": [
+          "R1",
+          "M1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "VirusTotal",
+        "links": []
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "text": "附件1：《2024年度中国电工技术学会科学技术奖推荐提名书》（技术发明奖和科技进步奖）填报说明(2024年8月新版).pdf.lnk",
+        "links": [
+          "M1",
+          "Time2"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "中国电工技术学会",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "Time Event",
+        "text": "2024年8月",
+        "links": [
+          "IOC1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "text": "O365.vbs",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "text": "cache.bak",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "wscript.exe",
+        "links": []
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "text": "subscription.db",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Electronic Society of China",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "China Electrical Engineering Society",
+        "links": []
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "text": "附件2：《中国电工技术学会科学技术奖励办法》（2024年4月修订.pdf",
+        "links": [
+          "Time3",
+          "Time4"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "Time Event",
+        "text": "2024年4月",
+        "links": [
+          "IOC5"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "Time Event",
+        "text": "April 2024",
+        "links": [
+          "IOC5"
+        ]
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "China Electrotechnical Society",
+        "links": []
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Chinese Electrical Engineering Society",
+        "links": []
+      },
+      {
+        "id": "IND13",
+        "type": "Industry",
+        "text": "electrotechnical researchers",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "67_2",
+    "source_text": "In this blog, we will focus specifically on one of these campaigns that targets electrotechnical researchers in Hong Kong. This detailed exploration will shed light on the methodologies employed and provide insights into the threat actor’s tactics within this particular campaign. Stage 1 – Malicious LNK Script & VBScript. The RAR contains an LNK known as 附件1：《2024年度中国电工技术学会科学技术奖推荐提名书》（技术发明奖和科技进步奖）填报说明(2024年8月新版).pdf.lnk, upon exploring the it became quite evident that the sole purpose of the LNK is just to run the malicious VBScript O365.vbs using a Windows Utility known as wscript.exe. Upon analyzing the malicious VBScript, we found the following. ① The initial part of the script mimics a utility for managing and generating compressed cabinets from an MSI database, which can be useful for software distribution and installation processes. ② Next, there is a variable known as ElZn, which contains the encoded contents, which further on decoding turns out of another VBScript. ③ The decoded VBScript renames the backup cache.bak found in the RAR which was delivered to the target to sigverif.exe and moves subscription.db to a specified destination based on the decoded name. It copies the sigverif.exe to a temporary folder and then deletes the original to remove its presence. The script executes both the renamed executable and the copied version in the temporary folder, indicating an intention to perform actions silently in the background. Additionally, it creates a scheduled task named WpnUserService_x64 to run sigverif.exe every 59 minutes. Finally, the script deletes itself after execution. ④ Finally, post execution of this VBScript, which performs the persistence, there is some additional garbage code which is completely irrelevant. Now, in this section it is clearly evident that this LNK which is responsible for running the VBScript, which was rename the Cobalt Strike Implant and further create a scheduled task. We will look into the Cobalt Strike Beacon in the next section. Stage 2 – Malicious Cobalt Strike Beacon. Upon analysis, we found that the cache.bak which was basically renamed as SigVerifier.exe, turns out to be a 32-bit executable. Now, upon analyzing the binary, we found that this is basically a Cobalt Strike Beacon which is trying to connect to the C2 server. As, there are various research on fundamentals of Cobalt Strike implant, we will not touch into the concepts like Jitter, C2 Uri and other fundamentals. Next, we went ahead and extracted the configurations. The beacon configuration extracted from the implant are as follows: Extracted Beacon Configuration: BeaconType: HTTPS Port: 443 SleepTime: 60000 Jitter: 10 C2 Server: 139[.]155[.]190[.]84 Malleable_C2_Instructions: Base64 URL-safe decode. Spawnto_x86: %windir%\\\\syswow64\\\\dllhost.exe Spawnto_x64: %windir%\\\\sysnative\\\\dllhost.exe HostHeader: service-a8vp3r65-1319584009[.]cd[.]tencentapigw[.]com Therefore, above is the extracted configuration from the malicious Cobalt Strike Beacon, next we will look into hunting similar samples and look into similar infrastructure hosted by the threat actor. Hunting and Infrastructure. In this section, we will discuss how we uncovered additional campaigns by leveraging a simple artifact: the threat actor’s consistent use of the name ImeBroker.exe for different Cobalt Strike implants across all campaigns. Originally, ImeBroker.exe is a legitimate Windows utility related to language input, specifically managing Input Method Editors (IME) that allow users to type in languages with complex scripts. While reverse-engineering the implant, we discovered a suspicious code segment. Using this segment we identified a total of 14 samples with similar names and identical binary sizes, all deployed by the threat actor as Cobalt Strike beacons with compilation timestamp “Compilation Timestamp: 2015-07-10 03:27:31“ and delivered via different lures. Additionally, going by configurations, we found 21 more Cobalt Strike beacons with similar configurations. This pattern highlights the threat actor’s widespread use of consistent naming and configurations across multiple campaigns. Another artefact, we used while hunting this threat actor was machine IDs present in multiple LNKs, which were common across campaigns targeting Hong Kong & Islamabad. The ID laptop-g5qalv96 triggers cscript.exe unlike the others that uses wscript.exe to execute the VBS. Based on this ID, two campaigns with Pakistan-based lures have been found. Another related ID desktop-727otfd triggers explorer.exe to open “PressMe.pdf” which is found in multiple archive files of this campaign. An interesting file path is present as well: “C:\\LLVM\\bin\\LnkFishing\\.asset\\.asset.pdf“. We, will look into some set of interesting campaigns and their decoys linked to the Cobalt Strike beacons, that we have found. Campaign 1: Targeting Defense industry. We found this lure along with one of the Cobalt Strike beacons, which seems to be an evaluation of a research paper focusing on proposed theoretical framework in military operations. Campaign 2: Targeting Electro-technical Researchers. We found another lure which discusses about critics on a research paper, which focuses on modeling and simulation of a power generation system, mentioning Ebsilon software and CFETR [China Fusion Engineering Test Reactor]. Campaign 3: Targeting Electronic Engineering Education Industry. Well, upon extracting a RAR based on our hunting known as 博士后申请- 王玉玺-华中科技大学-电气与电子工程-博士 which translates to Postdoctoral Application – Wang Yuxi – Huazhong University of Science and Technology – Electrical and Electronic Engineering – PhD in English, we found that the threat actor had been targeting the victim by using lures of postdoctoral application profiles of individuals. Campaign 4: Targeting Defense Industry of Pakistan. Upon looking into this lure, we found out that the lure is basically targeting Pakistani Defense Industry, the lure contains data on information about the upcoming exhibition in Pakistan in November 2024. Other interesting campaigns We also found these interesting lures from campaigns targeting Pakistani Military Academy & Chinese Cybersecurity Researchers mimicking CNCERT, well last but not the least, we also found that the threat actor also targets medical institutes based out of China. Based on the beacons of all these similar implants, we found most of this samples connect to the similar Command & Control server with exactly the same ASN5090 registered with Tencent as shown below: A huge set of host headers have been identified that are linked to Tencent (*tencentapigw.com or *tencentcs.com). Conclusion. A new threat actor campaign has been uncovered that primarily focuses on the Defence and research sectors in South Asian nations, particularly targeting Pakistan and Hong Kong, with an increasing interest in India. Our analysis indicates a significant focus on engineering researchers, professors, and key entities in Hong Kong, Mainland China, and Pakistan. Leveraging sophisticated lures—such as decoy documents related to electrotechnical societies, energy infrastructure, civil aviation, and environmental engineering—this campaign strategically targets professionals in technical fields. The actor heavily relies on the post-exploitation tool Cobalt Strike to execute their operations, suggesting a methodical approach to cyber-espionage. Based on the tactics, techniques, and procedures (TTPs) employed in the campaign, including the consistent use of malicious LNKs, VBScript, and Cobalt Strike payloads, we can conclude that this threat actor has specifically targeted this group of victims since May 2024 based on timestamps. The scope and complexity of the campaign, coupled with the tailored lures, strongly suggest a targeted effort by an APT group to compromise sensitive research and intellectual property in these industries. It is recommended to take necessary precautions to stay protected – don’t click any unknown links or download suspicious attachments, update your anti-virus solutions and software systems, backup your data regularly and enable multi-factor authentication. SEQRITE Protection. Whisper.49086.GC. Whisper.49085.",
+    "entities": [
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "electrotechnical researchers",
+        "links": [
+          "LOC1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Hong Kong",
+        "links": [
+          "IND1"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "text": "附件1：《2024年度中国电工技术学会科学技术奖推荐提名书》（技术发明奖和科技进步奖）填报说明(2024年8月新版).pdf.lnk",
+        "links": [
+          "IOC2",
+          "M1",
+          "ORG1",
+          "Time1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "中国电工技术学会",
+        "links": [
+          "IOC1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "Time Event",
+        "text": "2024年8月",
+        "links": [
+          "IOC1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "text": "O365.vbs",
+        "links": [
+          "IOC1",
+          "S2",
+          "M1",
+          "PL1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "wscript.exe",
+        "links": [
+          "IOC2"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "Programming Language",
+        "text": "VBScript",
+        "links": [
+          "IOC2"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "text": "cache.bak",
+        "links": [
+          "M1",
+          "IOC4",
+          "IOC7"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "text": "sigverif.exe",
+        "links": [
+          "IOC3",
+          "IOC7",
+          "M1",
+          "AP1",
+          "MET1",
+          "IOC6",
+          "EV1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "text": "subscription.db",
+        "links": []
+      },
+      {
+        "id": "EV1",
+        "type": "Evasion Technique",
+        "text": "deletes the original to remove its presence",
+        "links": [
+          "IOC4"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "scheduled task",
+        "links": [
+          "M1",
+          "IOC4",
+          "IOC6",
+          "MET1"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "text": "WpnUserService_x64",
+        "links": [
+          "AP1",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "59 minutes",
+        "links": [
+          "AP1",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "EV2",
+        "type": "Evasion Technique",
+        "text": "deletes itself after execution",
+        "links": []
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Cobalt Strike",
+        "links": [
+          "MT1",
+          "MT2",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC7",
+          "IOC8",
+          "IOC9",
+          "IOC10",
+          "IOC11",
+          "IOC12",
+          "AP1",
+          "ALG1",
+          "MET2",
+          "MET3",
+          "Time2",
+          "Time4",
+          "MIT3",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "Malware Type",
+        "text": "Implant",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "text": "SigVerifier.exe",
+        "links": [
+          "M1",
+          "IOC3",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "text": "139[.]155[.]190[.]84",
+        "links": [
+          "M1",
+          "IOC18"
+        ]
+      },
+      {
+        "id": "ALG1",
+        "type": "ALGORITHM",
+        "text": "Base64",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "text": "%windir%\\\\syswow64\\\\dllhost.exe",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "text": "%windir%\\\\sysnative\\\\dllhost.exe",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC11",
+        "type": "IOC",
+        "text": "service-a8vp3r65-1319584009[.]cd[.]tencentapigw[.]com",
+        "links": [
+          "M1",
+          "IOC19"
+        ]
+      },
+      {
+        "id": "IOC12",
+        "type": "IOC",
+        "text": "ImeBroker.exe",
+        "links": [
+          "M1",
+          "MET2"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "14 samples",
+        "links": [
+          "M1",
+          "IOC12"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "21",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "Time Event",
+        "text": "2015-07",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Islamabad",
+        "links": []
+      },
+      {
+        "id": "IOC13",
+        "type": "IOC",
+        "text": "laptop-g5qalv96",
+        "links": [
+          "S3",
+          "MET4"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "cscript.exe",
+        "links": [
+          "IOC13"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Pakistan",
+        "links": []
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "two campaigns",
+        "links": [
+          "IOC13"
+        ]
+      },
+      {
+        "id": "IOC14",
+        "type": "IOC",
+        "text": "desktop-727otfd",
+        "links": [
+          "S4",
+          "IOC15"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "explorer.exe",
+        "links": [
+          "IOC14",
+          "IOC15"
+        ]
+      },
+      {
+        "id": "IOC15",
+        "type": "IOC",
+        "text": "PressMe.pdf",
+        "links": [
+          "IOC14",
+          "S4"
+        ]
+      },
+      {
+        "id": "IOC16",
+        "type": "IOC",
+        "text": "C:\\\\LLVM\\\\bin\\\\LnkFishing\\\\.asset\\\\.asset.pdf",
+        "links": []
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "Defense industry",
+        "links": [
+          "LOC4",
+          "Time3"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "Electro-technical Researchers",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Ebsilon",
+        "links": []
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "Electronic Engineering Education Industry",
+        "links": [
+          "IOC17"
+        ]
+      },
+      {
+        "id": "IOC17",
+        "type": "IOC",
+        "text": "博士后申请-王玉玺-华中科技大学-电气与电子工程-博士",
+        "links": [
+          "IND4",
+          "ORG2",
+          "ORG3"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "华中科技大学",
+        "links": [
+          "IOC17",
+          "ORG3"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "Huazhong University of Science and Technology",
+        "links": [
+          "IOC17",
+          "ORG2"
+        ]
+      },
+      {
+        "id": "IND5",
+        "type": "Industry",
+        "text": "victim",
+        "links": []
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "Pakistani",
+        "links": [
+          "IND2",
+          "VIC1"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "Time Event",
+        "text": "November 2024",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "Pakistani Military Academy",
+        "links": [
+          "LOC4"
+        ]
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "Chinese",
+        "links": [
+          "IND6"
+        ]
+      },
+      {
+        "id": "IND6",
+        "type": "Industry",
+        "text": "Cybersecurity Researchers",
+        "links": [
+          "LOC5",
+          "ORG4"
+        ]
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "CNCERT",
+        "links": [
+          "IND6"
+        ]
+      },
+      {
+        "id": "IND7",
+        "type": "Industry",
+        "text": "medical institutes",
+        "links": [
+          "LOC6"
+        ]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "China",
+        "links": [
+          "IND7"
+        ]
+      },
+      {
+        "id": "IOC18",
+        "type": "IOC",
+        "text": "ASN5090",
+        "links": [
+          "IOC8",
+          "ORG5"
+        ]
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Tencent",
+        "links": [
+          "IOC18",
+          "IOC19",
+          "IOC20"
+        ]
+      },
+      {
+        "id": "IOC19",
+        "type": "IOC",
+        "text": "*tencentapigw.com",
+        "links": [
+          "ORG5",
+          "IOC11"
+        ]
+      },
+      {
+        "id": "IOC20",
+        "type": "IOC",
+        "text": "*tencentcs.com",
+        "links": [
+          "ORG5"
+        ]
+      },
+      {
+        "id": "IND8",
+        "type": "Industry",
+        "text": "Defence",
+        "links": []
+      },
+      {
+        "id": "IND9",
+        "type": "Industry",
+        "text": "research sectors",
+        "links": []
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "South Asian",
+        "links": []
+      },
+      {
+        "id": "LOC8",
+        "type": "Location",
+        "text": "India",
+        "links": []
+      },
+      {
+        "id": "IND10",
+        "type": "Industry",
+        "text": "engineering researchers",
+        "links": []
+      },
+      {
+        "id": "IND11",
+        "type": "Industry",
+        "text": "professors",
+        "links": []
+      },
+      {
+        "id": "LOC9",
+        "type": "Location",
+        "text": "Mainland China",
+        "links": []
+      },
+      {
+        "id": "IND12",
+        "type": "Industry",
+        "text": "energy infrastructure",
+        "links": []
+      },
+      {
+        "id": "IND13",
+        "type": "Industry",
+        "text": "civil aviation",
+        "links": []
+      },
+      {
+        "id": "IND14",
+        "type": "Industry",
+        "text": "environmental engineering",
+        "links": []
+      },
+      {
+        "id": "MT2",
+        "type": "Malware Type",
+        "text": "post-exploitation tool",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "Time Event",
+        "text": "May 2024",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation / Countermeasure",
+        "text": "enable multi-factor authentication",
+        "links": []
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation / Countermeasure",
+        "text": "backup your data regularly",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "SEQRITE",
+        "links": [
+          "MIT3",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "Mitigation / Countermeasure",
+        "text": "Whisper.49086.GC",
+        "links": [
+          "M1",
+          "R1"
+        ]
+      },
+      {
+        "id": "MIT4",
+        "type": "Mitigation / Countermeasure",
+        "text": "Whisper.49085",
+        "links": [
+          "M1",
+          "R1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "67_3",
+    "source_text": "It is recommended to take necessary precautions to stay protected – don’t click any unknown links or download suspicious attachments, update your anti-virus solutions and software systems, backup your data regularly and enable multi-factor authentication. SEQRITE Protection. Whisper.49086.GC. Whisper.49085. CobaltStrike. Authors. Sathwik Ram Prakki. Subhajeet Singha.",
+    "entities": [
+      {
+        "id": "MIT1",
+        "type": "Mitigation / Countermeasure",
+        "text": "backup your data regularly",
+        "links": []
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation / Countermeasure",
+        "text": "enable multi-factor authentication",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "SEQRITE",
+        "links": [
+          "MIT3",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "Mitigation / Countermeasure",
+        "text": "Whisper.49086.GC",
+        "links": [
+          "R1",
+          "M1"
+        ]
+      },
+      {
+        "id": "MIT4",
+        "type": "Mitigation / Countermeasure",
+        "text": "Whisper.49085",
+        "links": [
+          "R1",
+          "M1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "CobaltStrike",
+        "links": [
+          "MIT3",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "Sathwik Ram Prakki",
+        "links": []
+      },
+      {
+        "id": "R3",
+        "type": "Threat Researcher / Defender",
+        "text": "Subhajeet Singha",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "68_1",
+    "source_text": "4th November – Threat Intelligence Report. November 4, 2024 https://research.checkpoint.com/2024/4th-november-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 4th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Free, the second-largest telecom company in France, has been hit by a cyberattack resulting in unauthorized access to personal data associated with certain subscriber accounts. The incident surfaced following an attempted sale of stolen customer data on a cybercrime forum, impacting potentially up to 19 million customers. Although passwords and bank details were not compromised, Free is alerting affected users and has filed a complaint with local authorities. The San Joaquin County Superior Court has been impacted by a cyberattack resulting in widespread technical outages. The incident has disrupted access to court services, including public-facing applications and internal operations, affecting case management and public record systems. AEP, a German pharmaceutical wholesaler, suffered a ransomware attack leading to partial encryption of its IT systems, impacting medicine supplies to over 6,000 pharmacies. The company, headquartered in Bavaria, has disconnected affected systems and is working with external cybersecurity experts to address the incident. The Housing Authority of the City of Los Angeles (HACLA) has been targeted in a ransomware attack, with the Cactus ransomware gang claiming responsibility and alleging data theft of 861 GB, including personal, financial, and backup information. This incident marks the second cyberattack HACLA has faced in recent years, following an earlier breach by LockBit in 2023. Check Point Harmony Endpoint and Threat Emulation provide protection against this threat (Ransomware.Wins.Cactus.ta.*, Ransomware.Win.Cactus.*) Pro-Ukraine hacktivists “Ukrainian Cyber Alliance” allegedly launched a cyberattack on the parking payment system in Tver, Russia, as part of ongoing digital assaults amidst the conflict. The attack disrupted the city’s payment infrastructure, allowing residents to park for free for nearly two days. The French Ministry of Labor and Employment has reported a cyberattack on a service provider for its Local Missions network, which supports individuals aged 16 to 25 with employment and training. The breach, which occurred in October 2024, potentially exposed personal data, including names, birthdates, nationalities, and contact information, of young people registered in the program. Financial details, social security numbers, and identity documents were not compromised. Interbank, a major Peruvian financial institution, suffered a data breach in which sensitive customer data, including financial information, was reportedly exposed. The breach led to the unauthorized disclosure of personally identifiable information and account details. Investigations are ongoing to determine the extent of the compromised information and potential vulnerabilities exploited. VULNERABILITIES AND PATCHES Synology addressed two critical zero-day vulnerabilities (tracked together as CVE-2024-10443) discovered during the recent Pwn2Own Ireland 2024 competition. The flaws, dubbed RISK:STATION, affected Synology Photos and BeePhotos software and could allow remote code execution on exposed NAS devices. Patches were released within 48 hours due to the high risk of exploitation, urging users to update to secure their systems. QNAP has patched a critical zero-day SQL injection vulnerability (CVE-2024-50387), in its SMB Service, discovered at Pwn2Own Ireland 2024. The vulnerability was patched within a week, with updates available in SMB Service version 4.15.002 or later. A critical vulnerability in the AI Power Complete AI Pack WordPress plugin (CVE-2024-10392) is affecting approximately 10,000 WordPress websites. The flaw enables arbitrary file uploads, potentially allowing attackers to execute code on vulnerable sites. THREAT INTELLIGENCE REPORTS Check Point Research has published its September 2024 ransomware report, highlighting emerging trends in ransomware. Noted are the rapid rise of RansomHub, which accounted for 19% of ransomware victims this month, and a shift by groups like Meow towards data extortion over encryption. The report also shows Lockbit’s decline in activity, following law enforcement actions. Check Point Harmony Endpoint and Threat Emulation provide protection against this threat (Ransomware.Win.RansomHub; Ransomware.Wins.RansomHub.ta.*) The FBI, U.S. Treasury, and Israel National Cyber Directorate have issued joint advisory detailing updated tactics by the Iranian group Emennet Pasargad, also known as Aria Sepehr Ayandehsazan (ASA). This group, active in influence operations targeting events like the 2024 Summer Olympics, has utilized advanced methods such as fictitious hosting resellers, IP camera content harvesting, and interest in AI resources for cyber-enabled information operations. Researchers have conducted a five-year investigation into multiple China-based APT groups, including Volt Typhoon, APT31, and APT41/Winnti, focusing on their sophisticated attacks against Sophos network perimeter devices. The threat actors developed and deployed advanced TTPs, such as rootkits, UEFI bootkits, and backdoored Java classes, to compromise devices and target high-value entities in the Indo-Pacific, including government and critical infrastructure sectors. Researchers have identified that the Chinese threat actor, Storm-0940, has been using stolen credentials obtained through password spray attacks to access targeted systems. The actor operates through a covert network to obfuscate its activities, enabling access to sensitive data across various sectors. This campaign highlights the persistent and sophisticated approach of Storm-0940 in leveraging credential-based tactics.",
+    "entities": [
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "Free",
+        "links": [
+          "IND1",
+          "IMP1",
+          "MET1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "telecom",
+        "links": [
+          "VIC1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "France",
+        "links": []
+      },
+      {
+        "id": "IMP1",
+        "type": "Impact / Damage",
+        "text": "unauthorized access to personal data associated with certain subscriber accounts",
+        "links": [
+          "VIC1",
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "19 million customers",
+        "links": [
+          "VIC1",
+          "IMP1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "affected users",
+        "links": []
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "San Joaquin County Superior Court",
+        "links": [
+          "IMP2",
+          "IMP3"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "Impact / Damage",
+        "text": "widespread technical outages",
+        "links": [
+          "VIC2"
+        ]
+      },
+      {
+        "id": "IMP3",
+        "type": "Impact / Damage",
+        "text": "disrupted access to court services",
+        "links": [
+          "VIC2"
+        ]
+      },
+      {
+        "id": "VIC3",
+        "type": "Victim",
+        "text": "AEP",
+        "links": [
+          "IND3",
+          "LOC2",
+          "LOC3",
+          "MT1",
+          "IMP4",
+          "IMP5",
+          "MET2"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "German",
+        "links": [
+          "VIC3"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "pharmaceutical wholesaler",
+        "links": [
+          "VIC3"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "Malware Type",
+        "text": "ransomware",
+        "links": [
+          "VIC3",
+          "VIC4"
+        ]
+      },
+      {
+        "id": "IMP4",
+        "type": "Impact / Damage",
+        "text": "partial encryption of its IT systems",
+        "links": [
+          "VIC3"
+        ]
+      },
+      {
+        "id": "IMP5",
+        "type": "Impact / Damage",
+        "text": "impacting medicine supplies",
+        "links": [
+          "VIC3",
+          "MET2"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "6,000 pharmacies",
+        "links": [
+          "VIC3",
+          "IMP5"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Bavaria",
+        "links": [
+          "VIC3"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation / Countermeasure",
+        "text": "disconnected affected systems",
+        "links": [
+          "VIC3"
+        ]
+      },
+      {
+        "id": "VIC4",
+        "type": "Victim",
+        "text": "Housing Authority of the City of Los Angeles",
+        "links": [
+          "VIC5",
+          "T1",
+          "T2",
+          "MT1",
+          "IMP6",
+          "MET3",
+          "LOC4",
+          "Time1"
+        ]
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "Los Angeles",
+        "links": [
+          "VIC4"
+        ]
+      },
+      {
+        "id": "VIC5",
+        "type": "Victim",
+        "text": "HACLA",
+        "links": [
+          "VIC4",
+          "T1",
+          "T2"
+        ]
+      },
+      {
+        "id": "T1",
+        "type": "Threat Actor",
+        "text": "Cactus",
+        "links": [
+          "VIC4",
+          "VIC5",
+          "IMP6",
+          "MET3",
+          "M1",
+          "MIT2",
+          "MIT3"
+        ]
+      },
+      {
+        "id": "IMP6",
+        "type": "Impact / Damage",
+        "text": "data theft",
+        "links": [
+          "VIC4",
+          "T1",
+          "MET3"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "861 GB",
+        "links": [
+          "VIC4",
+          "T1",
+          "IMP6"
+        ]
+      },
+      {
+        "id": "T2",
+        "type": "Threat Actor",
+        "text": "LockBit",
+        "links": [
+          "VIC4",
+          "VIC5",
+          "Time1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "Time Event",
+        "text": "2023",
+        "links": [
+          "T2",
+          "VIC4"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Check Point Harmony Endpoint",
+        "links": [
+          "S2",
+          "MIT2",
+          "MIT3",
+          "MIT5",
+          "MIT6"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Threat Emulation",
+        "links": [
+          "S1",
+          "MIT2",
+          "MIT3",
+          "MIT5",
+          "MIT6"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation / Countermeasure",
+        "text": "Ransomware.Wins.Cactus.ta.*",
+        "links": [
+          "S1",
+          "S2",
+          "M1",
+          "T1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Cactus",
+        "links": [
+          "T1",
+          "MIT2",
+          "MIT3"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "Mitigation / Countermeasure",
+        "text": "Ransomware.Win.Cactus.*",
+        "links": [
+          "S1",
+          "S2",
+          "M1",
+          "T1"
+        ]
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "Pro-Ukraine",
+        "links": [
+          "T3"
+        ]
+      },
+      {
+        "id": "T3",
+        "type": "Threat Actor",
+        "text": "Ukrainian Cyber Alliance",
+        "links": [
+          "LOC5",
+          "VIC6",
+          "IMP7",
+          "IMP8",
+          "Time2"
+        ]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "Tver",
+        "links": []
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "Russia",
+        "links": []
+      },
+      {
+        "id": "VIC6",
+        "type": "Victim",
+        "text": "parking payment system",
+        "links": [
+          "T3",
+          "IMP7",
+          "IMP8",
+          "Time2"
+        ]
+      },
+      {
+        "id": "IMP7",
+        "type": "Impact / Damage",
+        "text": "disrupted the city's payment infrastructure",
+        "links": [
+          "T3",
+          "VIC6"
+        ]
+      },
+      {
+        "id": "IMP8",
+        "type": "Impact / Damage",
+        "text": "allowing residents to park for free",
+        "links": [
+          "T3",
+          "VIC6",
+          "Time2"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "Time Event",
+        "text": "two days",
+        "links": [
+          "T3",
+          "VIC6",
+          "IMP8"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "French Ministry of Labor and Employment",
+        "links": [
+          "VIC7"
+        ]
+      },
+      {
+        "id": "VIC7",
+        "type": "Victim",
+        "text": "service provider",
+        "links": [
+          "ORG1",
+          "IMP9",
+          "Time3"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "Time Event",
+        "text": "October 2024",
+        "links": [
+          "VIC7",
+          "IMP9"
+        ]
+      },
+      {
+        "id": "IMP9",
+        "type": "Impact / Damage",
+        "text": "exposed personal data",
+        "links": [
+          "VIC7",
+          "Time3"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "young people",
+        "links": []
+      },
+      {
+        "id": "VIC8",
+        "type": "Victim",
+        "text": "Interbank",
+        "links": [
+          "LOC8",
+          "IND5",
+          "IMP10"
+        ]
+      },
+      {
+        "id": "LOC8",
+        "type": "Location",
+        "text": "Peruvian",
+        "links": [
+          "VIC8"
+        ]
+      },
+      {
+        "id": "IND5",
+        "type": "Industry",
+        "text": "financial institution",
+        "links": [
+          "VIC8"
+        ]
+      },
+      {
+        "id": "IMP10",
+        "type": "Impact / Damage",
+        "text": "unauthorized disclosure of personally identifiable information and account details",
+        "links": [
+          "VIC8"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Synology",
+        "links": [
+          "S3",
+          "S4",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "two",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-10443",
+        "links": [
+          "ORG2",
+          "S3",
+          "S4",
+          "V2",
+          "AP1",
+          "MET4",
+          "Time4"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "RISK:STATION",
+        "links": [
+          "ORG2",
+          "S3",
+          "S4",
+          "V1",
+          "AP1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Synology Photos",
+        "links": [
+          "ORG2",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "BeePhotos",
+        "links": [
+          "ORG2",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "remote code execution",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "Time Event",
+        "text": "48 hours",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "IND6",
+        "type": "Industry",
+        "text": "users",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "QNAP",
+        "links": [
+          "S5",
+          "V3",
+          "V4",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "SQL injection vulnerability",
+        "links": [
+          "V4",
+          "S5",
+          "ORG3",
+          "MIT4",
+          "Time5"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-50387",
+        "links": [
+          "V3",
+          "S5",
+          "ORG3",
+          "MIT4",
+          "Time5"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "SMB Service",
+        "links": [
+          "V3",
+          "V4",
+          "ORG3",
+          "MIT4"
+        ]
+      },
+      {
+        "id": "Time5",
+        "type": "Time Event",
+        "text": "a week",
+        "links": [
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "id": "MIT4",
+        "type": "Mitigation / Countermeasure",
+        "text": "4.15.002",
+        "links": [
+          "S5",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "AI Power Complete AI Pack",
+        "links": [
+          "V5",
+          "V6",
+          "S7"
+        ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "WordPress",
+        "links": [
+          "V5",
+          "V6",
+          "S6",
+          "MET5"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-10392",
+        "links": [
+          "S6",
+          "S7",
+          "V6",
+          "MET5"
+        ]
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "10,000 WordPress websites",
+        "links": [
+          "V5",
+          "S7"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "arbitrary file uploads",
+        "links": [
+          "V5",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "Check Point Research",
+        "links": [
+          "T4",
+          "T5",
+          "Time6"
+        ]
+      },
+      {
+        "id": "Time6",
+        "type": "Time Event",
+        "text": "September 2024",
+        "links": [
+          "R1",
+          "T4",
+          "MET6"
+        ]
+      },
+      {
+        "id": "T4",
+        "type": "Threat Actor",
+        "text": "RansomHub",
+        "links": [
+          "R1",
+          "MET6",
+          "M2",
+          "MIT5",
+          "MIT6",
+          "Time6"
+        ]
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "19%",
+        "links": [
+          "T4",
+          "Time6"
+        ]
+      },
+      {
+        "id": "T5",
+        "type": "Threat Actor",
+        "text": "Meow",
+        "links": [
+          "R1",
+          "AP2"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "Attack Pattern",
+        "text": "data extortion",
+        "links": [
+          "T5"
+        ]
+      },
+      {
+        "id": "T6",
+        "type": "Threat Actor",
+        "text": "Lockbit",
+        "links": []
+      },
+      {
+        "id": "MIT5",
+        "type": "Mitigation / Countermeasure",
+        "text": "Ransomware.Win.RansomHub",
+        "links": [
+          "S1",
+          "S2",
+          "M2",
+          "T4"
+        ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "RansomHub",
+        "links": [
+          "T4",
+          "MIT5",
+          "MIT6"
+        ]
+      },
+      {
+        "id": "MIT6",
+        "type": "Mitigation / Countermeasure",
+        "text": "Ransomware.Wins.RansomHub.ta.*",
+        "links": [
+          "S1",
+          "S2",
+          "M2",
+          "T4"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "FBI",
+        "links": [
+          "R3",
+          "R4",
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "Threat Researcher / Defender",
+        "text": "U.S. Treasury",
+        "links": [
+          "R2",
+          "R4",
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "Threat Researcher / Defender",
+        "text": "Israel National Cyber Directorate",
+        "links": [
+          "R2",
+          "R3",
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "LOC9",
+        "type": "Location",
+        "text": "Iranian",
+        "links": [
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "T7",
+        "type": "Threat Actor",
+        "text": "Emennet Pasargad",
+        "links": [
+          "T8",
+          "T9",
+          "LOC9",
+          "R2",
+          "R3",
+          "R4",
+          "AP3",
+          "AP4"
+        ]
+      },
+      {
+        "id": "T8",
+        "type": "Threat Actor",
+        "text": "Aria Sepehr Ayandehsazan",
+        "links": [
+          "T7",
+          "T9",
+          "LOC9",
+          "R2",
+          "R3",
+          "R4",
+          "AP3",
+          "AP4"
+        ]
+      },
+      {
+        "id": "T9",
+        "type": "Threat Actor",
+        "text": "ASA",
+        "links": [
+          "T7",
+          "T8",
+          "LOC9",
+          "R2",
+          "R3",
+          "R4",
+          "AP3",
+          "AP4"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "Attack Pattern",
+        "text": "fictitious hosting resellers",
+        "links": [
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "Attack Pattern",
+        "text": "IP camera content harvesting",
+        "links": [
+          "T7",
+          "T8",
+          "T9"
+        ]
+      },
+      {
+        "id": "Time7",
+        "type": "Time Event",
+        "text": "five-year",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      {
+        "id": "LOC10",
+        "type": "Location",
+        "text": "China-based",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      {
+        "id": "T10",
+        "type": "Threat Actor",
+        "text": "Volt Typhoon",
+        "links": [
+          "LOC10",
+          "T11",
+          "T12",
+          "T13",
+          "VIC9",
+          "MT2",
+          "MT3",
+          "MT4",
+          "LOC11",
+          "Time7"
+        ]
+      },
+      {
+        "id": "T11",
+        "type": "Threat Actor",
+        "text": "APT31",
+        "links": [
+          "LOC10",
+          "T10",
+          "T12",
+          "T13",
+          "VIC9",
+          "MT2",
+          "MT3",
+          "MT4",
+          "LOC11",
+          "Time7"
+        ]
+      },
+      {
+        "id": "T12",
+        "type": "Threat Actor",
+        "text": "APT41",
+        "links": [
+          "LOC10",
+          "T10",
+          "T11",
+          "T13",
+          "VIC9",
+          "MT2",
+          "MT3",
+          "MT4",
+          "LOC11",
+          "Time7"
+        ]
+      },
+      {
+        "id": "T13",
+        "type": "Threat Actor",
+        "text": "Winnti",
+        "links": [
+          "LOC10",
+          "T10",
+          "T11",
+          "T12",
+          "VIC9",
+          "MT2",
+          "MT3",
+          "MT4",
+          "LOC11",
+          "Time7"
+        ]
+      },
+      {
+        "id": "VIC9",
+        "type": "Victim",
+        "text": "Sophos network perimeter devices",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "Malware Type",
+        "text": "rootkits",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "VIC9"
+        ]
+      },
+      {
+        "id": "MT3",
+        "type": "Malware Type",
+        "text": "UEFI bootkits",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "VIC9"
+        ]
+      },
+      {
+        "id": "MT4",
+        "type": "Malware Type",
+        "text": "backdoored Java classes",
+        "links": [
+          "PL1",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "VIC9"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "Programming Language",
+        "text": "Java",
+        "links": [
+          "MT4"
+        ]
+      },
+      {
+        "id": "LOC11",
+        "type": "Location",
+        "text": "Indo-Pacific",
+        "links": [
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      {
+        "id": "IND7",
+        "type": "Industry",
+        "text": "government",
+        "links": []
+      },
+      {
+        "id": "IND8",
+        "type": "Industry",
+        "text": "critical infrastructure",
+        "links": []
+      },
+      {
+        "id": "LOC12",
+        "type": "Location",
+        "text": "Chinese",
+        "links": [
+          "T14"
+        ]
+      },
+      {
+        "id": "T14",
+        "type": "Threat Actor",
+        "text": "Storm-0940",
+        "links": [
+          "LOC12",
+          "AP5",
+          "EV1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "Attack Pattern",
+        "text": "password spray",
+        "links": [
+          "T14"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "Evasion Technique",
+        "text": "covert network",
+        "links": [
+          "T14"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "69_1",
+    "source_text": "PTZOptics cameras zero-days actively exploited in the wild. Pierluigi Paganini November 02, 2024 Hackers are exploiting two zero-day vulnerabilities, tracked as CVE-2024-8956 and CVE-2024-8957, in PTZOptics cameras. Threat actors are attempting to exploit two zero-day vulnerabilities, tracked as CVE-2024-8956 and CVE-2024-8957, in PTZOptics pan-tilt-zoom (PTZ) live streaming cameras, GretNoise researchers warn. GreyNoise discovered the two flaws while investigating the use of an exploit detected by its LLM-powered threat-hunting tool Sift. The company discovered the zero-day vulnerabilities in IoT live-streaming cameras, used in industrial operations, healthcare, and other sensitive environments. The attacker used automated, wide-scale reconnaissance to deploy the exploit. GreyNoise worked with VulnCheck to disclose the two vulnerabilities responsibly. “The vulnerabilities impact NDI-enabled pan-tilt-zoom (PTZ) cameras from multiple manufacturers. Affected devices use VHD PTZ camera firmware < 6.3.40 used in PTZOptics, Multicam Systems SAS, and SMTAV Corporation devices based on Hisilicon Hi3516A V600 SoC V60, V61, and V63.” reads the analysis published by GreyNoise. “These cameras, which feature an embedded web server allowing for direct access by web browser, are reportedly deployed in environments where reliability and privacy are crucial” CVE-2024-8956 (CVSS score of 9.1) is an inadequate authentication mechanisms that could allow an attacker to access sensitive information like usernames, MD5 password hashes, and configuration data. CVE-2024-8957 (CVSS score of CVSS 7.2) is an OS Command Injection. An attacker could trigger this with CVE-2024-8956 to execute arbitrary OS commands on the affected cameras, potentially allowing an attacker to seize full control of the system. An attacker could exploit the flaw to fully take over devices, view or alter video feeds, and compromise sensitive sessions like business meetings or telehealth. Compromised cameras could be added to botnets and use them to perform denial-of-service attacks. Attackers can also trigger flaws to extract network details to infiltrate connected systems, increasing the risk of data breaches and ransomware attacks. Additionally, attackers could misconfigure or disable cameras entirely, disrupting operations in industrial and other sensitive settings. GreyNoise also observed an instance of an attack using wget to download a shell script for reverse shell access. “Organizations using VHD PTZ camera firmware < 6.3.40 used in PTZOptics, Multicam Systems SAS, and SMTAV Corporation devices based on Hisilicon Hi3516A V600 SoC V60, V61, and V63 should take immediate action to patch the discovered vulnerabilities and secure their systems.  VulnCheck alerted affected manufacturers to the flaws, only receiving a response from PTZOptics. The manufacturer released firmware updates addressing these flaws.” concludes the report. Pierluigi Paganini (SecurityAffairs – hacking, PTZOptics cameras)",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-8956",
+        "links": [
+          "V2",
+          "V3",
+          "ORG1",
+          "S2",
+          "R2",
+          "R3",
+          "AP1",
+          "AP2",
+          "MET1"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-8957",
+        "links": [
+          "V1",
+          "V4",
+          "ORG1",
+          "S2",
+          "R2",
+          "R3",
+          "AP1",
+          "AP2",
+          "MET2"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "PTZOptics",
+        "links": [
+          "V1",
+          "V2",
+          "S2",
+          "ORG2",
+          "ORG3"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "GretNoise",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "Threat Researcher / Defender",
+        "text": "GreyNoise",
+        "links": [
+          "V1",
+          "V2",
+          "S1",
+          "R4"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Sift",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "industrial operations",
+        "links": []
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "healthcare",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "automated, wide-scale reconnaissance",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "Threat Researcher / Defender",
+        "text": "VulnCheck",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "VHD PTZ camera firmware",
+        "links": [
+          "V1",
+          "V2",
+          "ORG1",
+          "ORG2",
+          "ORG3"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Multicam Systems SAS",
+        "links": [
+          "S2",
+          "ORG1",
+          "ORG3"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "SMTAV Corporation",
+        "links": [
+          "S2",
+          "ORG1",
+          "ORG2"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "inadequate authentication mechanisms",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score of 9.1",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "ALG1",
+        "type": "ALGORITHM",
+        "text": "MD5",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "CVSS score of CVSS 7.2",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "OS Command Injection",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "Attack Pattern",
+        "text": "execute arbitrary OS commands",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "wget",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "Attack Pattern",
+        "text": "reverse shell",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "70_1",
+    "source_text": "Security Affairs newsletter Round 496 by Pierluigi Paganini – INTERNATIONAL EDITION. Pierluigi Paganini November 03, 2024 International Press – Newsletter Cybercrime Italy police arrest four over alleged illegal database access, source says Free, France’s second-largest telecoms company, confirms being hit by cyberattack The Crime Messenger: How Sky ECC Phones Became a Tool of the Criminal Trade Attackers Target Crypto Wallets Using Codeless Webflow Phishing Pages Operation Magnus Cryptocurrency Enthusiasts Targeted in Multi-Vector Supply Chain Attack Ex-Disney worker accused of hacking computer menus to add profanities, errors Malware EIW — ESET Israel Wiper — used in active attacks targeting Israeli orgs ESET Online Scanner for Redline and META Massive PSAUX ransomware attack targets 22,000 CyberPanel instances LightSpy: Implant for iOS Pygmy Goat Hacking Protect AI’s October 2024 Vulnerability Report An analysis of the Keycloak authentication system Anthropic flags AI’s potential to ‘automate sophisticated destructive cyber attacks’ Lottie-Player Supply Chain Attack Targets Cryptocurrency Wallets Rare Case of Privilege Escalation Patched in LiteSpeed Cache Plugin GreyNoise Intelligence Discovers Zero-Day Vulnerabilities in Live Streaming Cameras with the Help of AI Intelligence and Information Warfare Tenacious Pungsan: A DPRK threat actor linked to Contagious Interview Hybrid Russian Espionage and Influence Campaign Aims to Compromise Ukrainian Military Recruits and Deliver Anti-Mobilization Narratives Midnight Blizzard conducts large-scale spear-phishing campaign using RDP files CloudScout: Evasive Panda scouting cloud services Hidden Warfare: Iran’s Growing Dependence on Criminal Networks New Tradecraft of Iranian Cyber Group Aria Sepehr Ayandehsazan aka Emennet Pasargad Cybersecurity Unchaining Blockchain Security Part 1: The Emerging Risks of Private Blockchains in Enterprises OT security becoming a mainstream concern My Habit Was Collecting OpenAI’s new ChatGPT Search Chrome extension feels like a search hijacker Synology hurries out patches for zero-days exploited at Pwn2Own Pierluigi Paganini (SecurityAffairs – hacking, newsletter)",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Italy",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "four",
+        "links": []
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "Free",
+        "links": [
+          "IND1",
+          "LOC2"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "France",
+        "links": [
+          "VIC1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "telecoms",
+        "links": [
+          "VIC1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Sky ECC",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Webflow",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "Phishing",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "Cryptocurrency Enthusiasts",
+        "links": [
+          "AP2",
+          "S6"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "Attack Pattern",
+        "text": "Supply Chain Attack",
+        "links": [
+          "IND2",
+          "S6"
+        ]
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "Disney",
+        "links": []
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "EIW",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "ESET Israel Wiper",
+        "links": [
+          "M1",
+          "MT1"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "ESET",
+        "links": [
+          "M2",
+          "S2"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Israel",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "Malware Type",
+        "text": "Wiper",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "Israeli",
+        "links": [
+          "IND3"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "orgs",
+        "links": [
+          "LOC4"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "ESET Online Scanner",
+        "links": [
+          "R2"
+        ]
+      },
+      {
+        "id": "M3",
+        "type": "Malware",
+        "text": "Redline",
+        "links": []
+      },
+      {
+        "id": "M4",
+        "type": "Malware",
+        "text": "META",
+        "links": []
+      },
+      {
+        "id": "M5",
+        "type": "Malware",
+        "text": "PSAUX",
+        "links": [
+          "MT2",
+          "S3",
+          "MET2"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "Malware Type",
+        "text": "ransomware",
+        "links": [
+          "M5"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "22,000 CyberPanel instances",
+        "links": [
+          "M5",
+          "S3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "CyberPanel",
+        "links": [
+          "M5",
+          "MET2"
+        ]
+      },
+      {
+        "id": "M6",
+        "type": "Malware",
+        "text": "LightSpy",
+        "links": [
+          "MT3",
+          "S4"
+        ]
+      },
+      {
+        "id": "MT3",
+        "type": "Malware Type",
+        "text": "Implant",
+        "links": [
+          "M6"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "iOS",
+        "links": [
+          "M6"
+        ]
+      },
+      {
+        "id": "M7",
+        "type": "Malware",
+        "text": "Pygmy Goat",
+        "links": []
+      },
+      {
+        "id": "R3",
+        "type": "Threat Researcher / Defender",
+        "text": "Protect AI",
+        "links": [
+          "Time1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "Time Event",
+        "text": "October 2024",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Keycloak",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Anthropic",
+        "links": []
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Lottie-Player",
+        "links": [
+          "AP2",
+          "IND2"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "Privilege Escalation",
+        "links": [
+          "S7"
+        ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "LiteSpeed Cache",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "Threat Researcher / Defender",
+        "text": "GreyNoise Intelligence",
+        "links": []
+      },
+      {
+        "id": "T1",
+        "type": "Threat Actor",
+        "text": "Tenacious Pungsan",
+        "links": [
+          "LOC5"
+        ]
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "DPRK",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "Russian",
+        "links": []
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "Ukrainian",
+        "links": [
+          "IND4"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "Military Recruits",
+        "links": [
+          "LOC7"
+        ]
+      },
+      {
+        "id": "T2",
+        "type": "Threat Actor",
+        "text": "Midnight Blizzard",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "Attack Pattern",
+        "text": "spear-phishing",
+        "links": [
+          "T2"
+        ]
+      },
+      {
+        "id": "M8",
+        "type": "Malware",
+        "text": "CloudScout",
+        "links": [
+          "T3"
+        ]
+      },
+      {
+        "id": "T3",
+        "type": "Threat Actor",
+        "text": "Evasive Panda",
+        "links": [
+          "M8"
+        ]
+      },
+      {
+        "id": "LOC8",
+        "type": "Location",
+        "text": "Iran",
+        "links": []
+      },
+      {
+        "id": "LOC9",
+        "type": "Location",
+        "text": "Iranian",
+        "links": [
+          "T4",
+          "T5"
+        ]
+      },
+      {
+        "id": "T4",
+        "type": "Threat Actor",
+        "text": "Aria Sepehr Ayandehsazan",
+        "links": [
+          "T5",
+          "LOC9"
+        ]
+      },
+      {
+        "id": "T5",
+        "type": "Threat Actor",
+        "text": "Emennet Pasargad",
+        "links": [
+          "T4",
+          "LOC9"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "OpenAI",
+        "links": [
+          "S8"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "ChatGPT Search",
+        "links": [
+          "ORG3",
+          "S9"
+        ]
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "Chrome",
+        "links": [
+          "S8"
+        ]
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "Synology",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "71_1",
+    "source_text": "Android flaw CVE-2024-43093 may be under limited, targeted exploitation. Pierluigi Paganini November 05, 2024 Google warned that a vulnerability, tracked as CVE-2024-43093, in the Android OS is actively exploited in the wild. Threat actors are actively exploiting a vulnerability, tracked as CVE-2024-43093, in the Android OS, Google warns. The vulnerability is a privilege escalation issue in the Android Framework component. Successful exploitation of the vulnerability could lead to unauthorized access to “Android/data”, “Android/obb” and “Android/sandbox” directories and associated sub-directories. Google as usual did not share details about the attacks exploiting the above vulnerability, however, it added that another issue, tracked as CVE-2024-43047, is actively exploited in the wild. “There are indications that the following may be under limited, targeted exploitation. CVE-2024-43093. CVE-2024-43047″ reads the security bulletin published by Google. The vulnerability CVE-2024-43047 is a kernel issue in the Qualcomm components. The issue is a potential use-after-free (UAF) vulnerability in the way the DSP (Digital Signal Processor) handles Direct Memory Access (DMA) file descriptors (FDs) in its header buffers. Successful exploitation can lead to memory corruption. Both vulnerabilities are under limited, targeted exploitation, Google states. In September, Google addressed a high-severity vulnerability, tracked as CVE-2024-32896 (CVSS score: 7.8), in its Android operating system under active exploitation in the wild. The vulnerability CVE-2024-32896 is a privilege escalation in the Android Framework component. “there is a possible way to bypass due to a logic error in the code.” reads the advisory published by NIST National Vulnerability Database (NVD). “This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.” Pierluigi Paganini (SecurityAffairs – hacking, Google)",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Android",
+        "links": [
+          "V1",
+          "V2",
+          "V6",
+          "V7"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43093",
+        "links": [
+          "S1",
+          "S2",
+          "V2",
+          "R2"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "Google",
+        "links": [
+          "V1",
+          "V3",
+          "V6"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "privilege escalation",
+        "links": [
+          "V1",
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Android Framework",
+        "links": [
+          "V1",
+          "V2",
+          "V6",
+          "V7"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43047",
+        "links": [
+          "ORG1",
+          "V4",
+          "V5",
+          "R2"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Qualcomm",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "use-after-free",
+        "links": [
+          "V3",
+          "V5"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "UAF",
+        "links": [
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-32896",
+        "links": [
+          "S1",
+          "S2",
+          "V7",
+          "V8",
+          "MET1",
+          "R2"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score: 7.8",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "privilege escalation",
+        "links": [
+          "V6",
+          "S2"
+        ]
+      },
+      {
+        "id": "V8",
+        "type": "Vulnerability",
+        "text": "logic error",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "NIST National Vulnerability Database",
+        "links": [
+          "V6"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "72_1",
+    "source_text": "International law enforcement operation shut down DDoS-for-hire platform Dstat.cc. Pierluigi Paganini November 04, 2024 German police shut down DDoS-for-hire platform Dstat.cc and arrested two men accused of operating the site used for launching DDoS attacks. German police shut down the DDoS-for-hire platform Dstat.cc that allowed its customers to launch DDoS attacks. Two men, aged 19 and 28 from Darmstadt and Rhein-Lahn, were arrested in Germany for allegedly managing criminal infrastructure used for DDoS attacks and large-scale drug trafficking. Authorities accuse them of running the online platform “Flight RCS”, which sold designer drugs and synthetic cannabinoids. The suspects are facing charges of operating a criminal trading platform for commercial and gang activities and are set to appear before a judge today. The international operation was coordinated by the Central Office for Combating Internet Crime (ZIT) of the Public Prosecutor General’s Office in Frankfurt am Main, the Hessian State Criminal Police Office (HLKA) and the Federal Criminal Police Office (BKA). Authorities from France, Greece, Iceland, and the U.S. also took part in the operation. “In addition, the two suspects are accused in the BKA‘s investigation of having been involved in the operation of the online platform “Dstat.cc“. This is a central scene platform which, with a comprehensive list and evaluation of stresser services, enabled the simple and quick execution of DDoS attacks in order to attack websites or other web-based services and restrict their availability or make them completely unresponsive.” reads the press release published by Federal Criminal Police Office (BKA). “The platform made such DDoS attacks accessible to a wide range of users, even those without any in-depth technical skills of their own.” The BKA states that stresser services are becoming increasingly popular in the threat landscape, hacktivist groups such as “Killnet” largely use them. The current measures are part of the international Operation PowerOff, which targeted a large number “DDos-as-a-service” platforms. Police seized both Dstat.cc and Flight RCS platforms, they also searched seven properties in Germany. This operation marks a significant action against the underground economy and underscores the strength of international law enforcement in fighting digital crime. “The new blow against the underground economy on the Internet shows that criminal trading platforms exist not only in the darknet but also in the so-called clearnet, on which prohibited goods and services are offered. But the blow also shows that law enforcement authorities are able to destroy the IT infrastructure of these platforms and identify and arrest the people suspected of being behind them.” said The head of the ZIT, senior public prosecutor Dr. Benjamin Krause. Pierluigi Paganini (SecurityAffairs – hacking, DDoS-for-hire)",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Threat Researcher / Defender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "German",
+        "links": []
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Germany",
+        "links": []
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Darmstadt",
+        "links": []
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "Rhein-Lahn",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "Attack Pattern",
+        "text": "DDoS attacks",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "Threat Researcher / Defender",
+        "text": "Central Office for Combating Internet Crime",
+        "links": [
+          "R3",
+          "R4",
+          "R9"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "Threat Researcher / Defender",
+        "text": "ZIT",
+        "links": [
+          "R2",
+          "R9"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "Threat Researcher / Defender",
+        "text": "Public Prosecutor General's Office",
+        "links": [
+          "R2"
+        ]
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "Frankfurt am Main",
+        "links": []
+      },
+      {
+        "id": "R5",
+        "type": "Threat Researcher / Defender",
+        "text": "Hessian State Criminal Police Office",
+        "links": [
+          "R6"
+        ]
+      },
+      {
+        "id": "R6",
+        "type": "Threat Researcher / Defender",
+        "text": "HLKA",
+        "links": [
+          "R5"
+        ]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "Hessian",
+        "links": []
+      },
+      {
+        "id": "R7",
+        "type": "Threat Researcher / Defender",
+        "text": "Federal Criminal Police Office",
+        "links": [
+          "R8"
+        ]
+      },
+      {
+        "id": "R8",
+        "type": "Threat Researcher / Defender",
+        "text": "BKA",
+        "links": [
+          "R7"
+        ]
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "France",
+        "links": []
+      },
+      {
+        "id": "LOC8",
+        "type": "Location",
+        "text": "Greece",
+        "links": []
+      },
+      {
+        "id": "LOC9",
+        "type": "Location",
+        "text": "Iceland",
+        "links": []
+      },
+      {
+        "id": "LOC10",
+        "type": "Location",
+        "text": "U.S.",
+        "links": []
+      },
+      {
+        "id": "T1",
+        "type": "Threat Actor",
+        "text": "Killnet",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "seven properties",
+        "links": []
+      },
+      {
+        "id": "R9",
+        "type": "Threat Researcher / Defender",
+        "text": "Benjamin Krause",
+        "links": [
+          "R2",
+          "R3"
+        ]
+      }
+    ]
+  }
+]

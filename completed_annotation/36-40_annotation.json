@@ -1,0 +1,3598 @@
+[
+  {
+    "id_as_text_chunk": "36_1",
+    "source_text": "Fog and Akira ransomware attacks exploit SonicWall VPN flaw CVE-2024-40766. Pierluigi Paganini October 29, 2024 Fog and Akira ransomware operators are exploiting SonicWall VPN flaw CVE-2024-40766 to breach enterprise networks. Fog and Akira ransomware operators are exploiting the critical SonicWall VPN vulnerability CVE-2024-40766 (CVSS v3 score: 9.3) to breach corporate networks via SSL VPN access. CVE-2024-40766  is an Improper Access Control Vulnerability impacting SonicWall SonicOS, the company addressed it in August 2024. “An improper access control vulnerability has been identified in the SonicWall SonicOS management access and SSLVPN, potentially leading to unauthorized resource access and in specific conditions, causing the firewall to crash.” reads the SonicWall’s advisory. “This issue affects SonicWall Gen 5 and Gen 6 devices, as well as Gen 7 devices running SonicOS 7.0.1-5035 and older versions. This vulnerability is potentially being exploited in the wild. Please apply the patch as soon as possible for affected products. The latest patch builds are available for download on mysonicwall.com“ In September, SonicWall warned that the flaw CVE-2024-40766 in SonicOS is now potentially exploited in attacks. “This vulnerability is potentially being exploited in the wild. Please apply the patch as soon as possible for affected products. The latest patch builds are available for download on mysonicwall.com,” warns the updated SonicWall advisory. Threat actors can exploit the vulnerability to gain unauthorized resource access and crash the impacted firewalls. “An improper access control vulnerability has been identified in the SonicWall SonicOS management access and SSLVPN, potentially leading to unauthorized resource access and in specific conditions, causing the firewall to crash.” reads the advisory. The company urges customers to apply patches as soon as possible. The vendor also provided a workaround to minimize potential risks, they recommended to restrict firewall management to trusted sources or disable firewall WAN management from Internet access. Similarly, for SSLVPN, ensure that access is limited to trusted sources or disable SSLVPN access from the Internet. Arctic Wolf researchers detected over 30 Akira and Fog ransomware intrusions since August, all leveraging unpatched SonicWall SSL VPNs (CVE-2024-40766). The experts noticed shared IP infrastructure behind the attacks. “In early August, Arctic Wolf Labs began observing a marked increase in Fog and Akira ransomware intrusions where initial access to victim environments involved the use of SonicWall SSL VPN accounts.” reads the advisory. “Based on victimology data showing a variety of targeted industries and organization sizes, we assess that the intrusions are likely opportunistic, and the threat actors are not targeting a specific set of industries.” Prior to August 2024, Fog and Akira ransomware attacks targeted a variety of firewall brands. However, since early August they focused SonicWall appliances. The researchers observed 30 new ransomware infections between the start of August until mid-October 2024. Akira ransomware was deployed in approximately 75% of the attacks, and Fog ransomware was deployed in the remaining 25% instances. The duration between initial SSL VPN access to acting on ransom/encryption objectives was as short as 1.5 to 2 hours in some intrusions, while in other intrusions the interval was closer to 10 hours. There’s no conclusive evidence that CVE-2024-40766 and other remote code execution vulnerabilities were exploited to compromise SonicWall appliances. The researchers speculate that the VPN credentials may have been acquired through other means, like data breaches. “Based on intrusions investigated by Arctic Wolf since early August, a significant amount of activity was observed involving Fog and Akira ransomware in environments using the SonicWall SSL VPN service. Visibility gaps hampered analysis of firewall logs across a subset of intrusions, while others suggested that existing accounts had been compromised.” concludes the report. Pierluigi Paganini (SecurityAffairs – hacking, SonicWall)",
+    "entities": [
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "Fog",
+        "links": [
+          "V1",
+          "MT1"
+        ]
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "Fog",
+        "links": [
+          "MT2"
+        ]
+      },
+      {
+        "id": "MA3",
+        "type": "Malware",
+        "text": "Fog",
+        "links": [
+          "MT3"
+        ]
+      },
+      {
+        "id": "MA4",
+        "type": "Malware",
+        "text": "Fog",
+        "links": []
+      },
+      {
+        "id": "MA5",
+        "type": "Malware",
+        "text": "Fog",
+        "links": []
+      },
+      {
+        "id": "MA6",
+        "type": "Malware",
+        "text": "Fog",
+        "links": [
+          "VI3"
+        ]
+      },
+      {
+        "id": "MA7",
+        "type": "Malware",
+        "text": "Fog",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "MA8",
+        "type": "Malware",
+        "text": "Fog",
+        "links": []
+      },
+      {
+        "id": "MA9",
+        "type": "Malware",
+        "text": "Akira",
+        "links": [
+          "V1",
+          "MT1"
+        ]
+      },
+      {
+        "id": "MA10",
+        "type": "Malware",
+        "text": "Akira",
+        "links": [
+          "MT2"
+        ]
+      },
+      {
+        "id": "MA11",
+        "type": "Malware",
+        "text": "Akira",
+        "links": [
+          "MT3"
+        ]
+      },
+      {
+        "id": "MA12",
+        "type": "Malware",
+        "text": "Akira",
+        "links": []
+      },
+      {
+        "id": "MA13",
+        "type": "Malware",
+        "text": "Akira",
+        "links": []
+      },
+      {
+        "id": "MA14",
+        "type": "Malware",
+        "text": "Akira",
+        "links": [
+          "VI3"
+        ]
+      },
+      {
+        "id": "MA15",
+        "type": "Malware",
+        "text": "Akira",
+        "links": [
+          "MET4"
+        ]
+      },
+      {
+        "id": "MA16",
+        "type": "Malware",
+        "text": "Akira",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "MT3",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "MT4",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT5",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT6",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT7",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT8",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT9",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT10",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG6",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG7",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG8",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG9",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG10",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG11",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG12",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG13",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "ORG14",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": []
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": []
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": []
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": [
+          "S4"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": []
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40766",
+        "links": []
+      },
+      {
+        "id": "V8",
+        "type": "Vulnerability",
+        "text": "Improper Access Control Vulnerability",
+        "links": []
+      },
+      {
+        "id": "V9",
+        "type": "Vulnerability",
+        "text": "improper access control vulnerability",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "V10",
+        "type": "Vulnerability",
+        "text": "improper access control vulnerability",
+        "links": [
+          "IM3",
+          "IM1"
+        ]
+      },
+      {
+        "id": "V11",
+        "type": "Vulnerability",
+        "text": "VPN flaw",
+        "links": []
+      },
+      {
+        "id": "V12",
+        "type": "Vulnerability",
+        "text": "VPN flaw",
+        "links": []
+      },
+      {
+        "id": "V13",
+        "type": "Vulnerability",
+        "text": "VPN vulnerability",
+        "links": []
+      },
+      {
+        "id": "V14",
+        "type": "Vulnerability",
+        "text": "remote code execution vulnerabilities",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "August 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "August 2024",
+        "links": []
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "September",
+        "links": []
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "1.5 to 2 hours",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "10 hours",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "25%",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "exploiting",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "exploiting",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "exploited",
+        "links": [
+          "V4"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "exploited",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "exploited",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "exploited",
+        "links": [
+          "V7"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "breach",
+        "links": [
+          "VI1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "breach",
+        "links": [
+          "VI2"
+        ]
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "data breaches",
+        "links": []
+      },
+      {
+        "id": "AP10",
+        "type": "AttackPattern",
+        "text": "gain unauthorized resource access",
+        "links": []
+      },
+      {
+        "id": "AP11",
+        "type": "AttackPattern",
+        "text": "compromise",
+        "links": [
+          "VI5"
+        ]
+      },
+      {
+        "id": "IM1",
+        "type": "ImpactDamage",
+        "text": "causing the firewall to crash",
+        "links": []
+      },
+      {
+        "id": "IM2",
+        "type": "ImpactDamage",
+        "text": "crash the impacted firewalls",
+        "links": []
+      },
+      {
+        "id": "IM3",
+        "type": "ImpactDamage",
+        "text": "unauthorized resource access",
+        "links": []
+      },
+      {
+        "id": "IM4",
+        "type": "ImpactDamage",
+        "text": "compromised",
+        "links": []
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "apply the patch",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "apply the patch",
+        "links": []
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "apply patches",
+        "links": []
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "patch builds",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "MIT5",
+        "type": "MitigationCountermeasure",
+        "text": "patch builds",
+        "links": []
+      },
+      {
+        "id": "MIT6",
+        "type": "MitigationCountermeasure",
+        "text": "restrict firewall management to trusted sources",
+        "links": []
+      },
+      {
+        "id": "MIT7",
+        "type": "MitigationCountermeasure",
+        "text": "disable firewall WAN management from Internet access",
+        "links": []
+      },
+      {
+        "id": "MIT8",
+        "type": "MitigationCountermeasure",
+        "text": "disable SSLVPN access from the Internet",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Arctic Wolf researchers",
+        "links": [
+          "MA12",
+          "MA4"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Arctic Wolf Labs",
+        "links": [
+          "MA5",
+          "MA13"
+        ]
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "Arctic Wolf",
+        "links": [
+          "MA8",
+          "MA16"
+        ]
+      },
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "enterprise networks",
+        "links": []
+      },
+      {
+        "id": "VI2",
+        "type": "Victim",
+        "text": "corporate networks",
+        "links": []
+      },
+      {
+        "id": "VI3",
+        "type": "Victim",
+        "text": "victim environments",
+        "links": []
+      },
+      {
+        "id": "VI4",
+        "type": "Victim",
+        "text": "SonicWall appliances",
+        "links": []
+      },
+      {
+        "id": "VI5",
+        "type": "Victim",
+        "text": "SonicWall appliances",
+        "links": []
+      },
+      {
+        "id": "VI6",
+        "type": "Victim",
+        "text": "existing accounts",
+        "links": [
+          "IM4"
+        ]
+      },
+      {
+        "id": "Time6",
+        "type": "TimeEvent",
+        "text": "August ",
+        "links": []
+      },
+      {
+        "id": "Time7",
+        "type": "TimeEvent",
+        "text": "October 2024",
+        "links": []
+      },
+      {
+        "id": "Time8",
+        "type": "TimeEvent",
+        "text": "October",
+        "links": []
+      },
+      {
+        "id": "Time9",
+        "type": "TimeEvent",
+        "text": "2024",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "30 ",
+        "links": []
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "30 ",
+        "links": []
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "75%",
+        "links": []
+      },
+      {
+        "id": "Time10",
+        "type": "TimeEvent",
+        "text": "August",
+        "links": []
+      },
+      {
+        "id": "Time11",
+        "type": "TimeEvent",
+        "text": "August ",
+        "links": []
+      },
+      {
+        "id": "Time12",
+        "type": "TimeEvent",
+        "text": "August",
+        "links": []
+      },
+      {
+        "id": "Time13",
+        "type": "TimeEvent",
+        "text": "August",
+        "links": []
+      },
+      {
+        "id": "VI7",
+        "type": "Victim",
+        "text": "Gen 5 and Gen 6 devices",
+        "links": []
+      },
+      {
+        "id": "VI8",
+        "type": "Victim",
+        "text": "Gen 7 devices",
+        "links": []
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "CVSS v3 score: 9.3",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "37_1",
+    "source_text": "Russia-linked espionage group UNC5812 targets Ukraine’s military with malware. Pierluigi Paganini October 29, 2024 Suspected Russia-linked espionage group UNC5812 targets Ukraine’s military with Windows and Android malware via Telegram. Google TAG and Mandiant observed a Russia-linked group, tracked as UNC5812, targeting Ukraine’s military with Windows and Android malware via the Telegram channel “Civil Defense.” The Telegram channel was created on September 10, 2024 and at this time has 189 subscribers. The group also delivered the malware through the website civildefense[.]com.ua that was registered in April 2024. Civil Defense” poses as a provider of free software programs that allow potential conscripts to view and share crowdsourced locations of Ukrainian military recruiters. The apps are designed infect Android devices with malware if Google Play Protect is disabled. “If installed with Google Play Protect disabled, these programs deliver an operating system-specific commodity malware variant to the victim alongside a decoy mapping application we track as SUNSPINNER.” reads the report published by Google. The group UNC5812 also coordinated influence campaigns to spread narratives and solicit content aimed at weakening the support for Ukraine’s mobilization and military recruitment efforts. UNC5812 is likely purchasing promoted posts in established Ukrainian-language Telegram channels to direct potential victims to their resources. On September 18, 2024, a missile alert channel with over 80,000 subscribers promoted the “Civil Defense” Telegram channel. Another news channel continued to promote Civil Defense posts as recently as October 8, suggesting an ongoing effort to engage more Ukrainian-language communities. These channels also offer sponsorship opportunities, indicating UNC5812’s approach to expanding its reach. The threat actors use the Civil Defense website to distribute multiple software programs that, once installed, download different malware families. The site provides a downloader called Pronsis Loader to Windows users, this malware starts an attack chain, ultimately installing SUNSPINNER and the PURESTEALER information stealer. For Android users, a malicious APK installs a variant of the CRAXSRAT backdoor, sometimes bundled with SUNSPINNER. Although the site claims to support macOS and iPhones, only Windows and Android payloads were available during the analysis. The experts noticed that Civil Defense website employs social engineering tactics to trick users into installing APK outside the App Store. Its FAQ claims this approach protects user anonymity and security, directing victims to video instructions. These videos guide users on disabling Google Play Protect, which checks for harmful app functionalities, and instruct them to manually enable all permissions after the malware installation. “UNC5812’s campaign is highly characteristic of the emphasis Russia places on achieving cognitive effect via its cyber capabilities, and highlights the prominent role that messaging apps continue to play in malware delivery and other cyber dimensions of Russia’s war in Ukraine.” concludes the report that also provided indicators of compromise for this campaign. “We judge that as long as Telegram continues to be a critical source of information during the war, it is almost certain to remain a primary vector for cyber-enabled activity for a range of Russian-linked espionage and influence activity. “ Pierluigi Paganini (SecurityAffairs – hacking, UNC5812)",
+    "entities": [
+      {
+        "id": "TA1",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "VI1"
+        ]
+      },
+      {
+        "id": "TA2",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "S1",
+          "S4",
+          "S8",
+          "VI2"
+        ]
+      },
+      {
+        "id": "TA3",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "IOC1",
+          "VI3",
+          "S2",
+          "S5",
+          "S9",
+          "ORG1"
+        ]
+      },
+      {
+        "id": "TA4",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "TA5",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "LO6"
+        ]
+      },
+      {
+        "id": "TA6",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": [
+          "ORG4"
+        ]
+      },
+      {
+        "id": "TA7",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": []
+      },
+      {
+        "id": "TA8",
+        "type": "ThreatActor",
+        "text": "UNC5812",
+        "links": []
+      },
+      {
+        "id": "LO1",
+        "type": "Location",
+        "text": "Russia",
+        "links": [
+          "TA7"
+        ]
+      },
+      {
+        "id": "LO2",
+        "type": "Location",
+        "text": "Russia",
+        "links": []
+      },
+      {
+        "id": "LO3",
+        "type": "Location",
+        "text": "Ukraine",
+        "links": []
+      },
+      {
+        "id": "LO4",
+        "type": "Location",
+        "text": "Ukrainian",
+        "links": []
+      },
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "Ukraine’s military",
+        "links": []
+      },
+      {
+        "id": "VI2",
+        "type": "Victim",
+        "text": "Ukraine’s military",
+        "links": []
+      },
+      {
+        "id": "VI3",
+        "type": "Victim",
+        "text": "Ukraine’s military",
+        "links": []
+      },
+      {
+        "id": "VI4",
+        "type": "Victim",
+        "text": "potential conscripts",
+        "links": []
+      },
+      {
+        "id": "VI5",
+        "type": "Victim",
+        "text": "Ukrainian military recruiters",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Android",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Android",
+        "links": []
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Android",
+        "links": []
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "macOS",
+        "links": []
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Telegram",
+        "links": []
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "Telegram",
+        "links": [
+          "ORG1"
+        ]
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Telegram",
+        "links": []
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Google Play Protect",
+        "links": []
+      },
+      {
+        "id": "S12",
+        "type": "Software",
+        "text": "Google Play Protect",
+        "links": []
+      },
+      {
+        "id": "S13",
+        "type": "Software",
+        "text": "App Store",
+        "links": []
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": [
+          "VI4"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": []
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": [
+          "MT1",
+          "MA4"
+        ]
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "ORG6",
+        "type": "Organization",
+        "text": "Civil Defense",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Google TAG",
+        "links": [
+          "TA3",
+          "MA1"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Mandiant",
+        "links": [
+          "TA3"
+        ]
+      },
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "SUNSPINNER",
+        "links": []
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "SUNSPINNER",
+        "links": []
+      },
+      {
+        "id": "MA3",
+        "type": "Malware",
+        "text": "SUNSPINNER",
+        "links": []
+      },
+      {
+        "id": "MA4",
+        "type": "Malware",
+        "text": "Pronsis Loader",
+        "links": [
+          "VI6",
+          "MA2",
+          "MA5"
+        ]
+      },
+      {
+        "id": "MA5",
+        "type": "Malware",
+        "text": "PURESTEALER",
+        "links": [
+          "MT2"
+        ]
+      },
+      {
+        "id": "MA6",
+        "type": "Malware",
+        "text": "CRAXSRAT",
+        "links": [
+          "MT3",
+          "VI7",
+          "MA3"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "downloader",
+        "links": [
+          "MA4",
+          "VI6"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "information stealer",
+        "links": []
+      },
+      {
+        "id": "MT3",
+        "type": "MalwareType",
+        "text": "backdoor",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "influence campaigns",
+        "links": []
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "disabling Google Play Protect",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "April 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "October 8",
+        "links": []
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "text": "civildefense[.]com.ua",
+        "links": []
+      },
+      {
+        "id": "VI6",
+        "type": "Victim",
+        "text": "Windows users",
+        "links": []
+      },
+      {
+        "id": "VI7",
+        "type": "Victim",
+        "text": "Android users",
+        "links": []
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "October 29, 2024",
+        "links": []
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "September 10, 2024",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "September 18, 2024",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "80,000 subscribers",
+        "links": [
+          "ORG6"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "189 subscriber",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "social engineering",
+        "links": []
+      },
+      {
+        "id": "LO5",
+        "type": "Location",
+        "text": "Russia",
+        "links": []
+      },
+      {
+        "id": "LO6",
+        "type": "Location",
+        "text": "Ukrainian",
+        "links": []
+      },
+      {
+        "id": "LO7",
+        "type": "Location",
+        "text": "Russia",
+        "links": []
+      },
+      {
+        "id": "VI8",
+        "type": "Victim",
+        "text": "Android devices",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "38_1",
+    "source_text": "14th October – Threat Intelligence Report. October 14, 2024 https://research.checkpoint.com/2024/14th-october-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 14th October, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Nonprofit healthcare organization Axis Health System has been hit by a ransomware attack by the Rhysida gang, leading to the theft of sensitive data, including mental health and substance abuse records. Rhysida is demanding $1.5 million and has threatened to publish the data in six days if unpaid. The gang has also begun leaking 102GB of data from Golden Age Nursing Home, including over 35K files, which allegedly contain medical records and discharge reports. Check Point Threat Emulation and Harmony Endpoint provide protection against this threat (Ransomware.Win.Rhysida; Ransomware.Wins.Rhysida) Danish toy manufacturer LEGO was hit by a cyberattack that compromised its website, where hackers promoted the purchase of a fake “LEGO Coin” cryptocurrency. The attack had limited success, with only a few hundred dollars’ worth of the fake tokens purchased by victims. American Water, the largest water utility in the US, has confirmed a cyberattack that disrupted its internal systems, specifically affecting customer billing. The breach led to the shutdown of certain systems, though water and wastewater services remain unaffected. The Internet Archive’s “The Wayback Machine” has experienced a data breach, resulting in the theft of 31 million user records, including email addresses, screen names, and bcrypt-hashed passwords. The breach also involved site defacement and a Distributed Denial of Service (DDoS) attack. Japanese tech giant Casio has disclosed a cyber-attack that caused a system failure, resulting in service disruptions. The attack led to the leak of more than 91K customer records in Japan and 35K records from other countries, including names, email addresses, and payment method information. Russian state media company VGTRK has been a victim of a cyberattack that resulted in the disruption of several television channels, including Russia 1 and Russia 24, for nearly an hour. The attack reportedly led to the erasure of data from the company’s servers, including backups. The pro-Ukrainian hacktivist group Sudo rm-RF is believed to be responsible for the breach. Fidelity Investments has suffered a data breach that resulted in the exposure and compromise of personal information for over 77K customers between August 17 and August 19. The breach involved unauthorized access to customer information through two recently established accounts, though no Fidelity accounts or funds were directly accessed. No threat actor has claimed responsibility yet. American security company ADT has confirmed a cyberattack that resulted in the exfiltration of encrypted internal company data related to employee user accounts, using compromised credentials obtained from a third party. The breach caused disruptions to some of ADT’s information systems, though no customer data or security systems were compromised. VULNERABILITIES AND PATCHES Microsoft’s October 2024 Patch Tuesday fixes 117 security vulnerabilities, including four zero-day flaws, two actively exploited (CVE-2024-43572, CVE-2024-43573). Key patches address critical Remote Code Execution vulnerabilities in Microsoft Configuration Manager (CVE-2024-43468) and Remote Desktop Protocol Server (CVE-2024-43582). Google’s October 2024 Android security update addresses critical vulnerabilities, including a denial-of-service flaw in the Android Framework (CVE-2024-40675), local privilege escalation issues, and a remote code execution vulnerability (CVE-2024-40673). It also patches issues in MediaTek and Qualcomm components, covering WLAN, display, and modem functions. Adobe’s October 2024 security update patches multiple vulnerabilities across its product family, including Adobe Substance 3D Painter, Adobe Commerce, and Adobe Animate. The update addresses memory leaks, privilege escalation, code execution, and security bypasses, including critical flaws enabling unauthorized access. THREAT INTELLIGENCE REPORTS Check Point Research has released September 2024’s Most Wanted Malware report which emphasizes the shift towards AI-driven malware tactics in the current cyber landscape, alongside the ongoing dominance of ransomware threats. Threat actors likely used AI to develop a script that delivers AsyncRAT malware, which has now ranked 10th on the most prevalent malware list. Joker remains the top mobile malware, while RansomHub leads among ransomware groups. Check Point Threat Emulation and Harmony Endpoint provide protection against this threat (RAT.Win.Asyncrat; RAT.Wins.AsyncRAT.ta.*; RAT.Win.Asyncrat.glmw.*; Ransomware.Wins.RansomHub.ta.*; Ransomware.Win.RansomHub) Check Point Research has analyzed ‘Operation MiddleFloor’ disinformation campaign targeting Moldova’s government and education sectors before the October 2024 elections. The Russian-aligned group, Lying Pigeon, uses spoofed emails to spread false information about EU membership and the pro-European leadership while gathering data for potential malware attacks. Researchers have discovered a campaign by the GoldenJackal APT group targeting air-gapped systems in government and diplomatic entities across Europe, the Middle East, and South Asia. The group used custom toolsets, including GoldenHowl and GoldenRobo, to breach isolated networks, steal sensitive information, and exfiltrate data through USB monitoring and modular backdoors. Check Point Harmony Endpoint provides protection against this threat (APT.Win.GoldenJackal) Researchers have uncovered a new phishing-as-a-service (PhaaS) platform called Mamba 2FA, designed for adversary-in-the-middle (AiTM) phishing attacks.",
+    "entities": [
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "Axis Health System",
+        "links": [
+          "MT4"
+        ]
+      },
+      {
+        "id": "TA1",
+        "type": "ThreatActor",
+        "text": "Rhysida gang",
+        "links": []
+      },
+      {
+        "id": "IM1",
+        "type": "ImpactDamage",
+        "text": "theft of sensitive data",
+        "links": []
+      },
+      {
+        "id": "TA2",
+        "type": "ThreatActor",
+        "text": "Rhysida",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "$1.5 million",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "six days",
+        "links": []
+      },
+      {
+        "id": "VI2",
+        "type": "Victim",
+        "text": "Golden Age Nursing Home",
+        "links": [
+          "MET6"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Check Point",
+        "links": []
+      },
+      {
+        "id": "VI3",
+        "type": "Victim",
+        "text": "LEGO",
+        "links": [
+          "IM8"
+        ]
+      },
+      {
+        "id": "VI4",
+        "type": "Victim",
+        "text": "American Water",
+        "links": []
+      },
+      {
+        "id": "VI5",
+        "type": "Victim",
+        "text": "The Internet Archive",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "The Wayback Machine",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "data breach",
+        "links": [
+          "MET2"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "31 million user records",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "Distributed Denial of Service (DDoS) attack",
+        "links": []
+      },
+      {
+        "id": "VI6",
+        "type": "Victim",
+        "text": "Casio",
+        "links": []
+      },
+      {
+        "id": "IM2",
+        "type": "ImpactDamage",
+        "text": "system failure",
+        "links": []
+      },
+      {
+        "id": "LO1",
+        "type": "Location",
+        "text": "Japan",
+        "links": []
+      },
+      {
+        "id": "VI7",
+        "type": "Victim",
+        "text": "VGTRK",
+        "links": [
+          "IM3"
+        ]
+      },
+      {
+        "id": "IM3",
+        "type": "ImpactDamage",
+        "text": "erasure of data",
+        "links": []
+      },
+      {
+        "id": "TA3",
+        "type": "ThreatActor",
+        "text": "Sudo rm-RF",
+        "links": []
+      },
+      {
+        "id": "VI8",
+        "type": "Victim",
+        "text": "Fidelity Investments",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "data breach",
+        "links": []
+      },
+      {
+        "id": "VI9",
+        "type": "Victim",
+        "text": "ADT",
+        "links": []
+      },
+      {
+        "id": "VI10",
+        "type": "Victim",
+        "text": "ADT",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": []
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "four",
+        "links": [
+          "V8"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "two",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43572",
+        "links": []
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43573",
+        "links": []
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "Remote Code Execution",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Microsoft Configuration Manager",
+        "links": [
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43468",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Remote Desktop Protocol Server",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43582",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "Google",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Android Framework",
+        "links": [
+          "V6",
+          "V10",
+          "V12"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40675",
+        "links": []
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "CVE-2024-40673",
+        "links": []
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "MediaTek",
+        "links": []
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Qualcomm",
+        "links": []
+      },
+      {
+        "id": "ORG6",
+        "type": "Organization",
+        "text": "Adobe",
+        "links": [
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Adobe Substance 3D Painter",
+        "links": []
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Adobe Commerce",
+        "links": []
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "Adobe Animate",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Check Point Research",
+        "links": [
+          "Time2"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "September 2024",
+        "links": []
+      },
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "AsyncRAT",
+        "links": [
+          "MET5"
+        ]
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "10th",
+        "links": []
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "Joker",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "mobile malware",
+        "links": []
+      },
+      {
+        "id": "MA3",
+        "type": "Malware",
+        "text": "RansomHub",
+        "links": [
+          "MT2"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Check Point Research",
+        "links": [
+          "VI13"
+        ]
+      },
+      {
+        "id": "TA4",
+        "type": "ThreatActor",
+        "text": "Lying Pigeon",
+        "links": [
+          "LO5",
+          "AP4"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "spoofed emails",
+        "links": [
+          "ORG7"
+        ]
+      },
+      {
+        "id": "ORG7",
+        "type": "Organization",
+        "text": "EU",
+        "links": []
+      },
+      {
+        "id": "TA5",
+        "type": "ThreatActor",
+        "text": "GoldenJackal APT group",
+        "links": [
+          "VI11",
+          "VI12",
+          "LO2",
+          "LO3",
+          "LO4"
+        ]
+      },
+      {
+        "id": "VI11",
+        "type": "Victim",
+        "text": "air-gapped systems",
+        "links": []
+      },
+      {
+        "id": "LO2",
+        "type": "Location",
+        "text": "Europe",
+        "links": []
+      },
+      {
+        "id": "LO3",
+        "type": "Location",
+        "text": "Middle East",
+        "links": []
+      },
+      {
+        "id": "LO4",
+        "type": "Location",
+        "text": "South Asia",
+        "links": []
+      },
+      {
+        "id": "MA4",
+        "type": "Malware",
+        "text": "GoldenHowl",
+        "links": []
+      },
+      {
+        "id": "MA5",
+        "type": "Malware",
+        "text": "GoldenRobo",
+        "links": []
+      },
+      {
+        "id": "ORG8",
+        "type": "Organization",
+        "text": "Check Point",
+        "links": [
+          "MIT6"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Mamba 2FA",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "adversary-in-the-middle (AiTM) phishing attacks",
+        "links": []
+      },
+      {
+        "id": "V8",
+        "type": "Vulnerability",
+        "text": "zero-day flaws",
+        "links": []
+      },
+      {
+        "id": "V9",
+        "type": "Vulnerability",
+        "text": "denial-of-service flaw",
+        "links": [
+          "S4"
+        ]
+      },
+      {
+        "id": "V10",
+        "type": "Vulnerability",
+        "text": "local privilege escalation issues",
+        "links": []
+      },
+      {
+        "id": "V11",
+        "type": "Vulnerability",
+        "text": "memory leaks",
+        "links": []
+      },
+      {
+        "id": "V12",
+        "type": "Vulnerability",
+        "text": "code execution",
+        "links": []
+      },
+      {
+        "id": "V13",
+        "type": "Vulnerability",
+        "text": "security bypasses",
+        "links": []
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "Check Point Threat Emulation",
+        "links": [
+          "MIT1",
+          "MIT2",
+          "MIT3",
+          "MIT4",
+          "MIT5"
+        ]
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Harmony Endpoint",
+        "links": [
+          "MIT1",
+          "MIT2",
+          "MIT3",
+          "MIT4",
+          "MIT5"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "RAT.Win.Asyncrat",
+        "links": []
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "RAT.Wins.AsyncRAT.ta.*",
+        "links": []
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "RAT.Win.Asyncrat.glmw.*",
+        "links": []
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "Ransomware.Wins.RansomHub.ta.*",
+        "links": []
+      },
+      {
+        "id": "MIT5",
+        "type": "MitigationCountermeasure",
+        "text": "Ransomware.Win.RansomHub",
+        "links": []
+      },
+      {
+        "id": "MIT6",
+        "type": "MitigationCountermeasure",
+        "text": "APT.Win.GoldenJackal",
+        "links": []
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Threat Emulation",
+        "links": []
+      },
+      {
+        "id": "IM4",
+        "type": "ImpactDamage",
+        "text": "site defacement",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "IM5",
+        "type": "ImpactDamage",
+        "text": "exfiltration of encrypted internal company data",
+        "links": [
+          "VI9"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "an hour",
+        "links": [
+          "TA3"
+        ]
+      },
+      {
+        "id": "S12",
+        "type": "Software",
+        "text": "Android",
+        "links": [
+          "ORG3"
+        ]
+      },
+      {
+        "id": "VI12",
+        "type": "Victim",
+        "text": "government and diplomatic entities",
+        "links": []
+      },
+      {
+        "id": "VI13",
+        "type": "Victim",
+        "text": "Moldova’s government and education sectors",
+        "links": []
+      },
+      {
+        "id": "LO5",
+        "type": "Location",
+        "text": "Russian",
+        "links": []
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "breach isolated networks",
+        "links": []
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "steal sensitive information",
+        "links": []
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "exfiltrate data through USB monitoring",
+        "links": []
+      },
+      {
+        "id": "MT3",
+        "type": "MalwareType",
+        "text": "modular backdoors",
+        "links": []
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "October",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "2024",
+        "links": []
+      },
+      {
+        "id": "Time6",
+        "type": "TimeEvent",
+        "text": "October 2024",
+        "links": []
+      },
+      {
+        "id": "Time7",
+        "type": "TimeEvent",
+        "text": "October 2024",
+        "links": []
+      },
+      {
+        "id": "IM6",
+        "type": "ImpactDamage",
+        "text": "leak",
+        "links": []
+      },
+      {
+        "id": "IM7",
+        "type": "ImpactDamage",
+        "text": "customer records",
+        "links": []
+      },
+      {
+        "id": "IM8",
+        "type": "ImpactDamage",
+        "text": "compromised its website",
+        "links": []
+      },
+      {
+        "id": "IM9",
+        "type": "ImpactDamage",
+        "text": "disrupted its internal systems",
+        "links": []
+      },
+      {
+        "id": "IM10",
+        "type": "ImpactDamage",
+        "text": "shutdown of certain systems",
+        "links": []
+      },
+      {
+        "id": "IM11",
+        "type": "ImpactDamage",
+        "text": "service disruptions",
+        "links": []
+      },
+      {
+        "id": "IM12",
+        "type": "ImpactDamage",
+        "text": "theft",
+        "links": []
+      },
+      {
+        "id": "IM13",
+        "type": "ImpactDamage",
+        "text": "exposure and compromise of personal information",
+        "links": []
+      },
+      {
+        "id": "IM14",
+        "type": "ImpactDamage",
+        "text": "disruptions to some of ADT’s information systems",
+        "links": []
+      },
+      {
+        "id": "IN1",
+        "type": "Industry",
+        "text": "healthcare",
+        "links": [
+          "VI1"
+        ]
+      },
+      {
+        "id": "IN2",
+        "type": "Industry",
+        "text": "toy manufacturer",
+        "links": [
+          "VI3"
+        ]
+      },
+      {
+        "id": "IN3",
+        "type": "Industry",
+        "text": "water utility",
+        "links": []
+      },
+      {
+        "id": "LO6",
+        "type": "Location",
+        "text": "Danish",
+        "links": [
+          "IN2"
+        ]
+      },
+      {
+        "id": "LO7",
+        "type": "Location",
+        "text": "Japanese",
+        "links": []
+      },
+      {
+        "id": "ORG9",
+        "type": "Organization",
+        "text": "Russia 1",
+        "links": []
+      },
+      {
+        "id": "ORG10",
+        "type": "Organization",
+        "text": "Russia 24",
+        "links": []
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "35K",
+        "links": []
+      },
+      {
+        "id": "LO8",
+        "type": "Location",
+        "text": "US",
+        "links": []
+      },
+      {
+        "id": "MET7",
+        "type": "Metric",
+        "text": "102GB",
+        "links": []
+      },
+      {
+        "id": "IM15",
+        "type": "ImpactDamage",
+        "text": "disruption of several television channels, including Russia 1 and Russia 24, for nearly an hour",
+        "links": [
+          "ORG10",
+          "ORG9",
+          "VI7",
+          "Time3"
+        ]
+      },
+      {
+        "id": "Time8",
+        "type": "TimeEvent",
+        "text": "August 17",
+        "links": []
+      },
+      {
+        "id": "Time9",
+        "type": "TimeEvent",
+        "text": "August 19.",
+        "links": []
+      },
+      {
+        "id": "MT4",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": [
+          "TA1"
+        ]
+      },
+      {
+        "id": "MET8",
+        "type": "Metric",
+        "text": "91K",
+        "links": [
+          "IM7"
+        ]
+      },
+      {
+        "id": "MET9",
+        "type": "Metric",
+        "text": "35K records from other countries",
+        "links": []
+      },
+      {
+        "id": "MET10",
+        "type": "Metric",
+        "text": "77K customers",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "LO9",
+        "type": "Location",
+        "text": "Moldova",
+        "links": []
+      },
+      {
+        "id": "LO10",
+        "type": "Location",
+        "text": "Russian",
+        "links": [
+          "VI7"
+        ]
+      },
+      {
+        "id": "MET11",
+        "type": "Metric",
+        "text": "117 security vulnerabilities",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "38_2",
+    "source_text": "Researchers have discovered a campaign by the GoldenJackal APT group targeting air-gapped systems in government and diplomatic entities across Europe, the Middle East, and South Asia. The group used custom toolsets, including GoldenHowl and GoldenRobo, to breach isolated networks, steal sensitive information, and exfiltrate data through USB monitoring and modular backdoors. Check Point Harmony Endpoint provides protection against this threat (APT.Win.GoldenJackal) Researchers have uncovered a new phishing-as-a-service (PhaaS) platform called Mamba 2FA, designed for adversary-in-the-middle (AiTM) phishing attacks. The platform mimics Microsoft 365 login pages and bypasses multi-factor authentication methods like one-time codes and app notifications, stealing credentials and cookies, which are then sent to attackers via a Telegram bot.",
+    "entities": [
+      {
+        "id": "TA1",
+        "type": "ThreatActor",
+        "text": "GoldenJackal APT group",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "air-gapped systems",
+        "links": [
+          "VI1"
+        ]
+      },
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "government and diplomatic entities",
+        "links": [
+          "LO1",
+          "LO2",
+          "LO3"
+        ]
+      },
+      {
+        "id": "LO1",
+        "type": "Location",
+        "text": "Europe",
+        "links": []
+      },
+      {
+        "id": "LO2",
+        "type": "Location",
+        "text": "the Middle East",
+        "links": []
+      },
+      {
+        "id": "LO3",
+        "type": "Location",
+        "text": "South Asia",
+        "links": []
+      },
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "GoldenHowl",
+        "links": []
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "GoldenRobo",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "breach",
+        "links": [
+          "VI2",
+          "IM1",
+          "IM2"
+        ]
+      },
+      {
+        "id": "VI2",
+        "type": "Victim",
+        "text": "isolated networks",
+        "links": []
+      },
+      {
+        "id": "IM1",
+        "type": "ImpactDamage",
+        "text": "steal sensitive information",
+        "links": []
+      },
+      {
+        "id": "IM2",
+        "type": "ImpactDamage",
+        "text": "exfiltrate data",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "USB monitoring",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "modular backdoors",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Check Point Harmony Endpoint",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "APT.Win.GoldenJackal",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "phishing-as-a-service (PhaaS) platform",
+        "links": [
+          "S4"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Mamba 2FA",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "adversary-in-the-middle (AiTM) phishing attacks",
+        "links": [
+          "EV1",
+          "EV2",
+          "IM3",
+          "S5"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "mimics Microsoft 365 login pages",
+        "links": []
+      },
+      {
+        "id": "EV2",
+        "type": "EvasionTechnique",
+        "text": "bypasses multi-factor authentication methods",
+        "links": [
+          "MIT2",
+          "MIT3"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "one-time codes",
+        "links": []
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "app notifications",
+        "links": []
+      },
+      {
+        "id": "IM3",
+        "type": "ImpactDamage",
+        "text": "stealing credentials and cookies",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Telegram bot",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "39_1",
+    "source_text": "7th October– Threat Intelligence Report. October 7, 2024 https://research.checkpoint.com/2024/7th-october-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 7th October, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Chinese state-sponsored hackers, dubbed “Salt Typhoon”, infiltrated US telecom companies such as Verizon, AT&T, and Lumen Technologies. The attackers gained access to systems used for court-authorized wiretaps, potentially remaining undetected for months while collecting sensitive information. French press agency AFP has disclosed a cyber-attack on its IT systems. According to the agency’s statement, its delivery service has been impacted, and it has contacted the French National Agency for IT Systems Security (ANSSI), as well as French authorities. The company’s website experienced intermittent outages during the incident. Wayne County, Michigan, is dealing with a cyberattack, suspected as ransomware attack, that disrupted government websites and limited several county office operations. Officials have confirmed the attack targeted internal systems, affecting online services such as tax payments and real estate records. Dutch police have identified a “state-sponsored threat actor” as the likely perpetrator of a large-scale data breach discovered last week. The attackers reportedly stole data containing names, emails, phone numbers, and private information of around 65,000 officers. Canadian game developer Red Barrels announced delays in their Outlast game series following a cyberattack on their internal IT systems. While player data was unaffected, production timelines have been significantly impacted. The University Medical Center Health System in Lubbock, Texas, has been forced to divert ambulances due to a ransomware attack that disrupted many of its systems. The incident caused IT outages, affecting radiology systems and patient record access across several clinics. No ransomware group has claimed responsibility for the attack yet. Highline Public Schools in Washington State confirmed a ransomware attack led to the shutdown of its schools in early September. The incident involved unauthorized access to the school district’s network, affecting over 17,500 students. The school district is working to restore affected systems and is providing free credit and identity monitoring services to its employees as a precaution. The Barbados Revenue Authority (BRA) experienced a data breach, with a hacker named “Pryx” claiming access to the administrative portal. Sensitive data, including vehicle registration records, driver’s licenses, passport numbers, and contact details, are reportedly for sale on a Russian-language cybercrime forum. “Pryx” has made a ransom demand, though there has been no response from the government. VULNERABILITIES AND PATCHES A critical remote code execution (RCE) vulnerability has been discovered in Aurba 501, a popular web application framework. This vulnerability allows attackers to execute arbitrary code on targeted systems, potentially compromising sensitive data and services. The flaw exists in the file upload mechanism, and exploitation could lead to full server control. Check Point IPS provides protection against this threat (Aruba 501 Command Injection) A critical remote code execution vulnerability (CVE-2024-45519) in Zimbra’s postjournal service is being actively exploited in the wild. The vulnerability allows unsanitized input to be passed to the popen function, enabling attackers to inject arbitrary commands. Despite patched versions being available, more than 50,000 web-exposed Zimbra servers remain vulnerable. Apple has released updates for iOS and iPadOS to address two security vulnerabilities. One flaw (CVE-2024-44204) could allow the VoiceOver feature to read out a user’s saved passwords. The issue was caused by a logic problem in the Passwords app affecting a range of iPhones and iPads. Another patched flaw (CVE-2024-44207) involved audio capture in iPhone 16 models before the microphone indicator activation. CISA has added the critical vulnerability in Ivanti Endpoint Manager (CVE-2024-29824), with a CVSS score of 9.6, to its Known Exploited Vulnerabilities catalog, due to its active exploitation in the wild. This flaw allows unauthenticated attackers on the same network to execute arbitrary code via an SQL injection in the PatchBiz.dll. Check Point IPS provides protection against this threat (Ivanti Endpoint Manager SQL Injection (CVE-2024-29824)) THREAT INTELLIGENCE REPORTS Check Point Research has uncovered a growing trend of vulnerable Windows drivers being exploited by attackers to gain kernel privileges. The study identifies common characteristics of these drivers and highlights the risks associated with their abuse. Through mass hunting methods, the research reveals thousands of potentially at-risk drivers, including vulnerabilities that can be exploited for privilege escalation and bypassing security mechanisms. In preparation for Prime Day, Check Point Research has identified over 1,000 new Amazon-related domains registered in the last 30 days, 88% of which are malicious or suspicious. More than 100 unique Amazon Prime-themed scam emails targeting consumers and organizations were detected. Researchers have observed a mid-September campaign impersonating Royal Mail to deliver Prince ransomware, a ransomware variant freely available on GitHub. The campaign targeted individuals in the UK and the U.S., distributing ransomware via contact forms and emails. The attack appears mostly destructive since there are no decryption options or data exfiltration capabilities. This suggests that the actors have no intention of decrypting files, even if a ransom is paid.",
+    "entities": [
+      {
+        "id": "TA1",
+        "type": "ThreatActor",
+        "text": "Salt Typhoon",
+        "links": [
+          "IM1",
+          "IM2",
+          "VI1",
+          "VI2",
+          "VI3"
+        ]
+      },
+      {
+        "id": "LO1",
+        "type": "Location",
+        "text": "US",
+        "links": []
+      },
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "Verizon",
+        "links": [
+          "TA1"
+        ]
+      },
+      {
+        "id": "VI2",
+        "type": "Victim",
+        "text": "AT&T",
+        "links": [
+          "TA1"
+        ]
+      },
+      {
+        "id": "VI3",
+        "type": "Victim",
+        "text": "Lumen Technologies",
+        "links": [
+          "TA1"
+        ]
+      },
+      {
+        "id": "IM1",
+        "type": "ImpactDamage",
+        "text": "gained access to systems",
+        "links": []
+      },
+      {
+        "id": "IM2",
+        "type": "ImpactDamage",
+        "text": "collecting sensitive information",
+        "links": []
+      },
+      {
+        "id": "LO2",
+        "type": "Location",
+        "text": "French",
+        "links": []
+      },
+      {
+        "id": "VI4",
+        "type": "Victim",
+        "text": "AFP",
+        "links": [
+          "AP1",
+          "IM3"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "cyber-attack",
+        "links": []
+      },
+      {
+        "id": "LO3",
+        "type": "Location",
+        "text": "French",
+        "links": []
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "ANSSI",
+        "links": []
+      },
+      {
+        "id": "LO4",
+        "type": "Location",
+        "text": "French",
+        "links": []
+      },
+      {
+        "id": "IM3",
+        "type": "ImpactDamage",
+        "text": "intermittent outages",
+        "links": []
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "cyberattack",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "ransomware attack",
+        "links": [
+          "IM4",
+          "IM5"
+        ]
+      },
+      {
+        "id": "IM4",
+        "type": "ImpactDamage",
+        "text": "disrupted government websites",
+        "links": []
+      },
+      {
+        "id": "IM5",
+        "type": "ImpactDamage",
+        "text": "limited several county office operations",
+        "links": []
+      },
+      {
+        "id": "VI5",
+        "type": "Victim",
+        "text": "Dutch police",
+        "links": []
+      },
+      {
+        "id": "IM6",
+        "type": "ImpactDamage",
+        "text": "large-scale data breach",
+        "links": []
+      },
+      {
+        "id": "IM7",
+        "type": "ImpactDamage",
+        "text": "stole data",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "65,000",
+        "links": []
+      },
+      {
+        "id": "LO5",
+        "type": "Location",
+        "text": "Canadian",
+        "links": []
+      },
+      {
+        "id": "VI6",
+        "type": "Victim",
+        "text": "Red Barrels",
+        "links": [
+          "IM8"
+        ]
+      },
+      {
+        "id": "IM8",
+        "type": "ImpactDamage",
+        "text": "delays in their Outlast game series",
+        "links": []
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "cyberattack",
+        "links": []
+      },
+      {
+        "id": "VI7",
+        "type": "Victim",
+        "text": "University Medical Center Health System",
+        "links": [
+          "IM9"
+        ]
+      },
+      {
+        "id": "LO6",
+        "type": "Location",
+        "text": "Texas",
+        "links": []
+      },
+      {
+        "id": "IM9",
+        "type": "ImpactDamage",
+        "text": "divert ambulances",
+        "links": []
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "ransomware attack",
+        "links": [
+          "IM9",
+          "IM10"
+        ]
+      },
+      {
+        "id": "IM10",
+        "type": "ImpactDamage",
+        "text": "IT outages",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "VI8",
+        "type": "Victim",
+        "text": "Highline Public Schools",
+        "links": [
+          "AP6"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "ransomware attack",
+        "links": [
+          "IM18",
+          "MET2"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "September",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "17,500",
+        "links": []
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "free credit and identity monitoring services",
+        "links": []
+      },
+      {
+        "id": "VI9",
+        "type": "Victim",
+        "text": "Barbados Revenue Authority (BRA)",
+        "links": [
+          "IM11"
+        ]
+      },
+      {
+        "id": "IM11",
+        "type": "ImpactDamage",
+        "text": "data breach",
+        "links": []
+      },
+      {
+        "id": "TA2",
+        "type": "ThreatActor",
+        "text": "Pryx",
+        "links": [
+          "VI9"
+        ]
+      },
+      {
+        "id": "TA3",
+        "type": "ThreatActor",
+        "text": "Pryx",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "remote code execution (RCE) vulnerability",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Aurba",
+        "links": []
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "file upload mechanism",
+        "links": [
+          "IM12"
+        ]
+      },
+      {
+        "id": "IM12",
+        "type": "ImpactDamage",
+        "text": "full server control",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Check Point IPS",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45519",
+        "links": [
+          "IM13",
+          "S3",
+          "S2"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Zimbra",
+        "links": [
+          "S4",
+          "V3"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "postjournal",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "IM13",
+        "type": "ImpactDamage",
+        "text": "inject arbitrary commands",
+        "links": []
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "50,000",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Zimbra",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Apple",
+        "links": []
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "iOS",
+        "links": []
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "iPadOS",
+        "links": []
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2024-44204",
+        "links": [
+          "S8"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "VoiceOver",
+        "links": [
+          "IM14"
+        ]
+      },
+      {
+        "id": "IM14",
+        "type": "ImpactDamage",
+        "text": "read out a user’s saved passwords",
+        "links": []
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "Passwords app",
+        "links": [
+          "VI10",
+          "VI11"
+        ]
+      },
+      {
+        "id": "VI10",
+        "type": "Victim",
+        "text": "iPhones",
+        "links": []
+      },
+      {
+        "id": "VI11",
+        "type": "Victim",
+        "text": "iPads",
+        "links": []
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-44207",
+        "links": [
+          "IM15"
+        ]
+      },
+      {
+        "id": "IM15",
+        "type": "ImpactDamage",
+        "text": "audio capture",
+        "links": [
+          "S10"
+        ]
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "iPhone",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "CISA",
+        "links": [
+          "S11"
+        ]
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Ivanti Endpoint Manager",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-29824",
+        "links": [
+          "V7",
+          "S13"
+        ]
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "SQL injection",
+        "links": [
+          "S12"
+        ]
+      },
+      {
+        "id": "S12",
+        "type": "Software",
+        "text": "PatchBiz.dll",
+        "links": []
+      },
+      {
+        "id": "S13",
+        "type": "Software",
+        "text": "Check Point IPS",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "S14",
+        "type": "Software",
+        "text": "Windows drivers",
+        "links": [
+          "IM16"
+        ]
+      },
+      {
+        "id": "IM16",
+        "type": "ImpactDamage",
+        "text": "gain kernel privileges",
+        "links": []
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "bypassing security mechanisms",
+        "links": []
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "Amazon",
+        "links": [
+          "ORG5"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "30 days",
+        "links": []
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "88%",
+        "links": []
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "100",
+        "links": []
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Amazon Prime",
+        "links": []
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "September",
+        "links": []
+      },
+      {
+        "id": "EV2",
+        "type": "EvasionTechnique",
+        "text": "impersonating Royal Mail",
+        "links": [
+          "MA2",
+          "VI12"
+        ]
+      },
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "ransomware",
+        "links": [
+          "S15"
+        ]
+      },
+      {
+        "id": "S15",
+        "type": "Software",
+        "text": "GitHub",
+        "links": [
+          "MA1"
+        ]
+      },
+      {
+        "id": "VI12",
+        "type": "Victim",
+        "text": "individuals in the UK and the U.S.",
+        "links": [
+          "MT2",
+          "IM17",
+          "EV2"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "IM17",
+        "type": "ImpactDamage",
+        "text": "mostly destructive",
+        "links": []
+      },
+      {
+        "id": "LO7",
+        "type": "Location",
+        "text": "Wayne County, Michigan",
+        "links": [
+          "AP2",
+          "AP3"
+        ]
+      },
+      {
+        "id": "LO8",
+        "type": "Location",
+        "text": "Washington State",
+        "links": []
+      },
+      {
+        "id": "IM18",
+        "type": "ImpactDamage",
+        "text": "shutdown of its schools",
+        "links": []
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "Prince ransomware",
+        "links": [
+          "MA1"
+        ]
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "1,000",
+        "links": []
+      },
+      {
+        "id": "MET7",
+        "type": "Metric",
+        "text": "score of 9.6",
+        "links": []
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "October",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "2024",
+        "links": []
+      },
+      {
+        "id": "Time6",
+        "type": "TimeEvent",
+        "text": "October",
+        "links": []
+      },
+      {
+        "id": "Time7",
+        "type": "TimeEvent",
+        "text": "October",
+        "links": []
+      },
+      {
+        "id": "IM19",
+        "type": "ImpactDamage",
+        "text": "court-authorized wiretaps",
+        "links": []
+      },
+      {
+        "id": "IM20",
+        "type": "ImpactDamage",
+        "text": "tax payments",
+        "links": []
+      },
+      {
+        "id": "IM21",
+        "type": "ImpactDamage",
+        "text": "real estate records",
+        "links": []
+      },
+      {
+        "id": "IM22",
+        "type": "ImpactDamage",
+        "text": "radiology systems",
+        "links": []
+      },
+      {
+        "id": "IM23",
+        "type": "ImpactDamage",
+        "text": "patient record access",
+        "links": []
+      },
+      {
+        "id": "IM24",
+        "type": "ImpactDamage",
+        "text": "vehicle registration records",
+        "links": []
+      },
+      {
+        "id": "IM25",
+        "type": "ImpactDamage",
+        "text": "passport numbers",
+        "links": []
+      },
+      {
+        "id": "S16",
+        "type": "Software",
+        "text": "Aruba ",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "40_1",
+    "source_text": "21st October – Threat Intelligence Report. October 21, 2024 https://research.checkpoint.com/2024/21st-october-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 21st October, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Boston Children’s Health Physicians, part of the Boston Children’s Hospital network, suffered a data breach in September, exposing sensitive patient information, including Social Security numbers, medical records, and health insurance details. The breach was discovered after unusual activity was detected on September 6, leading to system shutdowns by September 10. The BianLian ransomware group, responsible for previous high-profile attacks, claimed responsibility for the breach. Check Point Harmony Endpoint and Threat Emulation provide protection against this threat (Ransomware.Wins.BianLian, Ransomware.Wins.BianLian.ta) Insurance giant Globe Life is facing extortion attempts after hackers stole data on over 5,000 individuals from its subsidiary, American Income Life Insurance Company. The stolen information includes Social Security numbers, names, addresses, and health-related data. The threat actors, who did not use ransomware or disrupt operations, have shared some of the stolen data with short sellers and plaintiffs’ attorneys while claiming to possess additional unverified information. Japan’s ruling Liberal Democratic Party (LDP) experienced a distributed denial-of-service (DDoS) cyberattack on its website, disrupting operations at the start of the country’s general election campaign. Pro-Russian hacker groups, including NoName057(16) and the Cyber Army of Russia, claimed responsibility, citing Japan’s upcoming joint military exercise with the U.S. as motivation. Other government and local websites were also affected. Nidec Corporation, a Japanese tech giant, confirmed a data breach following a ransomware attack earlier this year, with stolen data leaked on the dark web after refusing to meet the attackers’ extortion demands. The breach targeted Nidec’s Precision division in Vietnam, where attackers accessed servers using stolen VPN credentials, stealing over 50,000 files, including internal documents, contracts, and business partner communications. The 8BASE ransomware gang initially claimed responsibility, followed by the Everest group. Check Point Harmony Endpoint and Threat Emulation provide protection against this threat Game Freak, the developer behind the Pokémon series, disclosed a cyberattack that occurred in August 2024, resulting in the leak of source code and game designs for unpublished titles, as well as personal information of employees, contractors, and former business associates. Game Freak has assured that players’ data was not affected. Decentralized finance platform Radiant Capital has reported the theft of over $50 million in cryptocurrency following a sophisticated attack that compromised the devices of three trusted developers. Hackers gained access to multiple private keys, enabling them to drain user funds by executing malicious transactions without obvious warning signs. VULNERABILITIES AND PATCHES Google has shared a security update for its Chrome browser, addressing 17 security vulnerabilities. Among the vulnerabilities is CVE-2024-9954, a high severity use-after-free vulnerability that allowed remote attackers to exploit heap corruption. Oracle has released its October patch update; the update included a total of 334 security updates, with fixes for 35 Critical vulnerabilities. The majority of fixes target Oracle Commerce and Oracle Hyperion. A new macOS vulnerability known as “HM Surf” (CVE-2024-44133) allows attackers to bypass the Transparency, Consent, and Control (TCC) technology in macOS. Successful exploitation of the flaw could lead to unauthorized access to a user’s data, including browsing history, camera, microphone, and location. Apple released a fix for this vulnerability in the Sequoia update on September 16th. WordPress plugin Jetpack has released a critical security update, addressing a vulnerability in the Contact Form feature. The vulnerability allowed any logged user on a site to read contact forms submitted by other users. THREAT INTELLIGENCE REPORTS Check Point Research reports that in Q3 2024, global cyberattacks surged by 75% compared to the same period in 2023, with an average of 1,876 attacks per organization. The Education/Research sector was the most targeted, while Africa faced the highest attack rates regionally. Ransomware incidents remained persistent, with North America experiencing 57% of the attacks. The Manufacturing and Healthcare sectors were particularly impacted by ransomware. Check Point Research has analyzed phishing trends for Q3 2024, revealing that Microsoft was the most imitated brand, responsible for 61% of phishing attempts, followed by Apple (12%) and Google (7%). Notably, Alibaba entered the top 10 for the first time, ranking seventh, and Adobe reappeared in the rankings. The most targeted industries were Technology, Social Networks, and Banking. Researchers have uncovered that North Korean IT workers, who infiltrate Western companies by using fake identities, are now extorting their former employers by stealing sensitive data and demanding ransom. These workers, often hired as contractors, leverage tools like VPNs and remote desktop applications to mask their locations. After their employment is terminated, they send extortion emails threatening to leak the stolen data unless paid in cryptocurrency. Researchers have identified a new wave of attacks by the Russian-speaking group UAT-5647, targeting Ukrainian government entities and some Polish organizations using updated variants of RomCom malware. The threat actor’s goal appears to be both data exfiltration and potential ransomware deployment, indicating a dual focus on espionage and financial gain. Check Point Harmony Endpoint and Threat Emulation provide protection against this threat (Backdoor.Wins.Romcom, Backdoor.Win.Romcom, Trojan.Win.RomCom.la, Trojan.Wins.",
+    "entities": [
+      {
+        "id": "MA1",
+        "type": "Malware",
+        "text": "RomCom",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT3",
+        "type": "MalwareType",
+        "text": "Ransomware",
+        "links": []
+      },
+      {
+        "id": "MT4",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "MT5",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "distributed denial-of-service",
+        "links": [
+          "ORG5"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "DDoS",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": [
+          "Time3",
+          "ORG17",
+          "ORG19",
+          "ORG11",
+          "ORG18"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": []
+      },
+      {
+        "id": "TA1",
+        "type": "ThreatActor",
+        "text": "BianLian ransomware group",
+        "links": [
+          "ORG1",
+          "ORG2"
+        ]
+      },
+      {
+        "id": "TA2",
+        "type": "ThreatActor",
+        "text": "NoName057(16)",
+        "links": [
+          "ORG5"
+        ]
+      },
+      {
+        "id": "TA3",
+        "type": "ThreatActor",
+        "text": "Cyber Army of Russia",
+        "links": [
+          "ORG5"
+        ]
+      },
+      {
+        "id": "TA4",
+        "type": "ThreatActor",
+        "text": "8BASE ransomware gang",
+        "links": [
+          "ORG6",
+          "TA5"
+        ]
+      },
+      {
+        "id": "TA5",
+        "type": "ThreatActor",
+        "text": "Everest group",
+        "links": [
+          "ORG6"
+        ]
+      },
+      {
+        "id": "TA6",
+        "type": "ThreatActor",
+        "text": "UAT-5647",
+        "links": [
+          "MA1",
+          "VI1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Boston Children’s Health Physicians",
+        "links": []
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Boston Children’s Hospital",
+        "links": []
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "Globe Life",
+        "links": [
+          "MET8"
+        ]
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "American Income Life Insurance Company",
+        "links": []
+      },
+      {
+        "id": "ORG5",
+        "type": "Organization",
+        "text": "Liberal Democratic Party",
+        "links": []
+      },
+      {
+        "id": "ORG6",
+        "type": "Organization",
+        "text": "Nidec Corporation",
+        "links": []
+      },
+      {
+        "id": "ORG7",
+        "type": "Organization",
+        "text": "Game Freak",
+        "links": []
+      },
+      {
+        "id": "ORG8",
+        "type": "Organization",
+        "text": "Game Freak",
+        "links": []
+      },
+      {
+        "id": "ORG9",
+        "type": "Organization",
+        "text": "Radiant Capital",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "ORG10",
+        "type": "Organization",
+        "text": "Google",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "ORG11",
+        "type": "Organization",
+        "text": "Google",
+        "links": [
+          "MET7"
+        ]
+      },
+      {
+        "id": "ORG12",
+        "type": "Organization",
+        "text": "Oracle",
+        "links": []
+      },
+      {
+        "id": "ORG13",
+        "type": "Organization",
+        "text": "Oracle",
+        "links": []
+      },
+      {
+        "id": "ORG14",
+        "type": "Organization",
+        "text": "Oracle",
+        "links": []
+      },
+      {
+        "id": "ORG15",
+        "type": "Organization",
+        "text": "Apple",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "ORG16",
+        "type": "Organization",
+        "text": "Apple",
+        "links": [
+          "MET6"
+        ]
+      },
+      {
+        "id": "ORG17",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": []
+      },
+      {
+        "id": "ORG18",
+        "type": "Organization",
+        "text": "Alibaba",
+        "links": []
+      },
+      {
+        "id": "ORG19",
+        "type": "Organization",
+        "text": "Adobe",
+        "links": []
+      },
+      {
+        "id": "IN1",
+        "type": "Industry",
+        "text": "Education/Research",
+        "links": []
+      },
+      {
+        "id": "IN2",
+        "type": "Industry",
+        "text": "Manufacturing",
+        "links": []
+      },
+      {
+        "id": "IN3",
+        "type": "Industry",
+        "text": "Healthcare",
+        "links": []
+      },
+      {
+        "id": "IN4",
+        "type": "Industry",
+        "text": "technology",
+        "links": []
+      },
+      {
+        "id": "IN5",
+        "type": "Industry",
+        "text": "Technology",
+        "links": []
+      },
+      {
+        "id": "IN6",
+        "type": "Industry",
+        "text": "Social Networks",
+        "links": []
+      },
+      {
+        "id": "IN7",
+        "type": "Industry",
+        "text": "Banking",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Chrome",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "macOS",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "macOS",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "WordPress",
+        "links": []
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Jetpack",
+        "links": []
+      },
+      {
+        "id": "LO1",
+        "type": "Location",
+        "text": "Japan",
+        "links": []
+      },
+      {
+        "id": "LO2",
+        "type": "Location",
+        "text": "Japan",
+        "links": []
+      },
+      {
+        "id": "LO3",
+        "type": "Location",
+        "text": "Vietnam",
+        "links": []
+      },
+      {
+        "id": "LO4",
+        "type": "Location",
+        "text": "Africa",
+        "links": []
+      },
+      {
+        "id": "LO5",
+        "type": "Location",
+        "text": "North America",
+        "links": []
+      },
+      {
+        "id": "LO6",
+        "type": "Location",
+        "text": "U.S.",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "August 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Q3 2024",
+        "links": []
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "Q3 2024",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "$50 million",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "75%",
+        "links": []
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "1,876",
+        "links": []
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "57%",
+        "links": []
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "61%",
+        "links": []
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "12%",
+        "links": []
+      },
+      {
+        "id": "MET7",
+        "type": "Metric",
+        "text": "7%",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Check Point Research",
+        "links": [
+          "TA6"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Check Point Research",
+        "links": [
+          "TA6"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Check Point Harmony Endpoint",
+        "links": [
+          "S8"
+        ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "Check Point Harmony Endpoint",
+        "links": [
+          "S9"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Threat Emulation",
+        "links": []
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "Threat Emulation",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-9954",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-44133",
+        "links": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "use-after-free",
+        "links": []
+      },
+      {
+        "id": "VI1",
+        "type": "Victim",
+        "text": "Ukrainian government entities",
+        "links": []
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "September",
+        "links": []
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "Backdoor.Wins.Romcom",
+        "links": [
+          "MIT2"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "Backdoor.Win.Romcom",
+        "links": [
+          "MIT3"
+        ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "Trojan.Win.RomCom.la",
+        "links": [
+          "MIT4"
+        ]
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "Trojan.Wins",
+        "links": []
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Threat Emulation",
+        "links": [
+          "MA3"
+        ]
+      },
+      {
+        "id": "MA2",
+        "type": "Malware",
+        "text": "Ransomware.Wins.BianLian",
+        "links": []
+      },
+      {
+        "id": "MA3",
+        "type": "Malware",
+        "text": "Ransomware.Wins.BianLian.ta",
+        "links": []
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Check Point Harmony Endpoint",
+        "links": [
+          "MA2"
+        ]
+      },
+      {
+        "id": "LO7",
+        "type": "Location",
+        "text": "Polish",
+        "links": []
+      },
+      {
+        "id": "Time5",
+        "type": "TimeEvent",
+        "text": "2023",
+        "links": []
+      },
+      {
+        "id": "Time6",
+        "type": "TimeEvent",
+        "text": "21st October",
+        "links": []
+      },
+      {
+        "id": "Time7",
+        "type": "TimeEvent",
+        "text": "October 21, 2024",
+        "links": []
+      },
+      {
+        "id": "Time8",
+        "type": "TimeEvent",
+        "text": "21st October",
+        "links": []
+      },
+      {
+        "id": "MET8",
+        "type": "Metric",
+        "text": "5,000 individuals",
+        "links": []
+      },
+      {
+        "id": "MET9",
+        "type": "Metric",
+        "text": "50,000 files",
+        "links": []
+      },
+      {
+        "id": "MET10",
+        "type": "Metric",
+        "text": "17 security vulnerabilities",
+        "links": []
+      },
+      {
+        "id": "MET11",
+        "type": "Metric",
+        "text": "334 security updates",
+        "links": []
+      },
+      {
+        "id": "MET12",
+        "type": "Metric",
+        "text": "35 Critical vulnerabilities",
+        "links": []
+      },
+      {
+        "id": "Time9",
+        "type": "TimeEvent",
+        "text": "September 16th",
+        "links": []
+      },
+      {
+        "id": "Time10",
+        "type": "TimeEvent",
+        "text": "September 10.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "40_2",
+    "source_text": "Win.Romcom, Trojan.Win.RomCom.la, Trojan.Wins.RomCom)",
+    "entities": [
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "Win.Romcom",
+        "links": []
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "Trojan.Win.RomCom.la",
+        "links": []
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "Trojan.Wins.RomCom",
+        "links": []
+      }
+    ]
+  }
+]

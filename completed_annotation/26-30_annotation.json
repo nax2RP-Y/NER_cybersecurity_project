@@ -1,0 +1,847 @@
+[
+  {
+    "text": "Gayfemboy Botnet targets Four-Faith router vulnerability. Pierluigi Paganini January 08, 2025 Gayfemboy, a Mirai botnet variant, has been exploiting a flaw in Four-Faith industrial routers to launch DDoS attacks since November 2024. The Gayfemboy botnet was first identified in February 2024, it borrows the code from the basic Mirai variant and now integrates N-day and 0-day exploits. By November 2024, Gayfemboy exploited 0-day vulnerabilities in Four-Faith industrial routers and Neterbit routers and Vimar smart home devices, with over 15,000 daily active nodes. Operators behind the botnet also launched DDoS attacks against researchers tracking it. QiAnXin XLab experts observed the Gayfemboy delivering its bot by exploiting more than 20 vulnerabilities, they also attempted to exploit Telnet weak credentials. The researchers discovered that attackers targeted the zero-day vulnerability CVE-2024-12856 in Four-Faith industrial routers along with several unknown vulnerabilities affecting Neterbit and Vimar devices. Gayfemboy exploits various vulnerabilities, including CVE-2013-3307, CVE-2021-35394, CVE-2024-8957, and others in DVRs, routers, and security appliances. Most of the infections are in China, the United States, Iran, Russia, and Turkey. “When Gayfemboy bots connect to the C2, they carry grouping information used to identify and organize infected devices, enabling attackers to efficiently manage and control the large botnet. This grouping information typically includes key identifiers, such as the device’s operating system type or other identifying details.” reads the report published by QiAnXin XLab. “Many attackers also prefer to use the infection method as an identifier. Gayfemboy’s grouping information is based on device details. The main infected devices are as follows: The Gayfemboy botnet has been launching DDoS attacks against hundreds of global targets since February 2024, with activity peaking in October and November. Key targets include China, the U.S., Germany, and the U.K. The botnet launched 10–30 second DDoS attacks on domains registered for analysis, targeting a VPS hosted by a cloud provider. Attacks triggered blackholing of VPS traffic for over 24 hours. With no DDoS protection, the team stopped resolving the domains. Traffic peaked at 100GB, per provider estimates. The botnet is based on Mirai, the analysis of the code revealed it includes plaintext strings and a custom “gayfemboy” registration packet. The author added new commands and a PID-hiding function. Despite its evolution, its plaintext strings and unchanged output message, “we gone now,” highlight lax protection efforts. “DDoS (Distributed Denial of Service) is a highly reusable and relatively low-cost cyberattack weapon. It can launch large-scale traffic attacks instantly using distributed botnets, malicious tools, or amplification techniques, depleting, disabling, or interrupting the target network’s resources. As a result, DDoS has become one of the most common and destructive forms of cyberattacks.” concludes the report that includes Indicators of Compromise (IoCs). “Its attack modes are diverse, attack paths are highly concealed, and it can employ continuously evolving strategies and techniques to conduct precise strikes against various industries and systems, posing a significant threat to enterprises, government organizations, and individual users.” Pierluigi Paganini (SecurityAffairs – hacking, botnet)",
+    "entities": [
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Gayfemboy",
+        "links": ["M2", "MT1", "R2", "ORG1", "ORG2", "ORG3", "LOC1", "LOC2", "LOC3", "LOC4", "LOC5", "LOC6", "LOC7", "Time2", "Time3", "MET1", "MET2", "EV1", "VIC1", "VIC2", "V1", "V2", "V3", "V4", "V5", "AP1", "AP2", "AP3"]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "Mirai",
+        "links": ["M1"]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "Botnet",
+        "links": ["M1"]
+      },
+      {
+        "id": "R1",
+        "type": "Researcher",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "R2",
+        "type": "Researcher",
+        "text": "QiAnXin XLab",
+        "links": ["M1", "MET2", "V1", "V2", "MIT1"]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Four-Faith",
+        "links": ["M1", "V1"]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Neterbit",
+        "links": ["M1"]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "Vimar",
+        "links": ["M1"]
+      },
+      {
+        "id": "ORG4",
+        "type": "Organization",
+        "text": "SecurityAffairs",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "China",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "United States",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Iran",
+        "links": ["M1"]
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "Russia",
+        "links": ["M1"]
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "Turkey",
+        "links": ["M1"]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "Germany",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "U.K.",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "Time1",
+        "type": "Time",
+        "text": "January 08, 2025",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "Time",
+        "text": "November 2024",
+        "links": ["M1", "MET1", "AP2"]
+      },
+      {
+        "id": "Time3",
+        "type": "Time",
+        "text": "February 2024",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "Time4",
+        "type": "Time",
+        "text": "10–30 second",
+        "links": ["AP2"]
+      },
+      {
+        "id": "Time5",
+        "type": "Time",
+        "text": "24 hours",
+        "links": ["IMP1"]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "15,000 daily active nodes",
+        "links": ["M1", "Time2"]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "20 vulnerabilities",
+        "links": ["M1", "R2"]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "hundreds of global targets",
+        "links": ["AP2"]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "100GB",
+        "links": ["VIC2"]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "PID-hiding function",
+        "links": ["M1"]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "researchers tracking it",
+        "links": ["M1", "AP2"]
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "a VPS hosted by a cloud provider",
+        "links": ["M1", "MET4", "AP2", "IMP1"]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "router vulnerability",
+        "links": ["M1", "R2", "ORG1", "AP1"]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "Telnet weak credentials",
+        "links": ["M1", "R2", "AP3"]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2013-3307",
+        "links": ["M1", "AP1"]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "CVE-2021-35394",
+        "links": ["M1", "AP1"]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-8957",
+        "links": ["M1", "AP1"]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "exploiting a flaw in Four-Faith industrial routers",
+        "links": ["M1", "V1", "V3", "V4", "V5"]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "DDoS attacks",
+        "links": ["M1", "LOC1", "LOC2", "LOC6", "LOC7", "Time2", "Time3", "Time4", "MET3", "VIC1", "VIC2", "AP4", "IMP1"]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "exploit Telnet weak credentials",
+        "links": ["M1", "V2"]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "amplification techniques",
+        "links": ["AP2"]
+      },
+      {
+        "id": "IMP1",
+        "type": "Impact",
+        "text": "blackholing of VPS traffic",
+        "links": ["Time5", "VIC2", "AP2", "MIT1"]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation",
+        "text": "stopped resolving the domains",
+        "links": ["R2", "IMP1"]
+      }
+    ]
+  },
+  {
+    "text": "Google's Threat Analysis Group analyzes recent state-sponsored campaigns exploiting the WinRAR vulnerability, CVE-2023-38831.",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Researcher",
+        "text": "Google's Threat Analysis Group",
+        "links": ["S1", "V1", "AP1"]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "WinRAR",
+        "links": ["R1", "V1"]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "WinRAR vulnerability",
+        "links": ["R1", "S1", "AP1"]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "exploiting the WinRAR vulnerability",
+        "links": ["R1", "V1"]
+      }
+    ]
+  },
+  {
+    "text": "U.S. CISA adds CyberPanel flaw to its Known Exploited Vulnerabilities catalog. Pierluigi Paganini December 06, 2024 U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds CyberPanel flaw to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the CyberPanel flaw CVE-2024-51378 (CVSS score: 10.0) to its Known Exploited Vulnerabilities (KEV) catalog. The getresetstatus vulnerability in CyberPanel (before commit 1c0c6cb) affects dns/views.py and ftp/views.py. Remote attackers could bypass authentication and execute arbitrary commands by exploiting a flaw in secMiddleware, which only validates POST requests. Attackers can manipulate the statusfile property with shell metacharacters. “getresetstatus in dns/views.py and ftp/views.py in CyberPanel (aka Cyber Panel) before 1c0c6cb allows remote attackers to bypass authentication and execute arbitrary commands via /dns/getresetstatus or /ftp/getresetstatus by bypassing secMiddleware (which is only for a POST request) and using shell metacharacters in the statusfile property, as exploited in the wild in October 2024 by PSAUX.” reads the advisory. This vulnerability impacts versions up to 2.3.6 and the unpatched 2.3.7. The vulnerability was exploited in a large-scale hacking campaign that targeted more than 22,000 CyberPanel instances. The attack aimed at deploying the PSAUX ransomware attack. “the threat intel search engine LeakIX reported that 21,761 vulnerable CyberPanel instances were exposed online, and nearly half (10,170) were in the United States.” reported Bleeping Computer. “LeakIX has now told BleepingComputer that threat actors mass-exploited the exposed CyberPanel servers to install the PSAUX ransomware.” The PSAUX ransomware operation has been active since June 2024, the threat actors exploit vulnerabilities and misconfigurations in exposed web servers to carry out attacks. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend private organizations review the Catalog and address the vulnerabilities in their infrastructure. CISA orders federal agencies to fix this vulnerability by December 25, 2024. Pierluigi Paganini (SecurityAffairs – hacking, CISA Known Exploited Vulnerabilities catalog)",
+    "entities": [
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "PSAUX",
+        "links": ["M1", "Time3", "VIC1", "V1", "AP4", "AP5"]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "PSAUX ransomware",
+        "links": ["T1", "R3", "VIC1", "IMP1"]
+      },
+      {
+        "id": "R1",
+        "type": "Researcher",
+        "text": "U.S. CISA",
+        "links": ["ORG2", "Time4", "V1", "MIT2", "MIT3"]
+      },
+      {
+        "id": "R2",
+        "type": "Researcher",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "R3",
+        "type": "Researcher",
+        "text": "LeakIX",
+        "links": ["M1", "ORG1", "MET3", "MET4", "AP4"]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Bleeping Computer",
+        "links": ["R3"]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "FCEB agencies",
+        "links": ["R1", "MIT1", "MIT3"]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "SecurityAffairs",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "United States",
+        "links": ["MET4"]
+      },
+      {
+        "id": "Time1",
+        "type": "Time",
+        "text": "December 06, 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "Time",
+        "text": "October 2024",
+        "links": ["V1"]
+      },
+      {
+        "id": "Time3",
+        "type": "Time",
+        "text": "June 2024",
+        "links": ["T1"]
+      },
+      {
+        "id": "Time4",
+        "type": "Time",
+        "text": "December 25, 2024",
+        "links": ["R1", "MIT1", "MIT3"]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score: 10.0",
+        "links": ["V1"]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "22,000 CyberPanel instances",
+        "links": ["VIC1", "V1"]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "21,761 vulnerable CyberPanel instances",
+        "links": ["R3", "VIC1"]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "10,170",
+        "links": ["R3", "LOC1"]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "CyberPanel",
+        "links": ["S2", "S3", "S4", "VIC1", "V1"]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "1c0c6cb",
+        "links": ["S1", "V1"]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "2.3.6",
+        "links": ["S1", "V1"]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "2.3.7",
+        "links": ["S1", "V1"]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "CyberPanel instances",
+        "links": ["T1", "M1", "MET2", "MET3", "S1", "V1", "AP4", "IMP1"]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-51378",
+        "links": ["T1", "R1", "Time2", "MET1", "MET2", "S1", "S2", "S3", "S4", "VIC1", "V2", "AP1", "AP2", "AP3", "MIT1", "MIT3"]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "a flaw in secMiddleware",
+        "links": ["V1", "AP1"]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "bypass authentication",
+        "links": ["V1", "V2", "AP2"]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "execute arbitrary commands",
+        "links": ["V1", "AP1", "AP3"]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "manipulate the statusfile property with shell metacharacters",
+        "links": ["V1", "AP2"]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "mass-exploited",
+        "links": ["T1", "R3", "VIC1"]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "exploit vulnerabilities and misconfigurations in exposed web servers",
+        "links": ["T1"]
+      },
+      {
+        "id": "IMP1",
+        "type": "Impact",
+        "text": "deploying the PSAUX ransomware",
+        "links": ["M1", "VIC1"]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation",
+        "text": "address the identified vulnerabilities by the due date",
+        "links": ["ORG2", "Time4", "V1"]
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation",
+        "text": "review the Catalog and address the vulnerabilities in their infrastructure",
+        "links": ["R1"]
+      },
+      {
+        "id": "MIT3",
+        "type": "Mitigation",
+        "text": "fix this vulnerability",
+        "links": ["R1", "ORG2", "Time4", "V1"]
+      }
+    ]
+  },
+  {
+    "text": "WrnRAT Distributed Under the Guise of Gambling Games. Oct 22 2024. AhnLab SEcurity intelligence Center (ASEC) recently discovered that malware was being distributed under the guise of gambling games such as badugi, 2-player go-stop, and hold’em. The threat actor created a website disguised as a gambling game site, and if the game launcher is downloaded, it installs malware that can control the infected system and steal information. The malware appears to have been created by the threat actor and is referred to as WrnRAT based on the strings used in its creation. Figure 1. Deceitful page for downloading gambling games The above case appears to be just one instance, and there is also evidence of distribution disguised as a computer optimization program. For the distribution of malware, platforms like HFS were used. Figure 2. Platforms used for malware distribution It is presumed that batch malware is initially installed, through which a dropper is installed. A characteristic of the batch script is that it contains comments written in Korean. Figure 3. Batch installer The dropper malware is distributed under names like “Installer2.exe”, “Installer3.exe”, and “installerABAB.exe”, and it was developed in .NET. When executed, the dropper creates a launcher and WrnRAT, executes WrnRAT using the launcher, and then deletes itself. WrnRAT is created in a path disguised as Internet Explorer under the name “iexplorer.exe”. Figure 4. Dropper and launcher malware WrnRAT is developed in Python and is distributed as an executable file using PyInstaller. The primary feature of WrnRAT is to transmit captures of the user’s screen, but it also supports sending basic system information and terminating specific processes. The threat actor is also creating and using additional malware that configures firewalls. Table 1. Commands supported by WrnRAT Figure 5. Configuration data of WrnRAT Recently, malware disguised as gambling games such as badugi, 2-player go-stop, and hold’em is being distributed to steal information. The threat actor appears to be motivated by financial gain and targets users of gambling games to capture screenshots. As a result, the attacker can monitor the gameplay of gambling game users, and illegal game users may incur additional financial losses. Users should avoid downloading installers from illegal and suspicious sources. Also, V3 should be updated to the latest version so that malware infection can be prevented. MD5 0159b9367f0d0061287120f97ee55513 03896b657e434eb685e94c9a0df231a4 0725f072bcd9ca44a54a39dcec3b75d7 0d9e94a43117a087d456521abd7ebc03 1b8dfc3f131aaf091ba074a6e4f8bbe6 URL http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/MicrosoftEdgeUpdate[.]exe http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/bound[.]exe http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/iexplore[.]exe http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/installerABAB[.]cmd http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/installerABAB[.]exe FQDN aaba1[.]kro[.]kr delete1[.]kro[.]kr inddio23[.]kro[.]kr nt89kro[.]kr nt89s[.]kro[.]kr IP 160[.]251[.]93[.]181",
+    "entities": [
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "WrnRAT",
+        "links": ["MT2", "MT3", "R1", "S1", "S3", "S4", "PL1", "IOC4", "IOC5", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10", "IOC11", "IOC12", "IOC13", "IOC14", "IOC15", "IOC16", "IOC17", "IOC18", "IOC19", "IOC20", "VIC1", "AP1", "AP2", "AP3", "AP4", "AP5", "MIT2"]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "batch malware",
+        "links": ["MT2"]
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "dropper",
+        "links": ["M1", "MT1", "MT3", "S2", "IOC1", "IOC2", "IOC3", "EV1"]
+      },
+      {
+        "id": "MT3",
+        "type": "MalwareType",
+        "text": "launcher",
+        "links": ["M1", "MT2"]
+      },
+      {
+        "id": "R1",
+        "type": "Researcher",
+        "text": "AhnLab SEcurity intelligence Center (ASEC)",
+        "links": ["M1", "AP1"]
+      },
+      {
+        "id": "Time1",
+        "type": "Time",
+        "text": "Oct 22 2024",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "HFS",
+        "links": ["M1"]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": ".NET",
+        "links": ["MT2"]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Internet Explorer",
+        "links": ["M1", "IOC4", "AP4"]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "PyInstaller",
+        "links": ["M1"]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "V3",
+        "links": ["MIT2"]
+      },
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "Python",
+        "links": ["M1"]
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "MD5",
+        "links": ["IOC5", "IOC6", "IOC7", "IOC8", "IOC9"]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "Installer2.exe",
+        "links": ["MT2"]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "Installer3.exe",
+        "links": ["MT2"]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "installerABAB.exe",
+        "links": ["MT2"]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "iexplorer.exe",
+        "links": ["M1", "S3", "AP4"]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "0159b9367f0d0061287120f97ee55513",
+        "links": ["M1", "ALG1"]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "03896b657e434eb685e94c9a0df231a4",
+        "links": ["M1", "ALG1"]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "0725f072bcd9ca44a54a39dcec3b75d7",
+        "links": ["M1", "ALG1"]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "0d9e94a43117a087d456521abd7ebc03",
+        "links": ["M1", "ALG1"]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "1b8dfc3f131aaf091ba074a6e4f8bbe6",
+        "links": ["M1", "ALG1"]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/MicrosoftEdgeUpdate[.]exe",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC11",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/bound[.]exe",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC12",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/iexplore[.]exe",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC13",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/installerABAB[.]cmd",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC14",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//112[.]187[.]111[.]83[:]5723/installerABAB/installerABAB[.]exe",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC15",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "aaba1[.]kro[.]kr",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC16",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "delete1[.]kro[.]kr",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC17",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "inddio23[.]kro[.]kr",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC18",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "nt89kro[.]kr",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC19",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "nt89s[.]kro[.]kr",
+        "links": ["M1"]
+      },
+      {
+        "id": "IOC20",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "160[.]251[.]93[.]181",
+        "links": ["M1"]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "deletes itself",
+        "links": ["MT2"]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "users of gambling games",
+        "links": ["M1", "AP5", "IMP1"]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "Distributed Under the Guise of Gambling Games",
+        "links": ["M1", "R1", "AP2", "MIT1"]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "created a website disguised as a gambling game site",
+        "links": ["M1", "AP1"]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "distribution disguised as a computer optimization program",
+        "links": ["M1"]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "created in a path disguised as Internet Explorer",
+        "links": ["M1", "S3", "IOC4"]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "transmit captures of the user’s screen",
+        "links": ["M1", "VIC1", "IMP1"]
+      },
+      {
+        "id": "IMP1",
+        "type": "Impact",
+        "text": "monitor the gameplay of gambling game users",
+        "links": ["VIC1", "AP5"]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation",
+        "text": "avoid downloading installers from illegal and suspicious sources",
+        "links": ["AP1"]
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation",
+        "text": "V3 should be updated to the latest version",
+        "links": ["M1", "S5"]
+      }
+    ]
+  },
+  {
+    "text": "behavior, https, hunting, infrastructure, ja3, ja4, malware behavior, network capture, pivot, sandbox, threat hunting, tls, yara Unveiling Hidden Connections: JA4 Client Fingerprinting on VirusTotal. Friday, October 18, 2024 Karl Hiramoto Leave a comment VirusTotal has incorporated a powerful new tool to fight against malware: JA4 client fingerprinting. This feature allows security researchers to track and identify malicious files based on the unique characteristics of their TLS client communications. JA4: A More Robust Successor to JA3. JA4, developed by FoxIO, represents a significant advancement over the older JA3 fingerprinting method. JA3's effectiveness had been hampered by the increasing use of TLS extension randomization in https clients, which made fingerprints less consistent. JA4 was specifically designed to be resilient to this randomization, resulting in more stable and reliable fingerprints. Unveiling the Secrets of the Client Hello. JA4 fingerprinting focuses on analyzing the TLS Client Hello packet, which is sent unencrypted from the client to the server at the start of a TLS connection. This packet contains a treasure trove of information that can uniquely identify the client application or its underlying TLS library. Some of the key elements extracted by JA4 include: TLS Version: The version of TLS supported by the client. Cipher Suites: The list of cryptographic algorithms the client can use. TLS Extensions: Additional features and capabilities supported by the client. ALPN (Application-Layer Protocol Negotiation): The application-level protocol, such as HTTP/2 or HTTP/3, that the client wants to use after the TLS handshake. JA4 in Action: Pivoting and Hunting on VirusTotal. VirusTotal has integrated JA4 fingerprinting into its platform through the behavior_network file search modifier. This allows analysts to quickly discover relationships between files based on their JA4 fingerprints. To find the JA4 value, navigate to the \"behavior\" section of the desired sample and locate the TLS subsection. In addition to JA4, you might also find JA3 or JA3S there. Example Search: Let's say you've encountered a suspicious file that exhibits the JA4 fingerprint \"t10d070600_c50f5591e341_1a3805c3aa63\" during VirusTotal's behavioral analysis. You can click on this JA4 to pivot using the search query behavior_network:t10d070600_c50f5591e341_1a3805c3aa63 finding other files with the same fingerprint This search will pivot you to additional samples that share the same JA4 fingerprint, suggesting they might be related. This could indicate that these files are part of the same malware family or share a common developer or simply share a common TLS library. Wildcard Searches. To broaden your search, you can use wildcards within the JA4 hash. For instance, the search: behaviour_network:t13d190900_*_97f8aa674fd9 Returns files that match the JA4_A and JA4_C components of the JA4 hash while allowing for variations in the middle section, which often corresponds to the cipher suite. This technique is useful for identifying files that might use different ciphers but share other JA4 characteristics. YARA Hunting Rules: Automating JA4-Based Detection. YARA hunting rules using the \"vt\" module can be written to automatically detect files based on their JA4 fingerprints. Here's an example of a YARA rule that targets a specific JA4 fingerprint: This rules will flag any file submitted to VirusTotal that exhibits the matching JA4 fingerprint. The first example only matches \"t12d190800_d83cc789557e_7af1ed941c26\" during behavioral analysis. The second rule will match a regular expression /t10d070600_.*_1a3805c3aa63/, only matching JA4_A and JA4_C components, excluding the JA4_B cipher suite. These fingerprints could be linked to known malware, a suspicious application, or any TLS client behavior that is considered risky by security analysts. A few Interesting JA4 Hash examples. JA4: Elevating Threat Hunting on VirusTotal. VirusTotal's adoption of JA4 client fingerprinting will provide users with an invaluable tool for dissecting and tracking TLS client behaviors, leading to enhanced threat hunting, pivoting, and more robust malware identification. Happy Hunting.",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "Researcher",
+        "text": "Karl Hiramoto",
+        "links": []
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "FoxIO",
+        "links": ["ALG2"]
+      },
+      {
+        "id": "Time1",
+        "type": "Time",
+        "text": "October 18, 2024",
+        "links": []
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "yara",
+        "links": ["MIT3", "MIT4"]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "VirusTotal",
+        "links": ["ALG2", "MIT1", "MIT2", "MIT3"]
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "ja3",
+        "links": ["ALG2"]
+      },
+      {
+        "id": "ALG2",
+        "type": "Algorithm",
+        "text": "ja4",
+        "links": ["ORG1", "S2", "ALG1", "ALG3", "IOC1", "IOC2", "MIT1", "MIT2", "MIT3", "MIT4"]
+      },
+      {
+        "id": "ALG3",
+        "type": "Algorithm",
+        "text": "JA3S",
+        "links": ["ALG2"]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "ja4",
+        "text": "t10d070600_c50f5591e341_1a3805c3aa63",
+        "links": ["ALG2", "MIT1"]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "ja4",
+        "text": "t12d190800_d83cc789557e_7af1ed941c26",
+        "links": ["ALG2", "MIT4"]
+      },
+      {
+        "id": "MIT1",
+        "type": "Mitigation",
+        "text": "behavior_network:t10d070600_c50f5591e341_1a3805c3aa63",
+        "links": ["S2", "ALG2", "IOC1"]
+      },
+      {
+        "id": "MIT2",
+        "type": "Mitigation",
+        "text": "behaviour_network:t13d190900_*_97f8aa674fd9",
+        "links": ["S2", "ALG2"]
+      },
+      {
+        "id": "MIT3",
+        "type": "Mitigation",
+        "text": "YARA hunting rules using the \"vt\" module",
+        "links": ["S1", "S2", "ALG2"]
+      },
+      {
+        "id": "MIT4",
+        "type": "Mitigation",
+        "text": "a YARA rule that targets a specific JA4 fingerprint",
+        "links": ["S1", "ALG2", "IOC2"]
+      }
+    ]
+  }
+]

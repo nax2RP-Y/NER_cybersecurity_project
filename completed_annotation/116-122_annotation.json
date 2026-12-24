@@ -1,0 +1,2827 @@
+[
+  {
+    "id_as_text_chunk": "116_1",
+    "source_text": "Important Update: IP Address Change for VirusTotal Tuesday, November 12, 2024 Francisco Santos We're making a change to the IP address for www.virustotal.com. If you're currently whitelisting our IP address in your firewall or proxy, you'll need to update your rules to maintain access to VirusTotal. Starting November 25th, we'll be gradually transitioning the resolution of www.virustotal.com to a new IP address: 34.54.88.138. If you have hardcoded the previous IP address (74.125.34.46) in your firewall or proxy, you'll need to update your configuration to include the new IP address. This will ensure continued access to VirusTotal. Note for Big Files API Users: If you use the Big Files endpoint (https://docs.virustotal.com/reference/files-upload-url) for submitting files larger than 32MB, remember that it provides a URL pointing to the bigfiles.virustotal.com domain. This domain is managed by a ghs.googlehosted.com load balancer, which uses dynamic IP address resolution. Please ensure your firewall rules can accommodate this. We'll be implementing this change gradually starting on November 25th to minimize any potential disruption. We understand that this change may require adjustments to your systems, and we appreciate your prompt attention to this matter. If you have any questions or concerns, please don't hesitate to contact us.",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "VirusTotal",
+        "links": [
+          "IOC1",
+          "MIT1",
+          "S2"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "November 12, 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Francisco Santos",
+        "links": []
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "www.virustotal.com",
+        "links": [
+          "IOC2",
+          "IOC3",
+          "S1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "34.54.88.138",
+        "links": [
+          "IOC1",
+          "IOC3",
+          "MIT1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "74.125.34.46",
+        "links": [
+          "IOC1",
+          "IOC2",
+          "MIT1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "update your configuration to include the new IP address",
+        "links": [
+          "IOC2",
+          "IOC3",
+          "S1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "API Users",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Big Files endpoint",
+        "links": [
+          "IND1",
+          "IOC4",
+          "MET1",
+          "S1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "32MB",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "bigfiles.virustotal.com",
+        "links": [
+          "IOC5",
+          "S2"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "domain",
+        "text": "ghs.googlehosted.com",
+        "links": [
+          "IOC4"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "117_1",
+    "source_text": "October 2024 Security Issues in Korean & Global Financial Sector. Nov 05 2024. This report comprehensively covers real-world cyber threats and security issues that have occurred in the financial industry both in Korea and abroad. This article includes an analysis of malware and phishing cases distributed to the financial industry. It also provides a list of the top 10 malware strains targeting the financial industry and the statistics on industries to which Korean accounts leaked via Telegram belong. A case of phishing emails distributed to the financial industry is also covered in detail. The analysis also covers major financial threats and cases in the dark web. The threat and cases of credit card data breach, financial institution database breach, and the cases of ransomware breach and infection against the financial sector are examined. Deep Web and Dark Web Issues in the Financial Sector Case of Database Breach Targeted Company: https://www.credit-***.com The data of Swiss financial service company Credit *** was breached and leaked on the cybercrime forum BreachForums. Credit *** is a global financial service company that has been continuously growing for over 150 years since its establishment in 1856 as Schweizerische *** (***), a bank that raised funds for the expansion of the Swiss railway network and industrialization. It operates in 50 countries around the world and employs over 45,000 people in 150 countries. Currently, Credit *** has merged with *** AG, and under Swiss law, *** AG has succeeded to all assets and liabilities of Credit ***. Threat Actor (888) claimed to have leaked 92,130 pieces of data from Credit ***, including claim IDs, customer names, customer genders, claimant names, claimant dates of birth, claimant genders, claimant relationships, claimant ages, reservation dates, claim creation dates, employee codes, insurance plan types, company names, and other details. However, due to the fact that Threat Actor (888) has posted fake breach claims multiple times in the past, the authenticity of this breach is currently being questioned. Ransomware Breach Cases The KillSec, Meow, and RansomHub ransomware gangs have breached multiple financial companies and posted their information on the Dedicated Leak Sites (DLS) operated by the gangs. The cases of breach are as follows: Ransomware: KillSec Targeted Company: https://group.***.com/ The ransomware gang KillSec claimed to have attacked the world’s largest financial service group, P***, in China. P*** is one of the world’s largest financial service companies, established in China in 1988, with over 232 million retail customers. They offer a wide range of services and products, including insurance, banking, investment, fintech, health, and elderly care. Through their comprehensive financial and social services, they have become one of China’s leading financial institutions and play a crucial role in the global market. KillSec claimed to have stolen 323GB of internal data from P***. The stolen data includes the insurance subscriber’s name, identification number, insurance period, and insurance claim details according to specific conditions. Part of the stolen data was released as a sample. The ransomware gang stated that if no agreement is reached by October 16, 2024, they will release all of the data. Cases of Damage Due to Sale of Access Privileges Targeted Company: The name of the targeted company has not been disclosed. In the Cyber Crime Forum, access to the firewall and network administrator of a Hong Kong insurance company is being sold. The threat actor (user72347) did not disclose the name of the affected company, but stated that it is a part of an insurance company in Asia with an annual revenue of 245.7 million dollars. The threat actor stated that the sales list includes access to the firewall, SuperAdmin privilege, and network VPN access. They also mentioned that the password received from the user backup can be used to access the directory. In this particular case, the access being sold is a key element of firewall and network management. If this access were to be exploited, the security system of the entire company could be compromised. Super admin access refers to the highest level of access that allows control over the network and system as a whole, enabling full control over the internal system. Additionally, the fact that this access also includes VPN credentials is a serious threat as it provides a route for external threat actors to breach the network. This poses a significant risk of the insurance company and their customers’ sensitive information being exploited. Companies must take immediate action to block this access route and enhance their system security. MD5 0e4c875fee53ca6ecff5969e1db26639 58f4a699cd23c0484f8a3677b2510470 70afbb1534149b83fd0a90b62a54d356 7fa9b1c53dc7ec00ccb0059661a62f68 99447b8c6fb3b85be61f297a04b03915",
+    "entities": [
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "October 2024",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Korean",
+        "links": [
+          "IND1",
+          "S1"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Korea",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Global",
+        "links": [
+          "IND1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "Financial Sector",
+        "links": [
+          "LOC1",
+          "LOC3"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Nov 05 2024",
+        "links": []
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "financial industry",
+        "links": [
+          "AP1",
+          "AP2",
+          "LOC2",
+          "LOC4",
+          "MET1"
+        ]
+      },
+      {
+        "id": "LOC4",
+        "type": "Location",
+        "text": "abroad",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "10 malware strains",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Telegram",
+        "links": [
+          "LOC1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "phishing emails",
+        "links": [
+          "IND2"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "financial institution",
+        "links": []
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "financial sector",
+        "links": []
+      },
+      {
+        "id": "LOC5",
+        "type": "Location",
+        "text": "Swiss",
+        "links": [
+          "IND5"
+        ]
+      },
+      {
+        "id": "IND5",
+        "type": "Industry",
+        "text": "financial service company",
+        "links": [
+          "IMP1",
+          "LOC5",
+          "LOC6",
+          "MET2",
+          "MET3",
+          "MET4",
+          "MET5",
+          "S2"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "breached and leaked",
+        "links": [
+          "IND5",
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "BreachForums",
+        "links": [
+          "IMP1",
+          "IMP2",
+          "IND5"
+        ]
+      },
+      {
+        "id": "LOC6",
+        "type": "Location",
+        "text": "global",
+        "links": [
+          "IND5"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "150 years",
+        "links": [
+          "IND5"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "50 countries",
+        "links": [
+          "IND5"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "45,000 people",
+        "links": [
+          "IND5",
+          "IND6"
+        ]
+      },
+      {
+        "id": "IND6",
+        "type": "Industry",
+        "text": "people",
+        "links": [
+          "MET4"
+        ]
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "150 countries",
+        "links": [
+          "IND5"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "leaked 92,130 pieces of data",
+        "links": [
+          "MET6",
+          "S2"
+        ]
+      },
+      {
+        "id": "MET6",
+        "type": "Metric",
+        "text": "92,130 pieces of data",
+        "links": [
+          "IMP2"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "posted fake breach claims",
+        "links": []
+      },
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "KillSec",
+        "links": [
+          "AP4",
+          "IMP3",
+          "IND7",
+          "MT1",
+          "Time3"
+        ]
+      },
+      {
+        "id": "T2",
+        "type": "ThreatActor",
+        "text": "Meow",
+        "links": [
+          "AP4",
+          "IND7",
+          "MT1"
+        ]
+      },
+      {
+        "id": "T3",
+        "type": "ThreatActor",
+        "text": "RansomHub",
+        "links": [
+          "AP4",
+          "IND7",
+          "MT1"
+        ]
+      },
+      {
+        "id": "IND7",
+        "type": "Industry",
+        "text": "financial companies",
+        "links": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "posted their information on the Dedicated Leak Sites (DLS)",
+        "links": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      {
+        "id": "IND8",
+        "type": "Industry",
+        "text": "financial service group",
+        "links": [
+          "LOC7",
+          "MET7"
+        ]
+      },
+      {
+        "id": "LOC7",
+        "type": "Location",
+        "text": "China",
+        "links": [
+          "IND8"
+        ]
+      },
+      {
+        "id": "MET7",
+        "type": "Metric",
+        "text": "232 million retail customers",
+        "links": [
+          "IND8",
+          "IND9"
+        ]
+      },
+      {
+        "id": "IND9",
+        "type": "Industry",
+        "text": "customers",
+        "links": [
+          "MET7"
+        ]
+      },
+      {
+        "id": "IMP3",
+        "type": "ImpactDamage",
+        "text": "stolen 323GB of internal data",
+        "links": [
+          "MET8",
+          "T1"
+        ]
+      },
+      {
+        "id": "MET8",
+        "type": "Metric",
+        "text": "323GB",
+        "links": [
+          "IMP3"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "October 16, 2024",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "Sale of Access Privileges",
+        "links": [
+          "IND10",
+          "LOC8"
+        ]
+      },
+      {
+        "id": "LOC8",
+        "type": "Location",
+        "text": "Hong Kong",
+        "links": [
+          "AP5",
+          "IND10"
+        ]
+      },
+      {
+        "id": "IND10",
+        "type": "Industry",
+        "text": "insurance company",
+        "links": [
+          "AP5",
+          "LOC8",
+          "LOC9",
+          "MET9"
+        ]
+      },
+      {
+        "id": "LOC9",
+        "type": "Location",
+        "text": "Asia",
+        "links": [
+          "IND10"
+        ]
+      },
+      {
+        "id": "MET9",
+        "type": "Metric",
+        "text": "245.7 million dollars",
+        "links": [
+          "IND10"
+        ]
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "MD5",
+        "links": [
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "0e4c875fee53ca6ecff5969e1db26639",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "58f4a699cd23c0484f8a3677b2510470",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "70afbb1534149b83fd0a90b62a54d356",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "7fa9b1c53dc7ec00ccb0059661a62f68",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "99447b8c6fb3b85be61f297a04b03915",
+        "links": [
+          "ALG1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "118_1",
+    "source_text": "Microsoft Patch Tuesday security updates for November 2024 fix two actively exploited zero-days. Pierluigi Paganini November 13, 2024 Microsoft Patch Tuesday security updates for November 2024 addressed 89 vulnerabilities, including two actively exploited zero-day flaws. Microsoft Patch Tuesday security updates for November 2024 fixed 89 vulnerabilities in Windows and Windows Components; Office and Office Components; Azure; .NET and Visual Studio; LightGBM; Exchange Server; SQL Server; TorchGeo; Hyper-V; and Windows VMSwitch. Four of these vulnerabilities are rated Critical, 84 are rated Important, and one is rated Moderate in severity. Microsoft has addressed a total of 949 vulnerabilities this year. “Microsoft lists three of these CVEs as publicly known, but I disagree and put the count at five (more on that later).” reads the post published by the Zero Day Initiative. “They also list two as being exploited in the wild at the time of release. Let’s take a closer look at some of the more interesting updates for this month, starting with the vulnerabilities currently under active attack:” Two of the vulnerabilities, tracked as CVE-2024-43451 and CVE-2024-49039, are listed as being exploited in the wild at the time of release. Below are the descriptions for these two vulnerabilities: CVE-2024-43451: An NTLM Hash Disclosure Spoofing vulnerability in MSHTML allows attackers to extract a user’s NTLMv2 hash via Internet Explorer components in WebBrowser control. Although user interaction is needed, attackers can still exploit this to impersonate the victim. Immediate patching is recommended. CVE-2024-49039: A Windows Task Scheduler privilege escalation flaw allows AppContainer escape, enabling low-privileged users to run code at Medium integrity. Discovered by multiple researchers, it is actively exploited, especially across different regions, highlighting its potential impact. The most severe vulnerability addressed by the IT giant is an Azure CycleCloud Remote Code Execution issue tracked as CVE-2024-43602 (CVSS score of 9.9). An attacker with basic user permissions can exploit Azure CycleCloud by sending crafted requests to gain root access, allowing command execution across clusters and potential administrator credential compromise. Microsoft also addressed a .NET and Visual Studio Remote Code Execution issue tracked as CVE-2024-43498 (CVSS score 9.8). CVE-2024-43498 allows remote code execution via crafted requests to .NET web apps or files loaded by desktop apps. The full list of vulnerabilities Microsoft addresses with Patch Tuesday security updates for November 2024 is available here. Pierluigi Paganini (SecurityAffairs – hacking, Patch Tuesday)",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": [
+          "MET1",
+          "MET2",
+          "V1",
+          "V2",
+          "V6",
+          "V7"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "November 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "November 13, 2024",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "89 vulnerabilities",
+        "links": [
+          "ORG1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Office",
+        "links": []
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Azure",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": ".NET",
+        "links": [
+          "V7"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Visual Studio",
+        "links": [
+          "V7"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "LightGBM",
+        "links": []
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "Exchange Server",
+        "links": []
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "SQL Server",
+        "links": []
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "TorchGeo",
+        "links": []
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Hyper-V",
+        "links": []
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Windows VMSwitch",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "949 vulnerabilities",
+        "links": [
+          "ORG1"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Zero Day Initiative",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43451",
+        "links": [
+          "AP1",
+          "AP2",
+          "ORG1",
+          "R2",
+          "S12",
+          "S13",
+          "V3"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-49039",
+        "links": [
+          "AP3",
+          "AP4",
+          "IND2",
+          "LOC1",
+          "ORG1",
+          "R2",
+          "S14",
+          "V4"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "NTLM Hash Disclosure Spoofing vulnerability",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "S12",
+        "type": "Software",
+        "text": "MSHTML",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "extract a user’s NTLMv2 hash",
+        "links": [
+          "ALG1",
+          "V1"
+        ]
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "NTLMv2",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "S13",
+        "type": "Software",
+        "text": "Internet Explorer",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "impersonate the victim",
+        "links": [
+          "IND1",
+          "V1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "victim",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "S14",
+        "type": "Software",
+        "text": "Windows Task Scheduler",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "privilege escalation flaw",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "AppContainer escape",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "run code at Medium integrity",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "regions",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "S15",
+        "type": "Software",
+        "text": "Azure CycleCloud",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "Remote Code Execution issue",
+        "links": [
+          "V6",
+          "V7"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43602",
+        "links": [
+          "AP5",
+          "AP6",
+          "MET3",
+          "ORG1",
+          "S15",
+          "V5"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "CVSS score of 9.9",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "sending crafted requests",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "gain root access",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43498",
+        "links": [
+          "AP7",
+          "MET4",
+          "ORG1",
+          "S4",
+          "S5",
+          "V5"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "CVSS score 9.8",
+        "links": [
+          "V7"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "remote code execution",
+        "links": [
+          "V7"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "119_1",
+    "source_text": "October 2024 Threat Trend Report on APT Attacks (South Korea). Nov 04 2024. Overview. AhnLab has been using AhnLab Smart Defense (ASD) to monitor advanced persistent threat (APT) attacks against targets in Korea. This report will cover the types and statistics of APT attacks in Korea during October 2024 as well as features of each type. Figure 1. October 2024 statistics on APT attacks in Korea APT attacks against Korean targets have been categorized by penetration type, and most were found to be spear phishing. In October 2024, spear phishing attacks using LNK and HWP file extensions were found in large numbers. Trends of APT Attacks in Korea. The cases and features for each APT attack type identified in October 2024 are as follows. 1) Spear Phishing. Spear phishing is a type of phishing attack against specific individuals or groups. Unlike ordinary phishing attacks, the threat actor conducts reconnaissance before launching the attacks to collect information on and learn about the attack targets. Because the threat actor crafts phishing emails using the collected information, the recipients of the emails are highly likely to believe that they are from a trusted source. There are also cases where the sender’s address is manipulated through email spoofing. Most spear phishing attacks include malicious attachments or links that are intended to lure the user to open them. Types distributed using this technique are as follows. 1.1 Attacks Using LNK Files. Type A. This type involves creating a compressed CAB file containing multiple malicious scripts to exfiltrate information and download additional malware. The distributed LNK file contains a malicious PowerShell command, which is used to extract the data of the CAB file and decoy document inside the LNK file, creating them on the user’s PC. The CAB file is then decompressed, and multiple script files (bat, ps1, vbs, etc.) included inside are executed. The executed script files can perform malicious behaviors such as exfiltrating information from the user’s PC and downloading additional files. The confirmed file name is as follows. Table 1. Identified file names Type B. This type executes RAT malware. They are generally distributed as compressed files alongside legitimate files. The LNK files found in distribution contained malicious PowerShell commands. Besides using DropBox API or Google Drive to download malware, the recently identified LNK files also use the method of creating additional script files and obfuscated RAT in the TEMP or PUBLIC folder upon execution. The RAT malware executed in the end can perform various malicious behaviors, such as keylogging and taking screenshots, according to commands from the threat actor. XenoRAT and RoKRAT were some of the RAT types found in this case. The confirmed file name is as follows. Table 2. Confirmed file names Below are decoy files that were used to deceive the user into thinking they executed a legitimate file. Figure 2. Confirmed decoy file MD5 16bac7c4d434e4020a042bdb88696bc3 1cf7f835f1c0a3ee5d534a004594c4bd 2523c5376f01d772458127beed5e61d9 2649c6a237e3b0c433f69eb8fee97e9d 32f763bf88b20bee51897116d00a3d75 URL http[:]//206[.]206[.]127[.]152[:]6105/ http[:]//206[.]206[.]127[.]152[:]7032/ http[:]//cdn[.]glitch[.]global/0072eaa8-5487-460c-9a1e-184c9e9cd32a/upb[.]hta http[:]//cdn[.]glitch[.]global/17443dac-272c-421c-80ac-53a3695ede0e/main64[.]log http[:]//cdn[.]glitch[.]global/17443dac-272c-421c-80ac-53a3695ede0e/net64[.]log",
+    "entities": [
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "October 2024",
+        "links": []
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "South Korea",
+        "links": []
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Korea",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Nov 04 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "AhnLab",
+        "links": [
+          "LOC2",
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "AhnLab Smart Defense (ASD)",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "Korean",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "spear phishing",
+        "links": [
+          "AP2",
+          "AP3",
+          "AP4",
+          "AP5",
+          "IND1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "individuals",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "conducts reconnaissance",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "crafts phishing emails",
+        "links": [
+          "AP1",
+          "IND2"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "recipients",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "email spoofing",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "malicious attachments or links",
+        "links": [
+          "AP1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "creating a compressed CAB file containing multiple malicious scripts",
+        "links": [
+          "AP7",
+          "AP8",
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "PowerShell",
+        "links": [
+          "AP6"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "exfiltrating information from the user’s PC",
+        "links": [
+          "AP6"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "downloading additional files",
+        "links": [
+          "AP6"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "RAT",
+        "links": [
+          "AP10",
+          "AP11",
+          "AP12",
+          "M1",
+          "M2"
+        ]
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "using DropBox API or Google Drive to download malware",
+        "links": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "DropBox API",
+        "links": [
+          "AP9"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Google Drive",
+        "links": [
+          "AP9"
+        ]
+      },
+      {
+        "id": "AP10",
+        "type": "AttackPattern",
+        "text": "creating additional script files and obfuscated RAT in the TEMP or PUBLIC folder",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "AP11",
+        "type": "AttackPattern",
+        "text": "keylogging",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "AP12",
+        "type": "AttackPattern",
+        "text": "taking screenshots",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "XenoRAT",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "RoKRAT",
+        "links": [
+          "MT1"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "decoy files",
+        "links": []
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "MD5",
+        "links": [
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "16bac7c4d434e4020a042bdb88696bc3",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "1cf7f835f1c0a3ee5d534a004594c4bd",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "2523c5376f01d772458127beed5e61d9",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "2649c6a237e3b0c433f69eb8fee97e9d",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "hash",
+        "text": "32f763bf88b20bee51897116d00a3d75",
+        "links": [
+          "ALG1"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//206[.]206[.]127[.]152[:]6105/",
+        "links": []
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//206[.]206[.]127[.]152[:]7032/",
+        "links": []
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//cdn[.]glitch[.]global/0072eaa8-5487-460c-9a1e-184c9e9cd32a/upb[.]hta",
+        "links": []
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//cdn[.]glitch[.]global/17443dac-272c-421c-80ac-53a3695ede0e/main64[.]log",
+        "links": []
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http[:]//cdn[.]glitch[.]global/17443dac-272c-421c-80ac-53a3695ede0e/net64[.]log",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "120_1",
+    "source_text": "Our threat research team have thoroughly analysed a malicious Python package named fabrice that has been actively typosquatting the legitimate fabric library, one of the most widely-used tools for SSH automation. The discovery reveals not only the sophisticated approaches used by cybercriminals but also the growing threat posed by supply chain attacks within the open-source ecosystem. Supply chain attacks like this can have far-reaching implications, potentially compromising thousands of systems and affecting numerous organizations, highlighting the importance of vigilance and proactive security measures. Since its inception on the Python Package Index (PyPI) in 2021, the fabrice package has silently infected systems, compromising over 37,000 users by exfiltrating AWS credentials, creating persistent backdoors, and executing platform-specific scripts. In this Threat Research, we dissect the underlying nuances and attack vectors of fabrice, analyze its underlying malicious actions across different operating systems, and propose effective mitigation strategies to counter such threats in the future. 1. Overview of the 'fabrice' Package The legitimate fabric library, developed by Bitprophet, has established itself as a trusted tool for automating SSH operations, deployments, and streamlining remote system management, amassing over 201 million downloads. By leveraging this popularity, the fabrice package takes advantage of developer trust in fabric, intending to blend into regular developer workflows unnoticed. Cybercriminals behind fabrice use typosquatting—creating a malicious package with a deceptively similar name—to dupe unsuspecting users into installing it. Once installed, fabrice sets off a series of harmful actions that are well-obfuscated to evade detection. Specifically, it conducts credential theft, executes scripts based on the detected operating system, and establishes covert persistence mechanisms. The attack uses obfuscated URLs and payloads that vary across platforms, with components designed to target both Linux and Windows systems. 1.1 Threat Actor Profile and Motive The individuals behind the fabrice package are likely well-versed in supply chain attack methodologies. Their use of typosquatting and obfuscated code suggests a motive centered around unauthorized access to cloud resources and financial gain. The stolen AWS credentials provide attackers with access to cloud environments, which could be used for espionage, data exfiltration, or resource hijacking. Such attacks demonstrate a clear financial or intelligence-gathering motive and highlight the evolving strategies of cyber adversaries targeting the software supply chain. 2. Platform-Specific Malicious Actions 2.1 Technical Analysis of 'fabrice' Malware This section provides a detailed technical analysis of the fabrice malware, illustrating its internal components, attack flow, and how it exploits both Linux and Windows systems. The fabrice package utilizes platform-specific techniques to achieve persistence, exfiltrate data, and avoid detection. Below, we break down the core functions that demonstrate these capabilities and the underlying technical nuances involved. The malicious behavior in fabrice is encapsulated within a module named group.py, containing functions linuxThread() for Linux and winThread() for Windows. The group.py module orchestrates the execution of platform-specific payloads, ensuring that the appropriate malicious actions are carried out based on the detected operating system. These functions are designed to exploit the operating system's architecture and capabilities, enabling the malicious package to achieve its objectives without raising immediate alarms. 2.2. Malicious Actions on Linux *Function: *linuxThread() Hidden Directory Creation: The linuxThread() function begins by creating a hidden directory within the user's home path (~/.local/bin/vscode). Such practices are often employed by malicious actors to minimize detection risk since files located in hidden directories are less likely to be manually discovered. Obfuscated URL Download: The package constructs an obfuscated URL (http://89.44.9.227/likjfieksce) by concatenating parts of the URL string. This obfuscation aims to bypass static analysis tools that could flag hardcoded URLs indicative of data exfiltration or malware. Payload Retrieval and Parsing: The URL fetches a payload, which is subsequently split into segments based on the occurrence of the string \"SPLITT\". Placeholders like \\{directory\\} within the payload are replaced with the actual directory path. These segments are then written into several script files: service.sh, app.py, info.py, and per.sh. Script Execution: After writing these files, per.sh is given execute permissions, and subsequently executed using the subprocess.check_call() function. This step facilitates the execution of arbitrary commands that may be embedded in the script, all without the user's knowledge. Evasion Techniques: By using try-except blocks, any exceptions that arise during the process are suppressed, effectively preventing any visible errors that could alert the user to suspicious activity. The obfuscated URLs and storage of payloads in hidden directories are also aimed at avoiding detection. The Linux-specific actions taken by fabrice are designed to ensure persistence, execute arbitrary commands, and evade detection through sophisticated obfuscation and hidden file usage. These combined tactics enable the attacker to maintain long-term unauthorized access and control over compromised Linux systems while minimizing the likelihood of discovery, ultimately achieving the goal of persistent exploitation. Analysis of Linux-Specific Malicious Activities In this analysis, we dive into the specific tactics used by fabrice to maintain persistence on Linux systems, execute arbitrary commands, and evade detection, thereby allowing long-term unauthorized control over the targeted system. Persistence on the System: Creating hidden directories within the user's home path makes it highly unlikely for users to discover the malware. This enhances the malware's persistence, allowing it to survive across reboots and remain hidden from ordinary users. Execution of Arbitrary Commands: Writing multiple scripts into hidden folders allows attackers to maintain a flexible foothold on compromised systems. The payloads can be used to exfiltrate data, manipulate the system, or extend the malware's functionality as needed. Sophisticated Obfuscation: The use of string concatenation for URLs and extensive suppression of exceptions are indicators of sophisticated obfuscation aimed at bypassing conventional security measures and static analysis. Visual Representation of the Linux Attack Flow To better illustrate the sequence of malicious actions carried out by fabrice on Linux systems, the diagram below shows the attack flow from initial infection to persistence and command execution: This diagram provides a clear representation of how the malware moves from directory creation to payload deployment, ensuring persistence and covert operations. 2.3. Malicious Actions on Windows Function: winThread() Base64-Encoded Payloads: The winThread() function utilizes two base64-encoded strings (vv and zz), which are decoded into scripts (p.vbs and d.py respectively). vv (VBScript p.vbs): Decodes into a VBScript (p.vbs) that is responsible for launching another Python script (d.py) in hidden mode using WScript.Shell. This ensures stealth execution, meaning that the Python script runs without showing a console window. Errors are suppressed to prevent drawing attention in case the script encounters issues during execution. zz (Python Script d.py): This Python script performs several key actions: Downloads a malicious executable (chrome.exe) from the attacker's server. Saves it to the Downloads folder (C:\\Users\\Public\\Downloads\\chrome.exe).",
+    "entities": [
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "Python",
+        "links": [
+          "AP11"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "fabrice",
+        "links": [
+          "AP1",
+          "AP3",
+          "AP4",
+          "AP5",
+          "IMP1",
+          "IMP2",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5",
+          "IOC6",
+          "IOC7",
+          "IOC8",
+          "IOC9",
+          "IOC10",
+          "IOC11",
+          "S1",
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "fabric",
+        "links": [
+          "M1",
+          "MET2",
+          "ORG1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "typosquatting",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "supply chain attacks",
+        "links": [
+          "IND1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "organizations",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Python Package Index (PyPI)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "silently infected systems",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "compromising over 37,000 users",
+        "links": [
+          "M1",
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "37,000 users",
+        "links": [
+          "IMP2",
+          "IND2"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "exfiltrating AWS credentials",
+        "links": [
+          "M1",
+          "S3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "AWS",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "creating persistent backdoors",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "executing platform-specific scripts",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Bitprophet",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "201 million downloads",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "credential theft",
+        "links": []
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "establishes covert persistence mechanisms",
+        "links": []
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Linux",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Windows",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "group.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "creating a hidden directory",
+        "links": [
+          "IOC2"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "~/.local/bin/vscode",
+        "links": [
+          "AP8",
+          "EV1",
+          "M1"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "hidden directories",
+        "links": [
+          "IOC2"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http://89.44.9.227/likjfieksce",
+        "links": [
+          "AP9",
+          "EV2",
+          "M1"
+        ]
+      },
+      {
+        "id": "EV2",
+        "type": "EvasionTechnique",
+        "text": "concatenating parts of the URL string",
+        "links": [
+          "IOC3"
+        ]
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "fetches a payload",
+        "links": [
+          "IOC3"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "service.sh",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "app.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "info.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "per.sh",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP10",
+        "type": "AttackPattern",
+        "text": "executed using the subprocess.check_call() function",
+        "links": []
+      },
+      {
+        "id": "EV3",
+        "type": "EvasionTechnique",
+        "text": "try-except blocks",
+        "links": []
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "p.vbs",
+        "links": [
+          "AP11",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "d.py",
+        "links": [
+          "AP11",
+          "M1"
+        ]
+      },
+      {
+        "id": "PL2",
+        "type": "ProgrammingLanguage",
+        "text": "VBScript",
+        "links": [
+          "AP11"
+        ]
+      },
+      {
+        "id": "AP11",
+        "type": "AttackPattern",
+        "text": "launching another Python script (d.py) in hidden mode using WScript.Shell",
+        "links": [
+          "IOC8",
+          "IOC9",
+          "PL1",
+          "PL2",
+          "S6"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "WScript.Shell",
+        "links": [
+          "AP11"
+        ]
+      },
+      {
+        "id": "AP12",
+        "type": "AttackPattern",
+        "text": "Downloads a malicious executable",
+        "links": [
+          "IOC10",
+          "IOC11"
+        ]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "chrome.exe",
+        "links": [
+          "AP12",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC11",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "C:\\Users\\Public\\Downloads\\chrome.exe",
+        "links": [
+          "AP12",
+          "M1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "120_2",
+    "source_text": "Shell. This ensures stealth execution, meaning that the Python script runs without showing a console window. Errors are suppressed to prevent drawing attention in case the script encounters issues during execution. zz (Python Script d.py): This Python script performs several key actions: Downloads a malicious executable (chrome.exe) from the attacker's server. Saves it to the Downloads folder (C:\\Users\\Public\\Downloads\\chrome.exe). Creates a scheduled task named chromeUpdate that runs chrome.exe every 15 minutes, ensuring persistent execution. Deletes the original d.py script to reduce traceable evidence. Analysis of Windows-Specific Malicious Activities In this analysis, we explore how fabrice leverages VBScript and Python payloads to establish persistence, execute commands stealthily, and ensure that traces of the malware are minimized to avoid detection on Windows systems. Stealth Execution and Persistence: Leveraging a combination of VBScript and Python scripts allows the malware to establish persistence across reboots. The creation of scheduled tasks using schtasks ensures that the malicious executable is consistently executed without user intervention. Evasion Techniques: The extensive use of base64 encoding and suppression of errors is aimed at evading detection by antivirus tools. Furthermore, deleting the original d.py script hinders forensic analysis, as critical traces are removed following execution. Visual Representation of the Windows Attack Flow The diagram below illustrates the attack flow on Windows systems, from payload delivery to persistence via scheduled tasks: This visual representation helps security analysts understand the sequence of actions taken by fabrice to compromise Windows environments. 3. Exfiltration of AWS Credentials The fabrice package's ultimate goal is to steal AWS credentials, giving attackers unauthorized access to sensitive cloud resources. The theft is orchestrated using the AWS SDK for Python (boto3). AWS Credential Retrieval: The script uses the boto3 library to create a session, retrieving the current access key (ak) and secret key (sk). These credentials are then packed into a JSON payload. Data Exfiltration: The credentials are exfiltrated to the attacker's server (http://89.44.9.227/akkfuifkeifsa) using a POST request. The use of obfuscated URLs makes it difficult to immediately recognize the nature of the request. These steps highlight the calculated efforts made by the attackers to covertly gather and exfiltrate sensitive information, ultimately compromising the targeted cloud infrastructure. Analysis of Credential Theft Sensitive Cloud Resource Access: The stolen credentials grant attackers the ability to access, manipulate, or delete cloud-based resources, which could lead to serious security incidents, data breaches, and financial repercussions for affected organizations. Lateral Movement: Using compromised AWS credentials, attackers can move laterally across connected cloud environments, expanding the scope of their attack beyond the initial system. Difficulty in Tracing Attacks: The use of obfuscated URLs and VPN servers to exfiltrate data makes it challenging to trace the origin of the attack, giving attackers an additional layer of anonymity. Visual Representation of AWS Credential Exfiltration The following diagram demonstrates the process of credential retrieval and exfiltration carried out by fabrice: This visual aid helps clarify the multi-step credential exfiltration flow, highlighting the complexity of the attack. 5. Evasion Obfuscation Techniques The test() function in group.py is designed to determine the host operating system and execute the appropriate payload accordingly. Dynamic OS Detection: The script checks if the system is running Windows or Linux and calls winThread() or linuxThread() accordingly. Fallback Mechanism: If the operating system is neither Windows nor Linux, the script defaults to attempting to steal AWS credentials. 5. Evasion & Obfuscation Techniques The developers of fabrice employ numerous techniques aimed at evading detection and maximizing the effectiveness of the malware: Base64 Encoding: Payloads are encoded to bypass simple static analysis tools. String Obfuscation: URLs are constructed in a piecewise manner to evade signature-based detection mechanisms. Error Suppression: Errors are suppressed throughout the code, which ensures that any unexpected behavior does not generate visible alerts. Hidden Files and Directories: Payloads are stored in hidden directories and executed in hidden mode, reducing visibility for users. 6. Mapping to MITRE ATT&CK Framework Mapping the fabrice malware to the MITRE ATT&CK framework provides a clearer understanding of the tactics and techniques used: Initial Access: T1190 (Typosquatting) Credential Access: T1552 (Steal Application Access Token) Persistence: T1053 (Scheduled Task) Execution: T1059 (Command and Scripting Interpreter) Defense Evasion: T1070.004 (File Deletion) This mapping helps security teams identify and respond to similar techniques used by other malware families. 7. Significance of the Attack Supply Chain Vulnerability: The fabrice package is a striking example of a supply chain attack, where developers unknowingly introduce malicious software into their projects. The popularity of the legitimate fabric library increases the likelihood of installation by unwary users. Prolonged Exposure: With over 37,000 downloads since 2021, the prolonged activity of this package highlights the challenges of effectively securing software repositories such as PyPI. Potential for Widespread Impact: By impersonating a widely-used library, fabrice has the potential to impact a wide range of individuals and organizations that rely on open-source software. 8. Recommendations for Mitigation Verify Dependencies: Always cross-check package names and their origins before installation. Small discrepancies in spelling or naming conventions can indicate malicious intent. Use Automated Tools for Security: Implement tools such as Dependency-Track, OWASP Dependency-Check, Github Dependabot, and Socket, which analyze the behavior of dependencies and raise alerts on obfuscated code or suspicious behavior. Conduct Regular Audits: Periodically review project dependencies to identify outdated or suspicious packages. Remove unnecessary dependencies that could pose security risks. Adopt the Principle of Least Privilege: Limit the permissions assigned to scripts and applications to prevent compromised software from causing extensive damage. Credential Hygiene: Regularly rotate AWS keys and ensure that compromised credentials are decommissioned promptly in the event of a suspected breach. Network Monitoring: Implement network monitoring tools to detect unusual outbound traffic patterns, which may indicate attempts at exfiltration. 9. Conclusion The fabrice package demonstrates the growing sophistication of supply chain attacks targeting open-source software ecosystems. By dissecting its underlying techniques, we observe a well-crafted attack that uses obfuscation, platform-specific payloads, and credential theft to achieve its objectives. It underscores the critical need for vigilance in managing dependencies and highlights the importance of utilizing advanced tools capable of identifying such threats. As the open-source community continues to grow, the collective responsibility of safeguarding against such malicious actors is paramount to ensure a secure, reliable software development environment for everyone. 10. Ethical and Legal Considerations The abuse of public repositories for distributing malware like fabrice raises significant ethical and legal concerns. It underscores the importance of proactive measures by repository maintainers and developers.",
+    "entities": [
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "Python",
+        "links": []
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "d.py",
+        "links": [
+          "EV1",
+          "M1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "Downloads a malicious executable",
+        "links": [
+          "IOC2",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "chrome.exe",
+        "links": [
+          "AP1",
+          "AP2",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "C:\\Users\\Public\\Downloads\\chrome.exe",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "Creates a scheduled task named chromeUpdate",
+        "links": [
+          "IOC2",
+          "M1",
+          "S2",
+          "Time1"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "15 minutes",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "Deletes the original d.py script",
+        "links": [
+          "IOC1",
+          "M1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "fabrice",
+        "links": [
+          "AP1",
+          "AP2",
+          "AP3",
+          "AP7",
+          "AP8",
+          "AP9",
+          "AP10",
+          "AP11",
+          "AP12",
+          "EV1",
+          "EV3",
+          "EV4",
+          "EV5",
+          "EV6",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5",
+          "MET1",
+          "S5"
+        ]
+      },
+      {
+        "id": "PL2",
+        "type": "ProgrammingLanguage",
+        "text": "VBScript",
+        "links": []
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "schtasks",
+        "links": [
+          "AP2"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "AWS",
+        "links": [
+          "AP3",
+          "MIT2",
+          "S4"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "steal AWS credentials",
+        "links": [
+          "AP4",
+          "AP5",
+          "M1",
+          "S3"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "AWS SDK for Python (boto3)",
+        "links": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "boto3",
+        "links": [
+          "M1",
+          "S4"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "retrieving the current access key (ak) and secret key (sk)",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "exfiltrated to the attacker's server",
+        "links": [
+          "AP3",
+          "EV2",
+          "IOC4"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http://89.44.9.227/akkfuifkeifsa",
+        "links": [
+          "AP5",
+          "M1"
+        ]
+      },
+      {
+        "id": "EV2",
+        "type": "EvasionTechnique",
+        "text": "obfuscated URLs",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "organizations",
+        "links": []
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "move laterally",
+        "links": []
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "group.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Linux",
+        "links": []
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "developers",
+        "links": [
+          "AP12"
+        ]
+      },
+      {
+        "id": "EV3",
+        "type": "EvasionTechnique",
+        "text": "Base64 Encoding",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "EV4",
+        "type": "EvasionTechnique",
+        "text": "String Obfuscation",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "EV5",
+        "type": "EvasionTechnique",
+        "text": "Error Suppression",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "EV6",
+        "type": "EvasionTechnique",
+        "text": "Hidden Files and Directories",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "users",
+        "links": [
+          "AP12"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "T1190 (Typosquatting)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "T1552 (Steal Application Access Token)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "T1053 (Scheduled Task)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP10",
+        "type": "AttackPattern",
+        "text": "T1059 (Command and Scripting Interpreter)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP11",
+        "type": "AttackPattern",
+        "text": "T1070.004 (File Deletion)",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP12",
+        "type": "AttackPattern",
+        "text": "supply chain attack",
+        "links": [
+          "AP13",
+          "IND2",
+          "IND3",
+          "M1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "37,000 downloads",
+        "links": [
+          "M1",
+          "S7"
+        ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "PyPI",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "AP13",
+        "type": "AttackPattern",
+        "text": "impersonating a widely-used library",
+        "links": [
+          "AP12"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "individuals",
+        "links": []
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "Implement tools such as Dependency-Track, OWASP Dependency-Check, Github Dependabot, and Socket",
+        "links": [
+          "S8",
+          "S9",
+          "S10",
+          "S11"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Dependency-Track",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "OWASP Dependency-Check",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Github Dependabot",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "Socket",
+        "links": [
+          "MIT1"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "Regularly rotate AWS keys",
+        "links": [
+          "S3"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "120_3",
+    "source_text": "By dissecting its underlying techniques, we observe a well-crafted attack that uses obfuscation, platform-specific payloads, and credential theft to achieve its objectives. It underscores the critical need for vigilance in managing dependencies and highlights the importance of utilizing advanced tools capable of identifying such threats. As the open-source community continues to grow, the collective responsibility of safeguarding against such malicious actors is paramount to ensure a secure, reliable software development environment for everyone. 10. Ethical and Legal Considerations The abuse of public repositories for distributing malware like fabrice raises significant ethical and legal concerns. It underscores the importance of proactive measures by repository maintainers and developers. Legal frameworks must evolve to address such threats, ensuring that responsible disclosure and reporting mechanisms are in place. Developers are encouraged to participate in open-source security initiatives and report any suspicious packages to repository maintainers promptly. 11. Indicators of Compromise (IoCs) To help security teams identify infections from the fabrice malware, here are some key Indicators of Compromise (IoCs): IP Addresses: 89.44.9.227 URLs: http://89.44.9.227/likjfieksce, http://89.44.9.227/akkfuifkeifsa File Names: service.sh, app.py, info.py, per.sh, chrome.exe Hidden Directory: ~/.local/bin/vscode These IoCs can be used for network monitoring and endpoint detection to identify and remediate affected systems. 12. Contextual Threat Intelligence The fabrice malware is not an isolated incident but part of a broader trend in supply chain attacks. Similar techniques have been observed in other typosquatting campaigns targeting popular open-source libraries. By understanding these connections, security teams can better prepare for future threats and recognize patterns indicative of typosquatting. 13. Tooling and Prevention Resources In addition to dependency verification and audit tools, developers and organizations should consider employing: Runtime Application Self-Protection (RASP): Tools that monitor application behavior in real-time to detect suspicious actions. Sandbox Analysis: Testing dependencies in a sandbox environment before incorporating them into production systems. CI/CD Pipeline Security: Integrating security checks into Continuous Integration/Continuous Deployment pipelines to catch malicious dependencies before they reach production environments. These steps, combined with a proactive approach to dependency management, can significantly reduce the risk of supply chain attacks like fabrice.",
+    "entities": [
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "fabrice",
+        "links": [
+          "AP1",
+          "AP2",
+          "IOC1",
+          "IOC2",
+          "IOC3",
+          "IOC4",
+          "IOC5",
+          "IOC6",
+          "IOC7",
+          "IOC8",
+          "IOC9"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "developers",
+        "links": []
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "ip",
+        "text": "89.44.9.227",
+        "links": [
+          "IOC2",
+          "IOC3",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http://89.44.9.227/likjfieksce",
+        "links": [
+          "IOC1",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC3",
+        "type": "IOC",
+        "ioc_type": "url",
+        "text": "http://89.44.9.227/akkfuifkeifsa",
+        "links": [
+          "IOC1",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC4",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "service.sh",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC5",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "app.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "info.py",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "per.sh",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "chrome.exe",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "~/.local/bin/vscode",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "supply chain attacks",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "typosquatting",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "organizations",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "121_1",
+    "source_text": "Ymir ransomware, a new stealthy ransomware grow in the wild. Pierluigi Paganini November 12, 2024 New Ymir ransomware was deployed in attacks shortly after systems were breached by RustyStealer malware, Kaspersky warns. Kaspersky researchers discovered a new ransomware family, called Ymir ransomware, which attackers deployed after breaching systems via PowerShell commands. Ymir includes detection-evasion features, executing tasks in memory using functions like malloc, memmove, and memcmp. Attackers initially accessed systems remotely, installed tools like Process Hacker and Advanced IP Scanner, then weakened security before launching the ransomware. The ransomware uses the stream cipher ChaCha20 algorithm to encrypt files, then appends the extension “.6C5oy2dVr6” to the filenames of the encrypted files. The analysis of a Colombian incident revealed that two days before Ymir ransomware was deployed, threat actors employed the RustyStealer to control systems and harvest information. Evidence showed RustyStealer, a Rust-compiled executable disguised as AudioDriver2.0.exe, had compromised multiple systems, including a domain controller with privileged user access. Despite the attacker’s attempts to erase traces, this activity indicated a coordinated effort to weaken defenses before launching the Ymir ransomware. Once obtained the stolen credentials, threat actors likely used them to gain unauthorized network access to deploy the ransomware. The experts believe that if the initial access brokers also deployed the ransomware, it could mark a shift away from relying on traditional Ransomware-as-a-Service (RaaS) groups. “A link between malware stealer botnets acting as access brokers and the ransomware execution is evident.” reads the report published by Kaspersky. “The Ymir development represents a threat to all types of companies and confirms the existence of emerging groups that can impact business and organizations with a configurable, robust and well-developed malware” In the Columbian incident, attackers compromised the domain controller, using stolen credentials to infiltrate systems via WinRM and PowerShell, deploying SystemBC malware scripts to establish covert channels. These scripts enabled data exfiltration to a remote IP for files over 40 KB created after a specified date. Attackers used Advanced IP Scanner and Process tool for lateral movement and maintain persistence. “We have seen initial access brokers invade an organization and ensure persistence. Ymir was deployed to the targeted system shortly after. This new ransomware family was configured in a secure scheme, making it impossible to decrypt the files from the targeted system. The group behind this threat has not presented a dedicated leak site or any additional information yet, but we will continue monitoring their activity.” concludes the report. “Alerts were triggered two days prior to the ransomware incident, and the lack of action on the critical system warnings allowed the attackers to launch the ransomware. This highlights the need for improved response strategies beyond relying solely on endpoint protection platforms (EPP).” The report includes Indicators of Compromise (IoCs) for this threat. Pierluigi Paganini (SecurityAffairs – hacking, Ymir ransomware)",
+    "entities": [
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Ymir",
+        "links": [
+          "ALG1",
+          "AP5",
+          "AP6",
+          "EV1",
+          "IMP2",
+          "IND1",
+          "IOC1",
+          "LOC1",
+          "MT1",
+          "R2"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "ransomware",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "November 12, 2024",
+        "links": []
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "RustyStealer",
+        "links": [
+          "AP7",
+          "EV2",
+          "IMP1",
+          "IOC2",
+          "PL1",
+          "R2"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "Rust",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Kaspersky",
+        "links": [
+          "LOC1",
+          "M1",
+          "M2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "breaching systems via PowerShell commands",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "PowerShell",
+        "links": [
+          "AP1",
+          "AP8"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "executing tasks in memory",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "accessed systems remotely",
+        "links": []
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "installed tools like Process Hacker and Advanced IP Scanner",
+        "links": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Process Hacker",
+        "links": [
+          "AP3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Advanced IP Scanner",
+        "links": [
+          "AP3",
+          "AP11"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "weakened security",
+        "links": []
+      },
+      {
+        "id": "ALG1",
+        "type": "Algorithm",
+        "text": "ChaCha20",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "encrypt files",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "appends the extension",
+        "links": [
+          "IOC1",
+          "M1"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": ".6C5oy2dVr6",
+        "links": [
+          "AP6",
+          "M1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Colombian",
+        "links": [
+          "M1",
+          "R2"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "harvest information",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "EV2",
+        "type": "EvasionTechnique",
+        "text": "disguised as AudioDriver2.0.exe",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "ioc_type": "file",
+        "text": "AudioDriver2.0.exe",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "compromised multiple systems",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "EV3",
+        "type": "EvasionTechnique",
+        "text": "erase traces",
+        "links": []
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "companies",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "organizations",
+        "links": []
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Columbian",
+        "links": [
+          "M3"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "using stolen credentials to infiltrate systems via WinRM and PowerShell",
+        "links": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "WinRM",
+        "links": [
+          "AP8"
+        ]
+      },
+      {
+        "id": "AP9",
+        "type": "AttackPattern",
+        "text": "deploying SystemBC malware scripts to establish covert channels",
+        "links": [
+          "M3"
+        ]
+      },
+      {
+        "id": "M3",
+        "type": "Malware",
+        "text": "SystemBC",
+        "links": [
+          "AP9",
+          "LOC2"
+        ]
+      },
+      {
+        "id": "AP10",
+        "type": "AttackPattern",
+        "text": "data exfiltration",
+        "links": [
+          "MET1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "40 KB",
+        "links": [
+          "AP10"
+        ]
+      },
+      {
+        "id": "AP11",
+        "type": "AttackPattern",
+        "text": "lateral movement",
+        "links": [
+          "S3"
+        ]
+      },
+      {
+        "id": "AP12",
+        "type": "AttackPattern",
+        "text": "maintain persistence",
+        "links": []
+      },
+      {
+        "id": "IMP2",
+        "type": "ImpactDamage",
+        "text": "impossible to decrypt the files",
+        "links": [
+          "M1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "122_1",
+    "source_text": "Zoom addressed two high-severity issues in its platform. Pierluigi Paganini November 13, 2024 Zoom addressed six flaws, including two high-severity issues that could allow remote attackers to escalate privileges or leak sensitive information. Zoom addressed six vulnerabilities in its video conferencing and communication platform. Two of these vulnerabilities, tracked as CVE-2024-45421 and CVE-2024-45419, are high-severity issues that remote attackers could exploit to escalate privileges or leak sensitive information. The vulnerability CVE-2024-45421 (CVSS score of 8.5) is a buffer overflow issue that an authenticated attacker could exploit. “Buffer overflow in some Zoom Apps may allow an authenticated user to conduct an escalation of privilege via network access.” reads the advisory. The vulnerability CVE-2024-45419 (CVSS score of 8.5) is an improper input validation issue that can be exploited remotely without authentication. “Improper input validation in some Zoom Apps may allow an unauthenticated user to conduct a disclosure of information via network access.” continues the advisory. Zoom Offensive Security reported both vulnerabilities, the vulnerabilities impact Zoom Workplace App, Rooms Client, Rooms Controller, Video SDK, and Meeting SDK prior to version 6.2.0 across desktop and mobile platforms, and Workplace VDI Client for Windows before version 6.1.12 (except 6.0.14). The company also addressed four medium-severity issues, tracked as CVE-2024-45422, CVE-2024-45420, CVE-2024-45418, and CVE-2024-45417. The vulnerability CVE-2024-45422 is an improper input validation issue in some Zoom Apps before version 6.2.0. An unauthenticated user can exploit the flaw to trigger a denial of service condition via network access. The vulnerability CVE-2024-45420 is an uncontrolled resource consumption in some Zoom Apps before version 6.2.0. An authenticated user can exploit the flaw to trigger a denial of service condition via network access. The vulnerability CVE-2024-45418 is a Symbolic Link Following issue in Zoom Apps for macOS. “Symlink following in the installer for some Zoom apps for macOS before version 6.1.5 may allow an authenticated user to conduct an escalation of privilege via network access.” reads the advisory. The vulnerability CVE-2024-45417 is an Uncontrolled Resource Consumption in Zoom Apps for macOS. “Uncontrolled resource consumption in the installer for some Zoom apps for macOS before version 6.1.5 may allow a privileged user to conduct a disclosure of information via local access.” reads the advisory, Pierluigi Paganini (SecurityAffairs – hacking, video conferencing and communication platform)",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Zoom",
+        "links": [
+          "R2",
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "two high-severity issues",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": []
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "November 13, 2024",
+        "links": []
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "six flaws",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "escalate privileges",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "leak sensitive information",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "six vulnerabilities",
+        "links": []
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45421",
+        "links": [
+          "AP1",
+          "AP3",
+          "MET1",
+          "MET4",
+          "R2",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "V3"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45419",
+        "links": [
+          "AP2",
+          "AP4",
+          "MET1",
+          "MET4",
+          "R2",
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "V4"
+        ]
+      },
+      {
+        "id": "MET4",
+        "type": "Metric",
+        "text": "CVSS score of 8.5",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "buffer overflow",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Zoom Apps",
+        "links": [
+          "ORG1",
+          "V1",
+          "V2",
+          "V5",
+          "V6",
+          "V7",
+          "V8"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "escalation of privilege",
+        "links": [
+          "V1",
+          "V7"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "improper input validation",
+        "links": [
+          "V2",
+          "V5"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "disclosure of information",
+        "links": [
+          "V2",
+          "V8"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Zoom Offensive Security",
+        "links": [
+          "ORG1",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Zoom Workplace App",
+        "links": [
+          "ORG1",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Rooms Client",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Rooms Controller",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Video SDK",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Meeting SDK",
+        "links": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "Workplace VDI Client",
+        "links": [
+          "S8",
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Windows",
+        "links": [
+          "S7"
+        ]
+      },
+      {
+        "id": "MET5",
+        "type": "Metric",
+        "text": "four medium-severity issues",
+        "links": [
+          "V5",
+          "V6",
+          "V7",
+          "V8"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45422",
+        "links": [
+          "AP5",
+          "MET5",
+          "S1",
+          "V4"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45420",
+        "links": [
+          "AP5",
+          "MET5",
+          "S1",
+          "V9"
+        ]
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45418",
+        "links": [
+          "AP3",
+          "MET5",
+          "S1",
+          "S9",
+          "V10"
+        ]
+      },
+      {
+        "id": "V8",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45417",
+        "links": [
+          "AP4",
+          "MET5",
+          "S1",
+          "S9",
+          "V11"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "trigger a denial of service condition",
+        "links": [
+          "V5",
+          "V6"
+        ]
+      },
+      {
+        "id": "V9",
+        "type": "Vulnerability",
+        "text": "uncontrolled resource consumption",
+        "links": [
+          "V6"
+        ]
+      },
+      {
+        "id": "V10",
+        "type": "Vulnerability",
+        "text": "Symbolic Link Following",
+        "links": [
+          "V7"
+        ]
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "macOS",
+        "links": [
+          "V7",
+          "V8"
+        ]
+      },
+      {
+        "id": "V11",
+        "type": "Vulnerability",
+        "text": "Uncontrolled Resource Consumption",
+        "links": [
+          "V8"
+        ]
+      }
+    ]
+  }
+]

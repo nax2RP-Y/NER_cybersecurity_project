@@ -1,0 +1,1333 @@
+[
+  {
+    "id_as_text_chunk": "31_1",
+    "source_text": "EXECUTIVE SUMMARY. The team at CYFIRMA analyzed a malicious Android sample designed to target high-value assets in Southern Asia. This sample, attributed to an unknown threat actor, was generated using the Spynote Remote Administration Tool. While the specifics of the targeted asset remain confidential, it is likely that such a target would attract the interest of APT groups. However, we are restricted from disclosing further details about the actual target and its specific region. For a comprehensive analysis, please refer to the detailed report. INTRODUCTION. The team received a malicious Android sample for investigation. The sample was part of a targeted attack on highly valued individuals in southern Asia. The team observed that the unknown actor tried to deliver the Android payload via WhatsApp which seems like a terrible move from the threat actor’s viewpoint. The victim received a total of four payloads with different names, three of which were the same size, hinting at an effort by the threat actor to compromise the victim. The apps were named “Best Friend, Best-Friend 1, Friend, best”. All four apps had the same command and control server. During analysis, it was found that the code for the Android payloads was obfuscated. The app was installed and was concealed within seconds while operating in the background. TECHNICAL ANALYSES. The snippet shows the Android Manifest file of one of the payloads we decompiled. The table below covers important permissions with descriptions that apps take use for malicious activity. The snippet below shows the code that interacts with Android’s file system and helps the attacker explore the file storage and initiate data extraction. This snippet from the module allows an attacker to monitor the incoming and outgoing calls. The snippet below shows code from a module tasked to fetch the victim’s precise location. The code below shows that the app tries to open the Accessibility Settings page. Once enabled, the threat actor will be able to monitor user activity on the mobile screen, potentially leading to more disastrous outcomes for the victim. Enabling accessibility for the maliciously installed app allows the attacker to perform dangerous maneuvers, such as screen capture and keystroke capturing, restricting the victim from uninstalling the app. The snippet below shows the code part of a module that fetches detailed information about the compromised device, such as the IMEI number, SIM, Android version, Network type, IMSI, etc. EXTERNAL THREAT LANDSCAPE MANAGEMENT (ETLM). The SpyNote Remote Administration Tool (RAT) has evolved over time, with various updated versions designed to compromise Android devices. Threat actors ranging from individual hackers to organized APT (Advanced Persistent Threat) groups have leveraged various versions of SpyNote for espionage, financial fraud, and even personal vendettas. Over the years, SpyNote has emerged with modified versions, such as SpyMax, Crax RAT, and Eagle Spy, each equipped with enhanced and increasingly dangerous capabilities. APT groups, including OilRig (APT34), APT-C-37 (also known as Pat-Bear), and OilAlpha, have utilized SpyNote in their malicious campaigns. These operations have often targeted critical sectors, such as government agencies, NGOs, media organizations, financial institutions, and even individual activists. These tools enable attackers to compromise Android devices to spy on communications, steal sensitive data, and maintain persistence in their victims’ systems. The tool has the potential to be exploited by other APT groups, as evidenced in this incident, where we suspect the attack may have been orchestrated by an unidentified APT group or an unknown threat actor. Diamond Model. APPENDIX I. Indicators of Compromise APPENDIX II. MITRE ATT&CK Technique MITRE ATT&CK framework for Android malware payload in a table format CONCLUSION. The attack was aimed at high-value targets in the Southern Asian region. Based on the knowledge we gained about the victim; we believe it was carried out by an APT group that remains unidentified or if not then an unknown threat actor. The continued use of SpyNote is notable, as it highlights the threat actors’ preference for leveraging this tool to target high-profile individuals despite being publicly available on various underground forums and telegram channels.",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "CYFIRMA",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Android",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "Southern Asia",
+        "links": [
+          "VIC1"
+        ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Spynote",
+        "links": [
+          "AP6",
+          "AP7",
+          "AP8",
+          "IND1",
+          "IND2",
+          "IND3",
+          "IND4",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "MT1",
+          "MT2",
+          "R1",
+          "S1",
+          "S3",
+          "T1",
+          "T3",
+          "T5",
+          "VIC4",
+          "VIC5",
+          "VIC7"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "Remote Administration Tool",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "highly valued individuals",
+        "links": [
+          "LOC1",
+          "M2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "WhatsApp",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "victim",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "four payloads",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "Best Friend, Best-Friend 1, Friend, best",
+        "links": [
+          "AP1",
+          "AP2",
+          "AP3",
+          "AP4",
+          "AP5",
+          "EV1",
+          "M1",
+          "MET1",
+          "S2",
+          "VIC1",
+          "VIC2",
+          "VIC3"
+        ]
+      },
+      {
+        "id": "EV1",
+        "type": "EvasionTechnique",
+        "text": "obfuscated",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "monitor the incoming and outgoing calls",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "fetch the victim’s precise location",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "VIC3",
+        "type": "Victim",
+        "text": "user",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "screen capture",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "keystroke capturing",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "restricting the victim from uninstalling the app",
+        "links": [
+          "M2"
+        ]
+      },
+      {
+        "id": "MT2",
+        "type": "MalwareType",
+        "text": "RAT",
+        "links": [
+          "M1",
+          "M4"
+        ]
+      },
+      {
+        "id": "M3",
+        "type": "Malware",
+        "text": "SpyMax",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "M4",
+        "type": "Malware",
+        "text": "Crax RAT",
+        "links": [
+          "M1",
+          "MT2"
+        ]
+      },
+      {
+        "id": "M5",
+        "type": "Malware",
+        "text": "Eagle Spy",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "OilRig",
+        "links": [
+          "M1",
+          "T2"
+        ]
+      },
+      {
+        "id": "T2",
+        "type": "ThreatActor",
+        "text": "APT34",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "T3",
+        "type": "ThreatActor",
+        "text": "APT-C-37",
+        "links": [
+          "M1",
+          "T4"
+        ]
+      },
+      {
+        "id": "T4",
+        "type": "ThreatActor",
+        "text": "Pat-Bear",
+        "links": [
+          "T3"
+        ]
+      },
+      {
+        "id": "T5",
+        "type": "ThreatActor",
+        "text": "OilAlpha",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "government agencies",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND2",
+        "type": "Industry",
+        "text": "NGOs",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND3",
+        "type": "Industry",
+        "text": "media organizations",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "IND4",
+        "type": "Industry",
+        "text": "financial institutions",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "VIC4",
+        "type": "Victim",
+        "text": "individual activists",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "spy on communications",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "steal sensitive data",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "maintain persistence",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "VIC5",
+        "type": "Victim",
+        "text": "victims",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "VIC6",
+        "type": "Victim",
+        "text": "high-value targets",
+        "links": [
+          "LOC2"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Southern Asian",
+        "links": [
+          "VIC6"
+        ]
+      },
+      {
+        "id": "VIC7",
+        "type": "Victim",
+        "text": "high-profile individuals",
+        "links": [
+          "M1"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "telegram",
+        "links": [
+          "M1"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "32_1",
+    "source_text": "U.S. CISA adds ProjectSend, North Grid Proself, and Zyxel firewalls bugs to its Known Exploited Vulnerabilities catalog. Pierluigi Paganini December 04, 2024 U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ProjectSend, North Grid Proself, and Zyxel firewalls bugs to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2023-45727 North Grid Proself Improper Restriction of XML External Entity (XEE) Reference Vulnerability. CVE-2024-11680 ProjectSend Improper Authentication Vulnerability. CVE-2024-11667 Zyxel Multiple Firewalls Path Traversal Vulnerability. Proself versions before Ver5.62, Ver1.65, and Ver1.08 are vulnerable to XXE attacks, allowing unauthenticated attackers to read server files with account data. Attackers can use malformed XML requests to access arbitrary server files containing account information. Last week, VulnCheck researchers warned that ProjectSend vulnerability CVE-2024-11680 (CVSS score: 9.8) appears to have been exploited by attackers in the wild. The vulnerability is an improper authentication issue that impacts ProjectSend versions before r1720. Remote, unauthenticated attackers can exploit this flaw by sending crafted HTTP requests to options.php, enabling unauthorized modification of the application’s configuration. Successful exploitation allows attackers to create accounts, upload webshells, and embed malicious JavaScript. ProjectSend is an open-source file-sharing web application. Censys indexed over 1,500 GitHub stars and more than 4,000 instances exposed online. The vulnerability was published on November 26, the patch has been publicly available since May 16, 2023. The researchers pointed out that since the patch release, multiple exploits have been published by research teams, including Synactiv, Project Discovery (Nuclei), and Rapid7 (Metasploit). “VulnCheck noticed that public-facing ProjectSend servers had started to change their landing page titles to long, random-ish strings. Some of the “random” names have larger groupings, for example” read the advisory published by VulnCheck. “These long and random-ish names are in line with how both Nuclei and Metasploit implement their vulnerability testing logic. Both exploit tools modify the victim’s configuration file to alter the sitename (and therefore HTTP title) with a random value.” VulnCheck experts believe that threat actors started using the exploit code released by Project Discovery and Rapid7 since September 2024. Attackers also enabled user registration, a non-default setting, to gain post-authentication access, altering the landing page to prompt account creation. The webshells uploaded by attackers are stored in a predictable location (upload/files/), with filenames based on upload timestamps, username hashes, and the original file name. Defender can identify exploitation attempts by analyzing server access logs and checking for direct access to upload/files/, which bypasses intended download endpoints. The vulnerability CVE-2024-11667 is a directory traversal flaw in Zyxel firmware (V5.00–V5.38) that could let attackers download or upload files through crafted URLs in the web management interface. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend private organizations review the Catalog and address the vulnerabilities in their infrastructure. CISA orders federal agencies to fix this vulnerability by December 24, 2024. Pierluigi Paganini (SecurityAffairs – hacking, CISA)",
+    "entities": [
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "U.S.",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "CISA",
+        "links": [
+          "IND1",
+          "R3",
+          "Time4"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "ProjectSend",
+        "links": [
+          "MET2",
+          "MET3",
+          "S3",
+          "V3"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "North Grid",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Proself",
+        "links": [
+          "AP1",
+          "ORG1",
+          "V1"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "Zyxel",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": [
+          "ORG3"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 04, 2024",
+        "links": []
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
+        "links": [
+          "LOC1",
+          "R1",
+          "V1",
+          "V3",
+          "V5"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2023-45727",
+        "links": [
+          "AP1",
+          "R3",
+          "S2",
+          "V2"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "Improper Restriction of XML External Entity (XEE) Reference Vulnerability",
+        "links": [
+          "V1"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-11680",
+        "links": [
+          "AP2",
+          "AP3",
+          "AP4",
+          "AP5",
+          "IOC1",
+          "MET1",
+          "MIT1",
+          "R3",
+          "R4",
+          "R6",
+          "R7",
+          "R8",
+          "S1",
+          "S4",
+          "S5",
+          "Time2",
+          "Time3",
+          "V4",
+          "V7"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "Improper Authentication Vulnerability",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "CVE-2024-11667",
+        "links": [
+          "ORG2",
+          "R3",
+          "V6",
+          "V8"
+        ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "Path Traversal Vulnerability",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "XXE attacks",
+        "links": [
+          "S2",
+          "V1"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "ThreatResearcherDefender",
+        "text": "VulnCheck",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score: 9.8",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "V7",
+        "type": "Vulnerability",
+        "text": "improper authentication issue",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "exploit this flaw",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "IOC1",
+        "type": "IOC",
+        "text": "options.php",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "create accounts",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "upload webshells",
+        "links": [
+          "MT1",
+          "V3"
+        ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "webshells",
+        "links": [
+          "AP4",
+          "IOC2",
+          "MIT1"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "embed malicious JavaScript",
+        "links": [
+          "PL1",
+          "V3"
+        ]
+      },
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "JavaScript",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "R5",
+        "type": "ThreatResearcherDefender",
+        "text": "Censys",
+        "links": [
+          "MET2",
+          "MET3"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "1,500 GitHub stars",
+        "links": [
+          "R5",
+          "S1"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "GitHub",
+        "links": [
+          "S1"
+        ]
+      },
+      {
+        "id": "MET3",
+        "type": "Metric",
+        "text": "4,000 instances",
+        "links": [
+          "R5",
+          "S1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "May 16, 2023",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "R6",
+        "type": "ThreatResearcherDefender",
+        "text": "Synactiv",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "R7",
+        "type": "ThreatResearcherDefender",
+        "text": "Project Discovery",
+        "links": [
+          "S4",
+          "V3"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Nuclei",
+        "links": [
+          "R7",
+          "V3",
+          "VIC1"
+        ]
+      },
+      {
+        "id": "R8",
+        "type": "ThreatResearcherDefender",
+        "text": "Rapid7",
+        "links": [
+          "S5",
+          "V3"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Metasploit",
+        "links": [
+          "R8",
+          "V3",
+          "VIC1"
+        ]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "victim",
+        "links": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "September 2024",
+        "links": [
+          "V3"
+        ]
+      },
+      {
+        "id": "IOC2",
+        "type": "IOC",
+        "text": "upload/files/",
+        "links": [
+          "MIT1",
+          "MT1"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "analyzing server access logs and checking for direct access to upload/files/",
+        "links": [
+          "IOC2",
+          "MT1",
+          "V3"
+        ]
+      },
+      {
+        "id": "V8",
+        "type": "Vulnerability",
+        "text": "directory traversal flaw",
+        "links": [
+          "V5"
+        ]
+      },
+      {
+        "id": "IND1",
+        "type": "Industry",
+        "text": "federal agencies",
+        "links": [
+          "R1",
+          "Time4"
+        ]
+      },
+      {
+        "id": "Time4",
+        "type": "TimeEvent",
+        "text": "December 24, 2024",
+        "links": [
+          "IND1",
+          "R1"
+        ]
+      },
+      {
+        "id": "ORG3",
+        "type": "Organization",
+        "text": "SecurityAffairs",
+        "links": [
+          "R2"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "33_1",
+    "source_text": "Weekly Detection Rule (YARA and Snort) Information – Week 3, October 2024. Oct 16 2024. The following is the information on Yara and Snort rules (week 3, October 2024) collected and shared by the AhnLab TIP service. 3 YARA Rules. 10 Snort Rules. 2024-10_ASEC_Notes_3.yar 2024-10_ASEC_Notes_3_snort.rules",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "YARA",
+        "links": [
+          "MET1",
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Snort",
+        "links": [
+          "MET2",
+          "MIT2"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "Week 3, October 2024",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Oct 16 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "AhnLab TIP service",
+        "links": [
+          "MET1",
+          "MET2",
+          "MIT1",
+          "MIT2",
+          "ORG1",
+          "Time1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "AhnLab",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "3 YARA Rules",
+        "links": [
+          "R1",
+          "S1"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "10 Snort Rules",
+        "links": [
+          "R1",
+          "S2"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "2024-10_ASEC_Notes_3.yar",
+        "links": [
+          "R1",
+          "S1"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "2024-10_ASEC_Notes_3_snort.rules",
+        "links": [
+          "R1",
+          "S2"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "34_1",
+    "source_text": "AhnLab and NCSC Release Joint Report on Microsoft Zero-Day Browser Vulnerability (CVE-2024-38178). Oct 16 2024. AhnLab SEcurity intelligence Center (ASEC) and the National Cyber Security Center (NCSC) have discovered a new zero-day vulnerability in the Microsoft Internet Explorer (IE) browser and have conducted a detailed analysis on attacks that exploit this vulnerability. This post shares the joint analysis report “Operation Code on Toast by TA-RedAnt” which details the findings of the ASEC and NCSC joint analysis and the responses to the threat. The North Korean threat actor TA-RedAnt (also known as RedEyes, ScarCruft, Group123, APT37, etc.) is behind this operation. They have previously targeted specific individuals such as North Korean defectors and experts in North Korean affairs using hacking emails, Android app package file (.apk), and IE vulnerabilities. This operation exploited a zero-day vulnerability in IE to utilize a specific toast ad program that is installed alongside various free software. ※ Toast: A type of popup notification that appears at the bottom (usually right bottom) of the desktop screen. Many toast ad programs use a feature called WebView to render web content for displaying ads. However, WebView operates based on a browser. Therefore, if the program creator used IE-based WebView to write the code, IE vulnerabilities could also be exploited in the program. As a result, TA-RedAnt exploited the toast ad program that were using the vulnerable IE browser engine (jscript9.dll), which is no longer supported, as an initial access vector. Microsoft ended its support for IE in June 2022. However, attacks that target some Windows applications that still use IE are continuously being discovered, so organizations and users need to be extra cautious and update their systems with the latest security patches. TA-RedAnt first attacked the Korean online advertising agency server for ad programs to download ad content. They then injected vulnerability code into the server’s ad content script. This vulnerability is exploited when the ad program downloads and renders the ad content. As a result, a zero-click attack occurred without any interaction from the user. This vulnerability occurs when one type of data is mistakenly treated as another during the optimization process of IE’s JavaScript engine (jscript9.dll), allowing type confusion to occur. TA-RedAnt exploited this vulnerability to trick victims into downloading malware on their desktops with the toast ad program installed. After infecting the system, various malicious behaviors can be performed, such as remote commands. AhnLab and the NCSC immediately reported the vulnerability to Microsoft. On August 13 (local time in the U.S.), Microsoft issued CVE-2024-38178 (CVSS 7.5) and released the patch to address this vulnerability. (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38178). Please refer to the attached report for more details. Full Report (Korean): (전체본)공개보고서-OperationCodeonToast.pdf Summary Report (Korean): (요약본)공개보고서-OperationCodeonToast.pdf",
+    "entities": [
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "AhnLab",
+        "links": [
+          "ORG1",
+          "R2",
+          "V2"
+        ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "NCSC",
+        "links": [
+          "ORG1",
+          "R1",
+          "R4",
+          "R5",
+          "V2"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Microsoft",
+        "links": [
+          "R1",
+          "R2",
+          "S2",
+          "V2"
+        ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "Zero-Day Browser Vulnerability",
+        "links": [
+          "V2"
+        ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-38178",
+        "links": [
+          "MET1",
+          "ORG1",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "S1",
+          "S2",
+          "S4",
+          "T1",
+          "V1",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "Oct 16 2024",
+        "links": []
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "AhnLab SEcurity intelligence Center (ASEC)",
+        "links": [
+          "ORG2",
+          "R4",
+          "R5",
+          "V2"
+        ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "AhnLab",
+        "links": [
+          "R3"
+        ]
+      },
+      {
+        "id": "R4",
+        "type": "ThreatResearcherDefender",
+        "text": "National Cyber Security Center (NCSC)",
+        "links": [
+          "R2",
+          "R3",
+          "V2"
+        ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "zero-day vulnerability",
+        "links": [
+          "S2",
+          "T1",
+          "V2"
+        ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Microsoft Internet Explorer (IE)",
+        "links": [
+          "S2",
+          "V2"
+        ]
+      },
+      {
+        "id": "T1",
+        "type": "ThreatActor",
+        "text": "TA-RedAnt",
+        "links": [
+          "AP1",
+          "AP2",
+          "AP3",
+          "AP4",
+          "AP5",
+          "AP6",
+          "LOC1",
+          "S4",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "V2",
+          "V3",
+          "VIC1",
+          "VIC2",
+          "VIC4"
+        ]
+      },
+      {
+        "id": "R5",
+        "type": "ThreatResearcherDefender",
+        "text": "ASEC",
+        "links": [
+          "R2",
+          "R3",
+          "V2"
+        ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "North Korean",
+        "links": [
+          "T1",
+          "VIC2"
+        ]
+      },
+      {
+        "id": "T2",
+        "type": "ThreatActor",
+        "text": "RedEyes",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "T3",
+        "type": "ThreatActor",
+        "text": "ScarCruft",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "T4",
+        "type": "ThreatActor",
+        "text": "Group123",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "T5",
+        "type": "ThreatActor",
+        "text": "APT37",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "specific individuals",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "North Korean defectors and experts in North Korean affairs",
+        "links": [
+          "LOC1",
+          "T1"
+        ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "hacking emails",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "IE",
+        "links": [
+          "ORG1",
+          "S1",
+          "S3",
+          "S4",
+          "Time2",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "WebView",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "jscript9.dll",
+        "links": [
+          "S2",
+          "T1",
+          "V2",
+          "V4"
+        ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "initial access vector",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "June 2022",
+        "links": [
+          "S2"
+        ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Windows",
+        "links": []
+      },
+      {
+        "id": "VIC3",
+        "type": "Victim",
+        "text": "users",
+        "links": []
+      },
+      {
+        "id": "VIC4",
+        "type": "Victim",
+        "text": "Korean online advertising agency",
+        "links": [
+          "AP3",
+          "LOC2",
+          "T1"
+        ]
+      },
+      {
+        "id": "LOC2",
+        "type": "Location",
+        "text": "Korean",
+        "links": [
+          "VIC4"
+        ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "injected vulnerability code",
+        "links": [
+          "T1",
+          "VIC4"
+        ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "zero-click attack",
+        "links": [
+          "T1",
+          "VIC5"
+        ]
+      },
+      {
+        "id": "VIC5",
+        "type": "Victim",
+        "text": "user",
+        "links": [
+          "AP4"
+        ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "type confusion",
+        "links": [
+          "S4",
+          "V2"
+        ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "trick victims into downloading malware",
+        "links": [
+          "T1",
+          "VIC6"
+        ]
+      },
+      {
+        "id": "VIC6",
+        "type": "Victim",
+        "text": "victims",
+        "links": [
+          "AP5"
+        ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "remote commands",
+        "links": [
+          "T1"
+        ]
+      },
+      {
+        "id": "LOC3",
+        "type": "Location",
+        "text": "U.S.",
+        "links": []
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS 7.5",
+        "links": [
+          "V2"
+        ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "35_1",
+    "source_text": "Weekly Detection Rule (YARA and Snort) Information – Week 5, October 2024. Oct 30 2024. The following is the information on Yara and Snort rules (week 5, October 2024) collected and shared by the AhnLab TIP service. 5 YARA Rules. 10 Snort Rules. 2024-10_ASEC_Notes_5.yar 2024-10_ASEC_Notes_5_snort.rules",
+    "entities": [
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "YARA",
+        "links": [
+          "MET1",
+          "MIT1"
+        ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Snort",
+        "links": [
+          "MET2",
+          "MIT2"
+        ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "Week 5, October 2024",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Oct 30 2024",
+        "links": []
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "AhnLab TIP service",
+        "links": [
+          "MET1",
+          "MET2",
+          "MIT1",
+          "MIT2",
+          "ORG1",
+          "Time1"
+        ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "AhnLab",
+        "links": [
+          "R1"
+        ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "5 YARA Rules",
+        "links": [
+          "R1",
+          "S1"
+        ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "10 Snort Rules",
+        "links": [
+          "R1",
+          "S2"
+        ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "2024-10_ASEC_Notes_5.yar",
+        "links": [
+          "R1",
+          "S1"
+        ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "2024-10_ASEC_Notes_5_snort.rules",
+        "links": [
+          "R1",
+          "S2"
+        ]
+      }
+    ]
+  }
+]

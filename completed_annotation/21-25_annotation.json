@@ -1,0 +1,907 @@
+[
+  {
+    "id_as_text_chunk": "21_1",
+    "source_text": "SonicWall warns of an exploitable SonicOS vulnerability. Pierluigi Paganini January 08, 2025 SonicWall warns customers to address an authentication bypass vulnerability in its firewall’s SonicOS that is “susceptible to actual exploitation.”. SonicWall is urging customers to upgrade the SonicOS firmware of their firewalls to patch an authentication bypass vulnerability tracked as CVE-2024-53704 (CVSS score of 8.2). The vulnerability resides in SSL VPN and SSH management and according to the vendor is “susceptible to actual exploitation.” “We have identified a high (CVE Score 8.2) firewall vulnerability that is susceptible to actual exploitation for customers with SSL VPN or SSH management enabled and that should be mitigated immediately by upgrading to the latest firmware, which will be web-posted tomorrow, Jan 7th, 2025. The same firmware upgrade contains mitigations for additional, less-critical vulnerabilities.” reads the notification sent by the company to the customers via email. “The list of all security advisories and the associated list of vulnerabilities is below. Again, this upgrade addresses a high vulnerability for SSL VPN users that should be considered at imminent risk of exploitation and updated immediately. All customers are encouraged to upgrade their firewalls to the latest MR listed below.” Below are the releases that address the vulnerabilities listed in the table above. Gen 6 / 6.5 hardware firewalls: SonicOS 6.5.5.1-6n or newer. Gen 6 / 6.5 NSv firewalls: SonicOS 6.5.4.v-21s-RC2457 or newer. Gen 7 firewalls: SonicOS 7.0.1-5165 or newer ; 7.1.3-7015 and higher. TZ80: SonicOS 8.0.0-8037 or newer. The vendor also provided the following mitigation: “To minimize the potential impact of SSLVPN vulnerabilities, please ensure that access is limited to trusted sources, or disable SSLVPN access from the Internet reads the advisory published by the company in the workaround session. “To minimize the potential impact of an SSH vulnerability, we recommend restricting firewall management to trusted sources or disabling firewall SSH management from Internet access.” Pierluigi Paganini (SecurityAffairs – hacking, SonicOS)",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "SonicWall",
+        "links": [ "S1", "V1", "MIT1", "MIT8", "MIT9", "MIT10", "Time2", "R1" ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "SonicOS",
+        "links": [ "ORG1", "V1", "MIT1", "MIT2", "MIT3", "MIT4", "MIT5", "MIT6", "MIT8", "MIT9", "MIT10" ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": [ "ORG1", "V1", "Time1" ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-53704",
+        "links": [ "ORG1", "S1", "MET1", "MIT1", "MIT8", "MIT9", "MIT10", "R1" ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score of 8.2",
+        "links": [ "V1" ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "January 08, 2025",
+        "links": [ "R1" ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Jan 7th, 2025",
+        "links": [ "ORG1", "MIT1" ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "upgrading to the latest firmware",
+        "links": [ "ORG1", "S1", "V1", "Time2" ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "6.5.5.1-6n",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "6.5.4.v-21s-RC2457",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "7.0.1-5165",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "MIT5",
+        "type": "MitigationCountermeasure",
+        "text": "7.1.3-7015",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "MIT6",
+        "type": "MitigationCountermeasure",
+        "text": "8.0.0-8037",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "MIT8",
+        "type": "MitigationCountermeasure",
+        "text": "disable SSLVPN access from the Internet",
+        "links": [ "ORG1", "S1", "V1" ]
+      },
+      {
+        "id": "MIT9",
+        "type": "MitigationCountermeasure",
+        "text": "restricting firewall management to trusted sources",
+        "links": [ "ORG1", "S1", "V1" ]
+      },
+      {
+        "id": "MIT10",
+        "type": "MitigationCountermeasure",
+        "text": "disabling firewall SSH management from Internet access",
+        "links": [ "ORG1", "S1", "V1" ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "22_1",
+    "source_text": "December 2024 Threat Trend Report on APT Attacks (South Korea). Jan 08 2025. Overview. AhnLab has been using AhnLab Smart Defense (ASD) to monitor advanced persistent threat (APT) attacks against targets in Korea. This report will cover the types and statistics of APT attacks in Korea during December 2024 as well as features of each type. Figure 1. December 2024 statistics of APT attacks in Korea APT attacks against Korean targets have been categorized by penetration type, and most were found to be spear phishing. In December 2024, the highest proportion of attacks involved the distribution of LNK files using spear phishing. Trends of APT Attacks in Korea. The cases and features for each APT attack type identified in December 2024 are as follows. 1.  Spear Phishing. Spear phishing is a type of phishing attack against specific individuals or groups. Unlike ordinary phishing attacks, the threat actor conducts reconnaissance before launching the attacks to collect information on and learn about the attack targets. Because the threat actor crafts phishing emails using the collected information, the recipients of the emails are highly likely to believe that they are from a trusted source. There are also cases where the sender’s address is manipulated through email spoofing. Most spear phishing attacks include malicious attachments or links that are intended to lure the user to open them. Types distributed using this technique are as follows. 1.1. Attack Using LNK Files. Type A. This type involves creating a compressed CAB file containing multiple malicious scripts to exfiltrate information and download additional malware. The distributed LNK file contains a malicious PowerShell command, which is used to extract the data of the CAB file and decoy document inside the LNK file, creating them on the user’s PC. The CAB file is then decompressed, and multiple script files (bat, ps1, vbs, etc.) included inside are executed. The executed script files can perform malicious behaviors such as exfiltrating information from the user’s PC and downloading additional files. The confirmed file name is as follows: The decoy file to make it look like the user has executed a normal file is as follows: Figure 2. Confirmed decoy file Type B. This type executes RAT malware. They are generally distributed as compressed files alongside legitimate files. The LNK files found in distribution contained malicious PowerShell commands. Besides using DropBox API or Google Drive to download malware, the recently identified LNK files also use the method of creating additional script files and obfuscated RAT in the TEMP or PUBLIC folder upon execution. The RAT malware executed in the end can perform various malicious behaviors, such as keylogging and taking screenshots, according to commands from the threat actor. XenoRAT and RoKRAT were some of the RAT types found in this case. The confirmed file names are as follows. Below are decoy files that were used to deceive the user into thinking they executed a legitimate file. Figure 3. Confirmed decoy file MD5 01ff7279011b7af72f6a047121c8f284 08b4bcee92417560d61c5f29649cdfad 0c982f544effe346d0a48e6b9d9081c3 0ceb3d16c8a018943e8c9143c194f81b 1ce2430ff1dd3928cee548b92f769f73 URL http[:]//118[.]193[.]69[.]53//mail[.]google[.]commailu0ui=5&ik=3a0f03fg06g1&view=log&pxrmmsgid=msg http[:]//118[.]193[.]69[.]53/mail[.]google[.]commailu0ui=2&ik=3a0f035e61&view=lg&permmsgid=msg http[:]//118[.]194[.]249[.]90/accounts[.]kakao[.]comwabloginfind_passwordcentinue=/login%3Fconutinue= http[:]//118[.]194[.]249[.]90/accounts[.]kakao[.]comwabloginfind_passwordcentinue=f384512971340041/97647 http[:]//206[.]206[.]127[.]152[:]8328/",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "AhnLab",
+        "links": [ "S1" ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "AhnLab Smart Defense (ASD)",
+        "links": [ "ORG1" ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "PowerShell",
+        "links": [ "AP4" ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "DropBox API",
+        "links": [ "AP5" ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Google Drive",
+        "links": [ "AP5" ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "South Korea",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 2024",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "Jan 08 2025",
+        "links": []
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "spear phishing",
+        "links": [ "AP2", "AP3", "AP5", "LOC1", "Time1" ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "phishing",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "email spoofing",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "Attack Using LNK Files",
+        "links": [ "AP1", "S2", "MT1", "M1", "M2", "AP5", "AP6" ]
+      },
+      {
+        "id": "AP5",
+        "type": "AttackPattern",
+        "text": "using DropBox API or Google Drive to download malware",
+        "links": [ "AP4", "S3", "S4", "MT1" ]
+      },
+      {
+        "id": "AP6",
+        "type": "AttackPattern",
+        "text": "creating additional script files and obfuscated RAT in the TEMP or PUBLIC folder",
+        "links": [ "AP4", "MT1" ]
+      },
+      {
+        "id": "AP7",
+        "type": "AttackPattern",
+        "text": "keylogging",
+        "links": [ "MT1" ]
+      },
+      {
+        "id": "AP8",
+        "type": "AttackPattern",
+        "text": "taking screenshots",
+        "links": [ "MT1" ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "RAT",
+        "links": [ "AP4", "AP5", "AP6", "AP7", "AP8", "M1", "M2", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "XenoRAT",
+        "links": [ "MT1", "AP4" ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "RoKRAT",
+        "links": [ "MT1", "AP4" ]
+      },
+      {
+        "id": "ALGORITHM1",
+        "type": "Algorithm",
+        "text": "01ff7279011b7af72f6a047121c8f284",
+        "links": [ "MT1", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "ALGORITHM2",
+        "type": "Algorithm",
+        "text": "08b4bcee92417560d61c5f29649cdfad",
+        "links": [ "MT1", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "ALGORITHM3",
+        "type": "Algorithm",
+        "text": "0c982f544effe346d0a48e6b9d9081c3",
+        "links": [ "MT1", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "ALGORITHM4",
+        "type": "Algorithm",
+        "text": "0ceb3d16c8a018943e8c9143c194f81b",
+        "links": [ "MT1", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "ALGORITHM5",
+        "type": "Algorithm",
+        "text": "1ce2430ff1dd3928cee548b92f769f73",
+        "links": [ "MT1", "IOC6", "IOC7", "IOC8", "IOC9", "IOC10" ]
+      },
+      {
+        "id": "IOC6",
+        "type": "IOC",
+        "text": "http[:]//118[.]193[.]69[.]53//mail[.]google[.]commailu0ui=5&ik=3a0f03fg06g1&view=log&pxrmmsgid=msg",
+        "links": [ "MT1", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5" ]
+      },
+      {
+        "id": "IOC7",
+        "type": "IOC",
+        "text": "http[:]//118[.]193[.]69[.]53/mail[.]google[.]commailu0ui=2&ik=3a0f035e61&view=lg&permmsgid=msg",
+        "links": [ "MT1", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5" ]
+      },
+      {
+        "id": "IOC8",
+        "type": "IOC",
+        "text": "http[:]//118[.]194[.]249[.]90/accounts[.]kakao[.]comwabloginfind_passwordcentinue=/login%3Fconutinue=",
+        "links": [ "MT1", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5" ]
+      },
+      {
+        "id": "IOC9",
+        "type": "IOC",
+        "text": "http[:]//118[.]194[.]249[.]90/accounts[.]kakao[.]comwabloginfind_passwordcentinue=f384512971340041/97647",
+        "links": [ "MT1", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5" ]
+      },
+      {
+        "id": "IOC10",
+        "type": "IOC",
+        "text": "http[:]//206[.]206[.]127[.]152[:]8328/",
+        "links": [ "MT1", "ALGORITHM1", "ALGORITHM2", "ALGORITHM3", "ALGORITHM4", "ALGORITHM5" ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "23_1",
+    "source_text": "December 31, 2024 Cyber Security Agency of Singapore Warns of Exploited Apache Vulnerabilities in 2024. CSA warns of critical Apache vulnerabilities (CVE-2024-43441, CVE-2024-45387, CVE-2024-52046) impacting HugeGraph, Traffic Control, and MINA, risking RCE and more. Overview. The Cyber Security Agency of Singapore (CSA) has alerted users of multiple vulnerabilities in Apache software. According to the alert, three Apache vulnerabilities have been reported, including CVE-2024-43441, CVE-2024-45387, and CVE-2024-52046. In late 2024, the Apache Software Foundation released security updates for several of its widely used products to address critical vulnerabilities. These vulnerabilities, identified as CVE-2024-43441, CVE-2024-45387, and CVE-2024-52046, affect Apache HugeGraph, Apache Traffic Control, and Apache MINA. Exploitation of these vulnerabilities could lead to severe security risks, including remote code execution (RCE), authentication bypasses, and SQL injection attacks. Details of the Apache Vulnerabilities. Here are the vulnerabilities identified in the Apache software: CVE-2024-43441: Authentication Bypass in Apache HugeGraph. The first critical vulnerability, CVE-2024-43441, impacts Apache HugeGraph-Server, a graph database server. This flaw allows an attacker to bypass existing authentication mechanisms in versions prior to 1.5.0. Apache HugeGraph, which is used for managing and querying large-scale graph data, could become an easy target for attackers if this vulnerability is exploited. By bypassing authentication, an attacker could gain unauthorized access to sensitive data or modify the server’s configuration, potentially disrupting the services relying on HugeGraph. Users and administrators are urged to update to version 1.5.0 or higher to mitigate the risk posed by this vulnerability. CVE-2024-45387: SQL Injection in Apache Traffic Control. Another vulnerability, CVE-2024-45387, affects Apache Traffic Control, a tool used for managing content delivery networks (CDNs). This vulnerability exists in the Traffic Ops component of Apache Traffic Control, which is responsible for the management and optimization of traffic routing across CDN servers. The flaw allows attackers to perform SQL injection attacks in versions 8.0.0 to 8.0.1. SQL injection is one of the most well-known forms of attack, allowing attackers to manipulate database queries by inserting malicious SQL code. If successfully exploited, this vulnerability could allow an attacker to gain access to or manipulate the underlying database of an organization’s CDN, potentially compromising sensitive information or altering configurations. Users of affected versions are strongly advised to upgrade to later versions as soon as possible to patch this vulnerability. CVE-2024-52046: Remote Code Execution in Apache MINA. Perhaps the most critical of the three vulnerabilities, CVE-2024-52046, affects Apache MINA, a network application framework used to build scalable and high-performance network applications. This vulnerability is particularly severe because it allows remote code execution (RCE) attacks due to improper handling of serialized data. Apache MINA uses Java’s native deserialization protocol to process incoming serialized data. However, due to a lack of necessary security checks, attackers can exploit this flaw by sending specially crafted malicious serialized data, leading to RCE. This flaw affects versions of MINA core prior to 2.0.27, 2.1.10, and 2.24. Remote code execution is one of the most dangerous types of vulnerabilities, as it allows attackers to execute arbitrary code on the affected system, potentially leading to full system compromise. For applications using Apache MINA, it is essential to upgrade to the latest versions (2.0.27, 2.1.10, or 2.24) and, in some cases, apply additional mitigation steps. Users must explicitly configure the system to reject all deserialization requests unless they come from a trusted source. This additional step is necessary because simply upgrading the software will not be sufficient to fully secure the system. Detailed Instructions for Mitigation of CVE-2024-52046. The CVE-2024-52046 vulnerability requires users to not only upgrade to the latest version of Apache MINA but also manually configure the deserialization process to limit which classes are accepted. The update includes three methods for controlling which classes the ObjectSerializationDecoder will accept: ClassNameMatcher: Accept class names that match a specified pattern. Pattern: Accept class names that match a regular expression pattern. String Patterns: Accept class names that match a wildcard pattern. By default, the decoder will reject all classes unless explicitly allowed, making it critical to follow these instructions to properly secure systems that use Apache MINA. It is also important to note that certain sub-projects, such as FtpServer, SSHd, and Vysper, are not affected by this vulnerability. Emmanuel Lécharny, a user and contributor on the Apache MINA mailing list, noted the risk of RCE attacks associated with this issue. In his post dated December 25, 2024, he stressed the importance of upgrading to the latest versions of Apache MINA and applying the necessary security settings to protect against exploitation. Conclusion. To protect their infrastructure, organizations relying on Apache products must take immediate action to address these vulnerabilities. For CVE-2024-43441, updating to Apache HugeGraph-Server version 1.5.0 or later is essential to resolve the authentication bypass issue. Organizations should also upgrade to a version of Apache Traffic Control newer than 8.0.1 to mitigate the SQL injection vulnerability in CVE-2024-45387. For CVE-2024-52046 in Apache MINA, upgrading to the latest versions (2.0.27, 2.1.10, or 2.24) and configuring the deserialization process to restrict accepted classes is critical. Keeping systems up-to-date with the latest security patches and updates from the Apache Software Foundation is key to defending against active exploitation of these vulnerabilities. Proactively applying these measures will significantly reduce the risk of attacks and ensure a more secure environment. References: https://www.csa.gov.sg/alerts-advisories/alerts/2024/al-2024-146. https://lists.apache.org/thread/4wxktgjpggdbto15d515wdctohb0qmv8. https://www.cve.org/CVERecord?id=CVE-2024-52046. https://mina.apache.org/. https://lists.apache.org/thread/4wxktgjpggdbto15d515wdctohb0qmv8.",
+    "entities": [
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 31, 2024",
+        "links": []
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "December 25, 2024",
+        "links": [ "R2", "V3" ]
+      },
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Apache Software Foundation",
+        "links": [ "S1", "S2", "S3", "S5", "V1", "V2", "V3" ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Cyber Security Agency of Singapore (CSA)",
+        "links": [ "V1", "V2", "V3" ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Emmanuel Lécharny",
+        "links": [ "V3", "Time2" ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Apache HugeGraph",
+        "links": [ "S2", "V1", "ORG1" ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Apache HugeGraph-Server",
+        "links": [ "S1", "V1", "V4", "MIT1", "AP1", "ORG1" ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Apache Traffic Control",
+        "links": [ "S4", "V2", "MIT2", "ORG1" ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Traffic Ops",
+        "links": [ "S3", "V2", "V5", "AP2" ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "Apache MINA",
+        "links": [ "V3", "V6", "MIT3", "MIT4", "MIT5", "MIT6", "MIT7", "AP3", "AP4", "PL1", "S9", "ORG1" ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "FtpServer",
+        "links": [ "V3" ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "SSHd",
+        "links": [ "V3" ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Vysper",
+        "links": [ "V3" ]
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "ObjectSerializationDecoder",
+        "links": [ "S5", "MIT6", "MIT7", "MET2" ]
+      },
+      {
+        "id": "PL1",
+        "type": "ProgrammingLanguage",
+        "text": "Java",
+        "links": [ "S5" ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2024-43441",
+        "links": [ "S2", "V4", "MIT1", "AP1", "ORG1", "R1" ]
+      },
+      {
+        "id": "V2",
+        "type": "Vulnerability",
+        "text": "CVE-2024-45387",
+        "links": [ "S3", "S4", "V5", "MIT2", "AP2", "ORG1", "R1" ]
+      },
+      {
+        "id": "V3",
+        "type": "Vulnerability",
+        "text": "CVE-2024-52046",
+        "links": [ "S5", "V6", "MIT3", "MIT4", "MIT5", "MIT6", "MIT7", "AP3", "AP4", "ORG1", "R1", "R2", "Time2", "S6", "S7", "S8" ]
+      },
+      {
+        "id": "V4",
+        "type": "Vulnerability",
+        "text": "authentication bypass",
+        "links": [ "V1", "S2", "AP1" ]
+      },
+      {
+        "id": "V5",
+        "type": "Vulnerability",
+        "text": "SQL injection",
+        "links": [ "V2", "S3", "S4", "AP2" ]
+      },
+      {
+        "id": "V6",
+        "type": "Vulnerability",
+        "text": "remote code execution (RCE)",
+        "links": [ "V3", "S5", "AP3" ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "bypass existing authentication mechanisms",
+        "links": [ "V1", "V4", "S2" ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "perform SQL injection attacks",
+        "links": [ "V2", "V5", "S3", "S4" ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "remote code execution (RCE) attacks",
+        "links": [ "V3", "V6", "S5" ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "sending specially crafted malicious serialized data",
+        "links": [ "V3", "S5" ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "1.5.0",
+        "links": [ "V1", "S2" ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "8.0.1",
+        "links": [ "V2", "S3" ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "2.0.27",
+        "links": [ "V3", "S5" ]
+      },
+      {
+        "id": "MIT4",
+        "type": "MitigationCountermeasure",
+        "text": "2.1.10",
+        "links": [ "V3", "S5" ]
+      },
+      {
+        "id": "MIT5",
+        "type": "MitigationCountermeasure",
+        "text": "2.24",
+        "links": [ "V3", "S5" ]
+      },
+      {
+        "id": "MIT6",
+        "type": "MitigationCountermeasure",
+        "text": "configuring the deserialization process to restrict accepted classes",
+        "links": [ "V3", "S5", "S9", "MET2" ]
+      },
+      {
+        "id": "MIT7",
+        "type": "MitigationCountermeasure",
+        "text": "reject all deserialization requests unless they come from a trusted source",
+        "links": [ "V3", "S5", "S9" ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "three Apache vulnerabilities",
+        "links": [ "V1", "V2", "V3" ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "three methods",
+        "links": [ "MIT6", "S9" ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "23_2",
+    "source_text": "References: https://www.csa.gov.sg/alerts-advisories/alerts/2024/al-2024-146. https://lists.apache.org/thread/4wxktgjpggdbto15d515wdctohb0qmv8. https://www.cve.org/CVERecord?id=CVE-2024-52046. https://mina.apache.org/. https://lists.apache.org/thread/4wxktgjpggdbto15d515wdctohb0qmv8.",
+    "entities": []
+  },
+  {
+    "id_as_text_chunk": "24_1",
+    "source_text": "Hacking campaign compromised at least 16 Chrome browser extensions. Pierluigi Paganini December 31, 2024 Threat actors compromised at least 16 Chrome browser extensions leading to the exposure of data from over 600,000 users. A supply chain attack compromised 16 Chrome browser extensions, exposing over 600,000 users. Threat actors targeted the publishers of the extensions on the Chrome Web Store via phishing messages, then once obtained access to their account inserted a malicious code into the code of the extensions. The malicious code allowed attackers to steal cookies and access tokens. One of the victims of this campaign is the cybersecurity firm Cyberhaven, on December 24 attackers published a malware-laced version of their Chrome extension. “On December 24, a phishing attack compromised a Cyberhaven employee’s credentials to the Google Chrome Web Store. The attacker used these credentials to publish a malicious version of our Chrome extension (version 24.10.4).” reads a post on the incident published by Cyberhaven. “Our security team detected this compromise at 11:54 PM UTC on December 25 and removed the malicious package within 60 minutes.” The phishing email, posing as Google Chrome Web Store Developer Support, warns the employee of the extension removal for policy violations. The message urges the recipient to accept the publishing policy. Once the recipient clicked on the email, the employee unknowingly authorized a malicious OAuth app via Google’s standard authorization flow, despite using MFA and Google Advanced Protection. “The attacker gained requisite permissions via the malicious application (“Privacy Policy Extension”) and uploaded a malicious Chrome extension to the Chrome Web Store. After the customary Chrome Web Store Security review process, the malicious extension was approved for publication.” reads the report published by Cyberhaven. “This malicious extension (24.10.4) was essentially based on a clean prior version of the official Cyberhaven Chrome extension. The attacker made a copy of the clean extension and added some malicious code to create a new malicious extension. This extension was uploaded to the Chrome webstore and replaced the clean official Cyberhaven Chrome extension. The malicious Chrome extension was now available and distributed to a portion of our customer base.” The attackers only compromised version 24.10.4 of the Cyberhaven Chrome extension. Only Chrome-based browsers that auto-updated between 1:32 AM UTC on December 25 and 2:50 AM UTC on December 26 were impacted. The malicious extension used two files: worker.js contacted a hardcoded C&C server to download configuration and executed HTTP calls, and content.js that collected user data from targeted websites and exfiltrated it to a malicious domain specified in the C&C payload. “Based on our initial research so far, this was a non-targeted attack, and part of a wider campaign, aimed at Facebook Ads users. We are working with our customers and an external third-party security response team to help us analyze and investigate further. We will post more updates as we have more findings.” concludes the report published by Cyberhaven. Researchers at security firm Secure Annex further investigated the attack and discovered that other Chrome browser extensions were compromised: AI Assistant – ChatGPT and Gemini for Chrome. Bard AI Chat. GPT 4 Summary with OpenAI. Search Copilot AI Assistant for Chrome. TinaMInd AI Assistant. Wayin AI. VPNCity. Internxt VPN. Vindoz Flex Video Recorder. VidHelper Video Downloader. Bookmark Favicon Changer. Castorus. Uvoice. Reader Mode. Parrot Talks. Primus. Tackker – online keylogger tool. AI Shop Buddy. Sort by Oldest. Rewards Search Automator. ChatGPT Assistant – Smart Search. Keyboard History Recorder. Email Hunter. Visual Effects for Google Meet. Earny. The researchers noticed that the extension “Earny” was last updated on April 5th, 2023 and has been compromised since then. Pierluigi Paganini(SecurityAffairs –hacking, Google Chrome)",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "Google",
+        "links": [ "S1", "S3", "AP4", "R3" ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "Chrome Web Store",
+        "links": [ "ORG1", "AP2", "VIC2", "M1", "S2" ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "Cyberhaven Chrome extension",
+        "links": [ "VIC1", "S1" ]
+      },
+      {
+        "id": "S3",
+        "type": "Software",
+        "text": "Google Advanced Protection",
+        "links": [ "ORG1", "VIC2" ]
+      },
+      {
+        "id": "S4",
+        "type": "Software",
+        "text": "Facebook Ads",
+        "links": [ "VIC3" ]
+      },
+      {
+        "id": "S5",
+        "type": "Software",
+        "text": "AI Assistant – ChatGPT and Gemini for Chrome",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S6",
+        "type": "Software",
+        "text": "Bard AI Chat",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S7",
+        "type": "Software",
+        "text": "GPT 4 Summary with OpenAI",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S8",
+        "type": "Software",
+        "text": "Search Copilot AI Assistant for Chrome",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S9",
+        "type": "Software",
+        "text": "TinaMInd AI Assistant",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S10",
+        "type": "Software",
+        "text": "Wayin AI",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S11",
+        "type": "Software",
+        "text": "VPNCity",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S12",
+        "type": "Software",
+        "text": "Internxt VPN",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S13",
+        "type": "Software",
+        "text": "Vindoz Flex Video Recorder",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S14",
+        "type": "Software",
+        "text": "VidHelper Video Downloader",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S15",
+        "type": "Software",
+        "text": "Bookmark Favicon Changer",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S16",
+        "type": "Software",
+        "text": "Castorus",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S17",
+        "type": "Software",
+        "text": "Uvoice",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S18",
+        "type": "Software",
+        "text": "Reader Mode",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S19",
+        "type": "Software",
+        "text": "Parrot Talks",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S20",
+        "type": "Software",
+        "text": "Primus",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S21",
+        "type": "Software",
+        "text": "Tackker",
+        "links": [ "AP1", "MT1" ]
+      },
+      {
+        "id": "S22",
+        "type": "Software",
+        "text": "AI Shop Buddy",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S23",
+        "type": "Software",
+        "text": "Sort by Oldest",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S24",
+        "type": "Software",
+        "text": "Rewards Search Automator",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S25",
+        "type": "Software",
+        "text": "ChatGPT Assistant – Smart Search",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S26",
+        "type": "Software",
+        "text": "Keyboard History Recorder",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S27",
+        "type": "Software",
+        "text": "Email Hunter",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S28",
+        "type": "Software",
+        "text": "Visual Effects for Google Meet",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "S29",
+        "type": "Software",
+        "text": "Earny",
+        "links": [ "AP1", "Time2" ]
+      },
+      {
+        "id": "M1",
+        "type": "Malware",
+        "text": "Privacy Policy Extension",
+        "links": [ "AP4", "VIC2" ]
+      },
+      {
+        "id": "M2",
+        "type": "Malware",
+        "text": "worker.js",
+        "links": []
+      },
+      {
+        "id": "M3",
+        "type": "Malware",
+        "text": "content.js",
+        "links": [ "AP3" ]
+      },
+      {
+        "id": "VIC1",
+        "type": "Victim",
+        "text": "Cyberhaven",
+        "links": [ "AP1", "AP2", "VIC2", "S2", "R2", "MIT1" ]
+      },
+      {
+        "id": "VIC2",
+        "type": "Victim",
+        "text": "Cyberhaven employee",
+        "links": [ "VIC1", "AP2", "M1", "S1", "S3" ]
+      },
+      {
+        "id": "VIC3",
+        "type": "Victim",
+        "text": "Facebook Ads users",
+        "links": [ "S4", "AP1" ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Secure Annex",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Cyberhaven security team",
+        "links": [ "VIC1", "MIT1" ]
+      },
+      {
+        "id": "R3",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": [ "Time1", "ORG1" ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "supply chain attack",
+        "links": [ "MET1", "VIC1", "VIC3", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12", "S13", "S14", "S15", "S16", "S17", "S18", "S19", "S20", "S21", "S22", "S23", "S24", "S25", "S26", "S27", "S28", "S29", "IMP1", "R1" ]
+      },
+      {
+        "id": "AP2",
+        "type": "AttackPattern",
+        "text": "phishing email",
+        "links": [ "VIC1", "VIC2", "S1" ]
+      },
+      {
+        "id": "AP3",
+        "type": "AttackPattern",
+        "text": "steal cookies and access tokens",
+        "links": [ "M3" ]
+      },
+      {
+        "id": "AP4",
+        "type": "AttackPattern",
+        "text": "authorized a malicious OAuth app via Google’s standard authorization flow",
+        "links": [ "M1", "VIC2", "ORG1" ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "December 31, 2024",
+        "links": [ "R3" ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "April 5th, 2023",
+        "links": [ "S29" ]
+      },
+      {
+        "id": "Time3",
+        "type": "TimeEvent",
+        "text": "60 minutes",
+        "links": [ "MIT1" ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "16",
+        "links": [ "AP1" ]
+      },
+      {
+        "id": "MET2",
+        "type": "Metric",
+        "text": "600,000 users",
+        "links": [ "IMP1" ]
+      },
+      {
+        "id": "IMP1",
+        "type": "ImpactDamage",
+        "text": "exposure of data from over 600,000 users",
+        "links": [ "AP1", "MET2" ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "removed the malicious package",
+        "links": [ "R2", "Time3", "VIC1" ]
+      },
+      {
+        "id": "MT1",
+        "type": "MalwareType",
+        "text": "keylogger tool",
+        "links": [ "S21" ]
+      }
+    ]
+  },
+  {
+    "id_as_text_chunk": "25_1",
+    "source_text": "U.S. CISA adds JQuery flaw to its Known Exploited Vulnerabilities catalog. Pierluigi Paganini January 23, 2025 U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JQuery vulnerability to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a JQuery persistent cross-site scripting (XSS) vulnerability, tracked as CVE-2020-11023 (CVSS score: 6.9) to its Known Exploited Vulnerabilities (KEV) catalog. In jQuery 1.0.3 to 3.4.1, using DOM methods with untrusted HTML containing <option> elements can execute untrusted code. Fixed in jQuery 3.5.0. “Passing HTML containing <option> elements from untrusted sources – even after sanitizing them – to one of jQuery’s DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code.” reads the advisory. To mitigate this issue without upgrading, sanitize HTML with DOMPurify‘s SAFE_FOR_JQUERY option before using it in jQuery methods. “The main change in this release is a security fix, and it’s possible you will need to change your own code to adapt. Here’s why: jQuery used a regex in its jQuery.htmlPrefilter method to ensure that all closing tags were XHTML-compliant when passed to methods. For example, this prefilter ensured that a call like jQuery(“<div class=’hot’ />”) is actually converted to jQuery(“<div class=’hot’></div>”). Recently, an issue was reported that demonstrated the regex could introduce a cross-site scripting (XSS) vulnerability.” reads the advisory. “The HTML parser in jQuery <=3.4.1 usually did the right thing, but there were edge cases where parsing would have unintended consequences. The jQuery team agreed it was necessary to fix this in a minor release, even though some code relies on the previous behavior and may break. The jQuery.htmlPrefilter function does not use a regex in 3.5.0 and passes the string through unchanged.” “However, to sanitize user input properly, we also recommend using dompurify with the SAFE_FOR_JQUERY option to sanitize HTML from a user. If you don’t need the old behavior, but would still like to sanitize HTML from a user, dompurify should be used without the SAFE_FOR_JQUERY option, starting in jQuery 3.5.0. For more details, please see the 3.5 Upgrade Guide.” The vulnerability was reported by the researcher Masato Kinugawa. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend private organizations review the Catalog and address the vulnerabilities in their infrastructure. CISA orders federal agencies to fix this vulnerability by February 14, 2025. Pierluigi Paganini (SecurityAffairs – hacking, CISA Known Exploited Vulnerabilities catalog)",
+    "entities": [
+      {
+        "id": "ORG1",
+        "type": "Organization",
+        "text": "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
+        "links": [ "LOC1", "V1", "Time2" ]
+      },
+      {
+        "id": "LOC1",
+        "type": "Location",
+        "text": "U.S.",
+        "links": [ "ORG1" ]
+      },
+      {
+        "id": "ORG2",
+        "type": "Organization",
+        "text": "jQuery team",
+        "links": [ "S1", "V1" ]
+      },
+      {
+        "id": "S1",
+        "type": "Software",
+        "text": "jQuery",
+        "links": [ "V1", "ORG2", "MIT1", "MIT2", "MIT3", "AP1", "R2" ]
+      },
+      {
+        "id": "S2",
+        "type": "Software",
+        "text": "DOMPurify",
+        "links": [ "MIT1", "MIT2" ]
+      },
+      {
+        "id": "V1",
+        "type": "Vulnerability",
+        "text": "CVE-2020-11023",
+        "links": [ "ORG1", "S1", "MET1", "R1", "MIT1", "MIT2", "MIT3", "AP1", "Time2", "ORG2", "R2" ]
+      },
+      {
+        "id": "MET1",
+        "type": "Metric",
+        "text": "CVSS score: 6.9",
+        "links": [ "V1" ]
+      },
+      {
+        "id": "Time1",
+        "type": "TimeEvent",
+        "text": "January 23, 2025",
+        "links": [ "R2" ]
+      },
+      {
+        "id": "Time2",
+        "type": "TimeEvent",
+        "text": "February 14, 2025",
+        "links": [ "V1", "ORG1" ]
+      },
+      {
+        "id": "R1",
+        "type": "ThreatResearcherDefender",
+        "text": "Masato Kinugawa",
+        "links": [ "V1" ]
+      },
+      {
+        "id": "R2",
+        "type": "ThreatResearcherDefender",
+        "text": "Pierluigi Paganini",
+        "links": [ "Time1", "S1", "V1" ]
+      },
+      {
+        "id": "MIT1",
+        "type": "MitigationCountermeasure",
+        "text": "sanitize HTML with DOMPurify‘s SAFE_FOR_JQUERY option",
+        "links": [ "V1", "S2", "S1" ]
+      },
+      {
+        "id": "MIT2",
+        "type": "MitigationCountermeasure",
+        "text": "using dompurify without the SAFE_FOR_JQUERY option",
+        "links": [ "V1", "S2", "S1" ]
+      },
+      {
+        "id": "MIT3",
+        "type": "MitigationCountermeasure",
+        "text": "3.5.0",
+        "links": [ "V1", "S1" ]
+      },
+      {
+        "id": "AP1",
+        "type": "AttackPattern",
+        "text": "using DOM methods with untrusted HTML containing <option> elements",
+        "links": [ "V1", "S1" ]
+      }
+    ]
+  }
+]
